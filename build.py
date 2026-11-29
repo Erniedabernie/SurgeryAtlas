@@ -20,7 +20,7 @@ data = "const P = [];\n" + "\n".join(read(f) for f in files)
 
 page = (read(src / "head.html") + read(src / "app.css") + "</style>\n</head>\n<body>\n"
         + read(src / "defs.html") + "\n" + read(src / "body.html")
-        + "\n<script>\n" + data + "\n" + read(src / "organs.js") + read(src / "app.js") + "</script>\n</body>\n</html>\n")
+        + "\n<script>\n" + data + "\n" + read(src / "organs.js") + read(src / "conditions.js") + read(src / "app.js") + "</script>\n</body>\n</html>\n")
 
 if "--artifact" in sys.argv:
     out = Path(sys.argv[sys.argv.index("--artifact") + 1])
