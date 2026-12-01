@@ -21,7 +21,7 @@ evidence:[
 'ASCRS and WOCN: every patient scheduled for a stoma should be marked before the operation by an experienced, trained clinician.',
 'European Hernia Society 2018 strongly recommended a prophylactic synthetic non-absorbable mesh when making an end colostomy. The 2023 EHS rapid guideline, after newer trials, made this conditional for patients with an end colostomy and a fair life expectancy, and strong only for those at high risk of parastomal hernia.'
 ],
-ops:['hartmanns-procedure','laparotomy-sbo','trauma-laparotomy'],
+ops:['hartmanns-procedure','laparotomy-sbo','trauma-laparotomy','small-bowel-resection'],
 viva:[
 ['Where do you site a stoma, and why?','Through the rectus abdominis, which supports it and lowers the hernia risk; on a flat area the patient can see and reach; away from creases, scars, the umbilicus, the costal margin and the belt line. Marked before the operation, checked sitting and standing, ideally by the stoma nurse.'],
 ['Would you put a mesh around an end colostomy?','The 2018 EHS guideline strongly recommended it; the 2023 rapid guideline, after newer trials, made it conditional for patients with a fair life expectancy and strong for those at high risk of parastomal hernia. In an emergency Hartmann’s, contamination makes most surgeons avoid it.', 'local practice varies'],

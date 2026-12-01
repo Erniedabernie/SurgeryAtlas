@@ -19,7 +19,7 @@ evidence:[
 'Cochrane, ileocolic anastomosis: stapled functional end-to-end anastomosis leaked less than hand-sewn (2.5% vs 6.0%; OR 0.48), driven by the cancer trials; no difference in the non-cancer group.',
 'Indocyanine green perfusion check, EssentiAL (850 patients, minimally invasive rectal cancer surgery): leak 7.6% with ICG vs 11.8% without. The fall was smaller than the trial was designed to show, and the authors report ICG as not superior.'
 ],
-ops:['laparotomy-sbo','lap-d2-distal-gastrectomy','total-gastrectomy','gastrojejunostomy-feeding-jejunostomy','hartmanns-procedure','trauma-laparotomy'],
+ops:['laparotomy-sbo','lap-d2-distal-gastrectomy','total-gastrectomy','gastrojejunostomy-feeding-jejunostomy','hartmanns-procedure','trauma-laparotomy','small-bowel-resection','right-hemicolectomy'],
 viva:[
 ['Stapled or hand-sewn for an ileocolic anastomosis after right hemicolectomy?','Stapled side-to-side. The Cochrane review found fewer leaks with stapling (2.5% vs 6.0%), mainly in cancer patients (1.3% vs 6.7%). In Crohn’s disease there was no difference.'],
 ['When would you not do an anastomosis?','When the patient or the bowel cannot heal it: shock or unstable physiology, faecal peritonitis, ischaemic or grossly oedematous bowel. Stoma, or damage control with the bowel left in discontinuity and a planned return.'],

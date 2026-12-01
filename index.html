@@ -3966,6 +3966,826 @@ anat:`<figure class="dg"><svg viewBox="0 0 340 400" role="img" aria-label="Four-
 });
 
 P.push({
+id:'small-bowel-resection', team:'GEN', name:'Small bowel resection and anastomosis', aka:'small bowel resection enterectomy jejunum ileum anastomosis hand-sewn stapled gist neuroendocrine carcinoid crohn stricture strictureplasty mesenteric ischaemia strangulated non-viable short bowel meckel trauma',
+system:'Colorectal and small bowel', list:'both', approach:'Open, or laparoscopic-assisted',
+aim:'Remove the diseased segment with the right margin for its pathology, join healthy, well-perfused ends without tension, and leave the patient enough bowel.',
+status:'Draft 0.1 · 01/12/2026 · sourced, not yet tested by you in theatre',
+houseTitle:'Practice and evidence', houseLead:'No senior template for this yet. The open right hemicolectomy template includes a small bowel resection, but the photo ends before that part. The middle column is common practice: correct it to your consultant’s.', houseHead:['Step','Common practice','Guideline and trials'],
+
+steps:[
+{t:'Checks and set-up', how:'WHO checklist. Rapid-sequence induction and a nasogastric tube if obstructed. Antibiotics within 60 minutes. Urinary catheter. Supine, arms out.', why:'An obstructed patient aspirates at induction. An empty stomach also makes the bowel easier to handle.'},
+{t:'Access', how:'Midline laparotomy; or, for a planned laparoscopic-assisted resection, exteriorise the segment through an extended umbilical port.', why:'You must be able to see every loop. An incision too small to run the bowel is false economy.'},
+{t:'Run the whole bowel', how:'From the DJ flexure to the IC valve, both sides of every loop, passing it hand to hand. Note every lesion, stricture and doubtful segment before resecting anything.', why:'Small bowel neuroendocrine tumours are often multifocal, Crohn’s disease skips, and a second strangulated loop is easy to miss.', tip:'Find the DJ flexure by lifting the transverse colon and following its mesentery down to the root, just left of the spine.'},
+{t:'Decide what goes', how:'Margin by pathology: dead bowel back to bleeding, healthy bowel; Crohn’s 2 cm from macroscopic disease; GIST complete with an intact capsule; adenocarcinoma or neuroendocrine tumour with a wedge of mesentery and its nodes.', why:'Each pathology has its own margin. Bowel taken beyond that is length the patient cannot get back.'},
+{t:'Divide the mesentery', how:'Score the peritoneum on both sides in a V; widen the wedge towards the root for cancer. Divide the vessels in small bites between clamps and tie (common practice: 2-0 Vicryl), or seal with an energy device. Keep the arcade to each retained end.', why:'Mass ligation of thick mesentery slips and bleeds into a haematoma that can track to the root.', tip:'Hold the mesentery up to the light to see the arcades before you cut.'},
+{t:'Divide the bowel', how:'Soft clamps on the retained side, crushing clamps on the specimen side, or a linear cutter. Cut slightly obliquely so the specimen takes more antimesenteric border.', why:'The antimesenteric border is furthest from the vasa recta; an oblique cut keeps its blood supply and widens the lumen.'},
+{t:'Check the ends', how:'Pulsatile bleeding from the mesenteric edge, pink mucosa, no more than about 1 cm of bowel cleared of mesentery at each end.', why:'An end that does not bleed will not heal. Re-resect rather than hope.'},
+{t:'Anastomose', how:'Hand-sewn end-to-end, single layer interrupted seromuscular (common practice: 3-0 PDS); or stapled side-to-side with a linear cutter and the common enterotomy closed by stapler or suture.', why:'Both are accepted electively. In trauma and oedematous bowel many surgeons hand-sew: one multicentre trauma series found more leaks after stapling.', tip:'For a size mismatch, a Cheatle cut along the antimesenteric border of the narrow end evens the lumens.'},
+{t:'Close the mesenteric defect', how:'Continuous absorbable suture through the peritoneal edges only.', why:'Prevents an internal hernia. A deep bite catches the vessels feeding the anastomosis.'},
+{t:'Measure what is left', how:'Measure the remaining small bowel along the antimesenteric border without stretching. Record the length and whether the IC valve and colon remain.', why:'Remaining length and anatomy predict short bowel and the need for parenteral support. The operation note is the only record.'},
+{t:'Wash and close', how:'Warm saline washout. Mass closure with small bites. Skin staples and dressing.', why:'See the closure principle: small bites lower incisional hernia.'}
+],
+house:[
+['Anastomosis, elective','Hand-sewn or stapled, surgeon’s choice','No consistent difference for small bowel to small bowel. Ileocolic: stapled leaked less in the Cochrane review (2.5% against 6.0%).'],
+['Anastomosis, trauma or oedematous bowel','Hand-sewn','Multicentre trauma series: more leaks and abscesses after stapled anastomoses. Observational, not randomised.'],
+['Crohn’s disease margin','2 cm from macroscopic disease','Fazio RCT: 2 cm against 12 cm margins, reoperation for recurrence 25% against 18%, not significant. Microscopic disease at the margin did not increase recurrence.'],
+['GIST','Segmental resection, capsule intact, no lymphadenectomy','ESMO 2022: complete excision without rupture; lymph node metastases are rare.'],
+['Neuroendocrine tumour','Segmental resection with mesenteric nodes; palpate all small bowel','Surgical review (2023): look for multifocal tumours, clear mesenteric nodal masses with a mesentery-sparing technique, and accept an R1 margin rather than create a short bowel. ENETS 2024 guidance.'],
+['Doubtful viability','Relook at 24–48 hours','WSES 2022 acute mesenteric ischaemia: second look when viability is in doubt.'],
+['Remaining length','Measure and record','BSG 2006: with a jejunostomy, under 100 cm of jejunum usually needs parenteral saline and under 75 cm parenteral nutrition too; with colon in continuity, under 50 cm may need parenteral nutrition.'],
+['Mesenteric defect','Closed','No trial for small bowel; common practice to prevent internal hernia.']
+],
+
+anatomy:{
+points:[
+'DJ flexure: left of L2, held by the suspensory ligament of Treitz. The inferior mesenteric vein runs just lateral to it.',
+'Root of the mesentery: runs from the DJ flexure to the right sacroiliac joint, crossing D3, aorta, IVC, right ureter and right gonadal vessels. The SMA and SMV run in it.',
+'Vasa recta: end arteries from the last arcade to the bowel. They do not join on the bowel wall, so the antimesenteric border is the least perfused.',
+'Jejunum and ileum differ in calibre, arcades, fat and mucosa (table).',
+'Meckel’s diverticulum: on the antimesenteric border of the ileum, usually within about 60 cm of the IC valve.',
+'Small bowel length varies widely between people. Measure what remains rather than estimate it.'
+],
+table:{title:'Jejunum or ileum', head:['Feature','Jejunum','Ileum'], rows:[
+['Calibre and wall','Wider, thicker','Narrower, thinner'],
+['Arcades','1–2, long vasa recta','3–5, short vasa recta'],
+['Mesenteric fat','Less; clear windows','More; reaches the bowel wall'],
+['Mucosa','Prominent circular folds','Flatter; Peyer’s patches'],
+['Position','Upper left','Lower right and pelvis']
+]},
+danger:[
+'SMA and SMV at the root: never clamp deep in the root to control bleeding.',
+'Duodenum and inferior mesenteric vein at the DJ flexure.',
+'Right ureter and gonadal vessels under the root of the mesentery.',
+'The arcade to each retained end: divided too far, the anastomosis is ischaemic.'
+]
+},
+
+pitfalls:[
+{t:'Missed second lesion', a:'Run the whole bowel before resecting.', r:'Found after the anastomosis: resect it too if the patient allows, and record it.'},
+{t:'Ischaemic end', a:'Keep the arcade to each end; clear no more than about 1 cm of mesentery.', r:'Dusky or not bleeding: re-resect back to bleeding bowel.'},
+{t:'Mesenteric haematoma', a:'Divide vessels in small bites between clamps.', r:'Open the peritoneum over it, find and tie the vessel. Near the root: pressure and call; do not clamp blindly.'},
+{t:'Size mismatch', a:'Expect it after obstruction.', r:'Cheatle cut on the narrow limb, or a side-to-side anastomosis.'},
+{t:'Twisted anastomosis', a:'Line up the cut edges of the mesentery before the first stitch.', r:'Take it down and redo it.'},
+{t:'Not enough bowel left', a:'Measure; resect only what is dead; leave doubtful bowel for a relook.', r:'Stoma and relook rather than resect more now; involve the intestinal failure team early. Call.'},
+{t:'Anastomotic leak', a:'Healthy, tension-free, well-perfused ends; no anastomosis in a shocked, acidotic patient.', r:'Day 3–7 sepsis or peritonitis: CT. Laparotomy; resect and bring out stomas if contaminated or unstable.'}
+],
+call:['Unstable or acidotic patient','Long segment of doubtful viability','Less than [[200 cm]] of small bowel would remain','Bleeding or injury near the mesenteric root','Unexpected tumour'],
+
+setup:{
+theatre:['Supine, arms out','Urinary catheter; nasogastric tube if obstructed','Surgeon on the patient’s right, assistant opposite'],
+kit:['Laparotomy set with self-retaining retractor','Soft (Doyen) and crushing clamps','Linear cutter and reloads; linear stapler for the enterotomy','3-0 PDS for a hand-sewn anastomosis; 2-0 Vicryl ties','Sterile tape or ruler to measure the bowel','Warm packs and warm saline','Loop suture for mass closure, skin stapler'],
+standby:['Negative pressure dressing for temporary closure','Fluorescence angiography (ICG), where available','Stoma appliances']
+},
+
+consent:{
+note:`Consent for laparotomy and small bowel resection, possible stoma
+Diagnosis and indication explained: [[strangulated small bowel / small bowel tumour / Crohn's stricture]]
+Nature of operation explained: operation under general anaesthesia to remove the affected part of the small bowel and join the ends; [[possible temporary stoma]]; [[possible planned second look]]
+Alternatives discussed: [[non-operative treatment, not appropriate in view of __]]
+Benefits: [[removal of dead bowel / removal of tumour / relief of obstruction]]
+General risks: bleeding, wound infection, chest infection, deep vein thrombosis and pulmonary embolism, cardiac events
+Anaesthetic risks in brief, including possible admission to intensive care; anaesthetist to discuss in detail
+Specific risks: anastomotic leak needing further operation and possible stoma, injury to other bowel or blood vessels, prolonged ileus, intra-abdominal collection, wound dehiscence, incisional hernia, adhesions; if a long length is removed, diarrhoea and need for intravenous nutrition
+Risk of death explained
+Risks as charted in consent form acknowledged
+Patient showed good understanding, questions answered
+Consent signed`,
+figures:[
+['In-hospital death after bowel resection for adhesive obstruction','5.9%','New York State cohort'],
+['Reoperation for Crohn’s recurrence, 2 cm against 12 cm margins','25% against 18% (not significant)','Fazio RCT, median follow-up 56 months']
+],
+versus:'There is no good single leak figure for small bowel anastomosis: it depends on why you are resecting. Quote your unit’s figure if you have one, and be clear that a leak may mean a stoma.'
+},
+
+notes:{
+findings:`[[Strangulated loop of ileum __ cm long, __ cm from IC valve, non-viable after release and warming]]
+[[Remaining small bowel viable]]
+[[No other lesion on running the bowel from DJ flexure to IC valve]]`,
+procedure:`Supine, general anaesthesia, skin prepped and draped
+[[Midline laparotomy]], peritoneal cavity entered
+Findings as above
+Small bowel run from DJ flexure to IC valve
+Mesentery divided in a V between [[2-0 Vicryl]] ties
+[[__ cm]] of [[ileum]] resected between [[soft clamps / linear cutter]]
+{{Both ends well perfused, pulsatile mesenteric bleeding}}
+[[End-to-end hand-sewn anastomosis, single layer interrupted 3-0 PDS]]
+{{Anastomosis patent, tension-free and correctly orientated}}
+Mesenteric defect closed with [[3-0 Vicryl]]
+{{Remaining small bowel measured: __ cm; IC valve and colon intact}}
+Washout with warm normal saline
+Mass closure with [[PDS loop]], small bites
+Skin closed with staples, dressing
+{{Swab, needle and instrument counts correct}}`,
+decisions:[
+['Stapled anastomosis','Side-to-side anastomosis with [[linear cutter 75 mm]], common enterotomy closed with [[linear stapler 60 mm]], {{staple line checked for bleeding}}'],
+['Tumour','Segmental resection with [[a wedge of mesentery and regional nodes]], [[tumour capsule intact, no rupture]], small bowel palpated throughout for further lesions'],
+['Crohn’s disease','Resection with [[2 cm]] macroscopic margins; [[strictureplasty at __ cm from IC valve]]']
+],
+deviations:[
+['Relook planned',`Viability of [[__ cm]] of [[jejunum]] uncertain after release and warming
+Senior kindly scrubbed in
+[[Ends stapled and left in discontinuity]], temporary abdominal closure with [[negative pressure dressing]], relook in [[24 to 48 h]]`],
+['Stoma instead of anastomosis',`Patient [[haemodynamically unstable / gross contamination]]
+Senior kindly scrubbed in
+[[End ileostomy at RIF]] [[and mucous fistula]]`],
+['Senior called',`Senior kindly scrubbed in at [[__:__]]
+[[Dr __]] continued as chief surgeon`]
+],
+postop:`NPO, [[Ryle's tube on free drainage]]
+IVF
+[[IV Abx __, if contaminated]]
+Analgesics regular and PRN
+[[BP/P Q1H x4 then Q4H if stable]]
+Strict I/O, inform if UO < 0.5 ml/kg/h
+[[Sips D1, diet as tolerated when passing flatus]]
+Chest physio, early mobilisation, DVT prophylaxis as assessed
+Inform if T > 38, P > 100, abdominal distension or increasing pain`,
+discharge:`Home when DAT, BO, pain controlled, [[D5 to D7]]
+FU surgical clinic [[2 to 4 weeks]], trace histology
+[[Dietitian review if short bowel]]
+To return if fever, abdominal pain, vomiting or wound discharge`
+},
+
+viva:[
+['How do you tell jejunum from ileum at laparotomy?','Jejunum: wider and thicker, one or two arcades with long vasa recta, less fat with clear windows, prominent folds. Ileum: narrower, three to five arcades with short vasa recta, fat up to the wall, Peyer’s patches.'],
+['Crohn’s stricture: resect or strictureplasty, and what margin?','Resect with 2 cm from macroscopic disease: the Fazio RCT found no benefit from 12 cm margins, and microscopic disease at the margin did not raise recurrence. Strictureplasty preserves length for short fibrotic strictures without abscess, fistula or suspicion of cancer.'],
+['GIST found at laparotomy?','Segmental resection with clear margins and an intact capsule; avoid rupture, which worsens prognosis. No lymphadenectomy: nodal spread is rare (ESMO 2022). Adjuvant imatinib depends on the risk assessment from histology.'],
+['What is different about a small bowel neuroendocrine tumour?','Often multifocal, so palpate all the small bowel. The mesenteric nodal mass is often bigger than the primary and can encase the vessels: clear the nodes with a mesentery-sparing technique and accept an R1 margin rather than create a short bowel. Check the liver.'],
+['How much small bowel does a patient need?','It depends on what is left with it. BSG 2006: with a jejunostomy, under 100 cm of jejunum usually needs parenteral saline and under 75 cm parenteral nutrition too; with colon in continuity, under 50 cm may need parenteral nutrition. The colon and IC valve buy a lot.'],
+['Stapled or hand-sewn?','For small bowel to small bowel, no consistent difference. In trauma, one multicentre series found more leaks and abscesses after stapling, so many hand-sew oedematous bowel. For ileocolic, the Cochrane review favours stapled.']
+],
+
+sources:{
+steps:[
+'No senior template yet. Running the bowel, mesenteric division and oblique transection are standard technique with no single trial behind them.',
+'Brundage SI et al. Stapled versus sutured gastrointestinal anastomoses in the trauma patient: a multicenter trial. J Trauma 2001;51:1054–1061.',
+'Tips marked with a lamp are craft points. Treat them as unverified until you have tried them.'],
+anatomy:['Standard texts. Meckel’s “rule of twos” is teaching, not measurement: the distance varies.'],
+pitfalls:['<a href="https://doi.org/10.1186/s13017-022-00443-x">Bala M et al. Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery. World J Emerg Surg 2022;17:54</a>.'],
+setup:['Common practice; correct to your unit’s.'],
+consent:[
+'Symer MM et al. Contemporary assessment of adhesiolysis and resection for adhesive small bowel obstruction in the State of New York. Surg Innov 2024;31:245–255.',
+'<a href="https://doi.org/10.1097/00000658-199610000-00014">Fazio VW et al. Effect of resection margins on the recurrence of Crohn’s disease in the small bowel: an RCT. Ann Surg 1996;224:563–571</a>.'],
+notes:['Wording is common practice for you to correct: no senior template yet. Orders and discharge use common HA short forms.'],
+viva:[
+'Casali PG et al. Gastrointestinal stromal tumours: ESMO–EURACAN–GENTURIS Clinical Practice Guidelines. Ann Oncol 2022;33:20–33.',
+'<a href="https://doi.org/10.1245/s10434-023-14610-0">Søreide K et al. Surgery as a principle and technical consideration for primary tumor resection of small bowel neuroendocrine tumors. Ann Surg Oncol 2024;31:1125–1137</a>.',
+'<a href="https://doi.org/10.1111/jne.13423">Lamarca A et al. ENETS 2024 guidance paper for well-differentiated small intestine neuroendocrine tumours. J Neuroendocrinol 2024</a>.',
+'Nightingale J, Woodward JM. Guidelines for management of patients with a short bowel. Gut 2006;55 Suppl 4:iv1–12.',
+'Fazio 1996 and Brundage 2001, as above; Cochrane ileocolic review, as on the anastomosis principle page.']
+},
+
+dg:{
+setup:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Theatre layout and midline laparotomy for small bowel resection">
+<g fill="none" stroke="var(--muted-text)" stroke-width="1.5"><circle cx="170" cy="24" r="14"/><path d="M122 44H218Q226 44 226 52V188Q226 196 218 196H122Q114 196 114 188V52Q114 44 122 44Z"/><path d="M136 196L108 288M204 196L232 288"/><circle cx="170" cy="118" r="2.5"/></g>
+<path d="M170 66V172" stroke="var(--accent-text)" stroke-width="3" stroke-linecap="round"/>
+<g fill="var(--surface-high)" stroke="var(--border)" stroke-width="1"><rect x="12" y="104" width="84" height="30" rx="4"/><rect x="244" y="104" width="84" height="30" rx="4"/><rect x="244" y="232" width="84" height="30" rx="4"/></g>
+<text class="b" x="54" y="123" text-anchor="middle">Surgeon</text><text class="b" x="286" y="123" text-anchor="middle">Assistant</text><text class="b" x="286" y="251" text-anchor="middle">Scrub nurse</text>
+<path d="M174 78L242 58" fill="none" stroke="var(--muted-text)" stroke-width="1"/>
+<text class="b" x="244" y="48">Midline</text><text x="244" y="62">laparotomy</text>
+</svg><figcaption>Supine, arms out. Surgeon on the patient’s right, assistant opposite. A midline laparotomy lets you run the whole small bowel; for a laparoscopic-assisted resection the segment comes out through an extended umbilical port. Common practice.</figcaption></figure>`,
+anat:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Small bowel segment with mesenteric arcades, a V-shaped mesenteric excision and oblique transection lines">
+<g fill="none" stroke-linecap="round"><path d="M14 64H326" stroke="var(--muted-text)" stroke-width="24"/><path d="M14 64H326" stroke="var(--surface)" stroke-width="20"/></g>
+<g fill="none" stroke="var(--text)" stroke-width="1.25" stroke-linecap="round">
+<path d="M170 286L40 130M170 286L100 124M170 286L150 120M170 286L200 120M170 286L250 124M170 286L300 130"/>
+<path d="M28 136Q34 128 40 130Q70 108 100 124Q125 106 150 120Q175 106 200 120Q225 106 250 124Q275 108 300 130Q308 128 314 136"/>
+</g>
+<g stroke="var(--muted-text)" stroke-width="1"><path d="M30 116V78M46 114V78M62 112V78M78 110V78M94 116V78M132 112V78M150 116V78M168 110V78M186 110V78M204 116V78M222 112V78M262 112V78M278 112V78M294 116V78M310 118V78"/></g>
+<path d="M118 80L170 200L232 80" fill="none" stroke="var(--accent-text)" stroke-width="1.5" stroke-dasharray="2 3"/>
+<path d="M110 44L118 82M240 44L232 82" stroke="var(--accent-text)" stroke-width="2.5" stroke-dasharray="5 3"/>
+<text class="b" x="175" y="40" text-anchor="middle">Specimen</text>
+<path d="M186 172L234 226" fill="none" stroke="var(--muted-text)" stroke-width="1"/>
+<text class="b" x="12" y="12">Cut obliquely:</text><text x="12" y="26">take more</text><text x="12" y="40">antimesenteric border</text>
+<text class="b" x="236" y="238">V-shaped wedge;</text><text x="236" y="252">wider for cancer</text>
+<text class="b" x="12" y="160">Arcade</text>
+<text class="b" x="182" y="292">Root: SMA and SMV</text>
+</svg><figcaption>The mesentery is divided in a V so that each end keeps its arcade; for cancer the wedge widens towards the root to take the nodes. Each end is cut obliquely so the specimen takes more antimesenteric border, which the vasa recta (end arteries) reach least well. Measure what remains along the antimesenteric border, without stretching.</figcaption></figure>`}
+});
+
+P.push({
+id:'right-hemicolectomy', team:'CRS', name:'Right hemicolectomy', aka:'right hemicolectomy lap laparoscopic right colectomy caecal hepatic flexure ascending colon cancer ileocolic anastomosis medial approach cme complete mesocolic excision d2 d3 central vascular ligation henle extended right hemicolectomy',
+system:'Colorectal and small bowel', list:'elective', approach:'Laparoscopic, or open',
+aim:'Remove the right colon with its mesentery and nodes up to the named vessels, keep the duodenum, ureter and SMV safe, and join ileum to transverse colon without tension.',
+status:'Draft 0.1 · 01/12/2026 · sourced, not yet tested by you in theatre',
+houseHead:['Step','House','Guideline and trials'],
+
+steps:[
+{t:'Checks and position', how:'WHO checklist. General anaesthesia, supine, then Lloyd-Davies (house). Urinary catheter. Antibiotics within 60 minutes. Check the tumour site on the colonoscopy report and CT, and whether it was tattooed.', why:'A right-sided tumour you cannot see laparoscopically has to be found by the tattoo or the report; check before you start, not after the ports are in.'},
+{t:'Ports and laparoscopy', how:'10 mm subumbilical incision, Hasson port by open entry, CO2 pneumoperitoneum. House working ports: 12 mm, 5 mm and 5 mm over the LLQ, RLQ and RUQ, under vision. Look at the liver, peritoneum and tumour.', why:'Open entry avoids blind entry injuries. The look confirms the site and excludes peritoneal or liver disease before you commit.'},
+{t:'Medial approach', how:'Head down, left side down. Lift the ileocolic pedicle so it bowstrings off the SMV. Open the peritoneum beneath it and develop the plane between the mesocolon and the retroperitoneum from medial to lateral.', why:'Working from medial first lets you see the duodenum, right ureter and gonadal vessels before anything is divided, and ligates the vessels before the tumour is handled.', tip:'Stay on the smooth, shiny back of the mesocolon. Yellow lobulated fat means you are behind Gerota’s fascia: come back up.'},
+{t:'Safeguard the retroperitoneum', how:'As the mesocolon is lifted, keep the duodenum (D2 and D3), right ureter and right gonadal vessels down on the retroperitoneum.', why:'All three lie directly behind the plane; the duodenum is the one most often burned by an energy device working too close.'},
+{t:'Ileocolic vessels', how:'Dissect the ileocolic artery and vein to their origin at the side of the SMV. House: ligate with Grena clips and divide.', why:'This is the main pedicle of the right colon and its nodes. Seeing the SMV before clipping prevents clipping it.'},
+{t:'Lateral mobilisation', how:'Mobilise the ascending colon along the lateral peritoneal reflection to join the medial plane.', why:'With the medial plane already open, the lateral attachment is a thin sheet and the colon falls medially.'},
+{t:'Hepatic flexure and gastrocolic ligament', how:'Take down the hepatic flexure. Divide the gastrocolic ligament towards the mid transverse colon.', why:'Frees the transverse colon for the distal division and an anastomosis without tension.', tip:'Gentle traction here: the gastrocolic trunk of Henle lies at the lower border of the pancreas and tears if the flexure is pulled hard.'},
+{t:'Right colic and middle colic', how:'Ligate and divide the right colic vessels and the right branch of the middle colic vessels.', why:'Completes the vascular division for a standard right hemicolectomy. The right colic artery is variable and absent in about 1 in 11.'},
+{t:'Extract', how:'Midline mini-laparotomy (house: joining the epigastric port; confirm), wound protector, deliver the whole right colon.', why:'The protector reduces wound contamination and tumour implantation in the wound.'},
+{t:'Transect', how:'House: proximal transection 10 cm proximal to the IC valve; distal transection at the mid transverse colon. Check both ends bleed.', why:'The margins follow the vessels divided; an end that does not bleed will not heal.'},
+{t:'Anastomose', how:'House: end-to-end ileocolic anastomosis, hand-sewn, single layer interrupted 3-0 PDS. Check orientation of the mesentery before the first stitch.', why:'A twisted mesentery is the classic avoidable error of an extracorporeal anastomosis.'},
+{t:'Close', how:'Haemostasis. Close the 12 mm port fascia with 2-0 Vicryl and the mini-laparotomy with PDS 1. Skin staples and dressing.', why:'12 mm port sites herniate if left open.'}
+],
+house:[
+['Approach','Laparoscopic, medial to lateral; open, lateral to medial for locally advanced tumours','COST, COLOR and CLASICC: laparoscopic colectomy is oncologically equivalent to open, with faster recovery.'],
+['Extent of nodes','Ileocolic, right colic and right branch of middle colic divided','RELARC: CME against D2, 3-year disease-free survival 86.1% against 81.9% (HR 0.74, p = 0.06, not significant); more intraoperative vascular injury with CME (3% against 1%). Authors advise D2 routinely.'],
+['Vessel control','Grena clips (laparoscopic); doubly ligated in silk (open)','Device choice is unit preference; check the clip size fits the pedicle.'],
+['Anastomosis','Extracorporeal, end-to-end, hand-sewn, single layer interrupted 3-0 PDS','Cochrane: stapled ileocolic anastomosis leaked less than hand-sewn (2.5% against 6.0%), mostly in cancer. Your house technique differs: know the evidence, do it your consultant’s way.'],
+['Intracorporeal anastomosis','Not house practice','Meta-analysis of 7 RCTs (720 patients): no difference in leak; less ileus and wound infection and a shorter stay with intracorporeal.'],
+['Proximal margin','10 cm of ileum','ESMO 2020: at least 12 nodes for adequate staging.'],
+['Locally advanced tumour','Open; en bloc with a cuff of abdominal wall; ureteric catheter by urology','Resect adherent structures en bloc rather than separating them: adhesion may be tumour.']
+],
+
+anatomy:{
+points:[
+'SMV: the landmark for the whole operation. The ileocolic pedicle bowstrings off its right side; the mesenteric division stays to the right of it.',
+'Ileocolic artery: the constant branch of the SMA to the right colon. It may pass in front of or behind the SMV.',
+'Right colic artery: variable. In a review of 1,073 cadavers it arose from the SMA in 36.8%, the ileocolic in 31.9% and the root of the middle colic in 27.7%; it was absent in 8.9%.',
+'Middle colic artery: its right branch is divided in a standard right hemicolectomy; the trunk at its origin for an extended right hemicolectomy.',
+'Gastrocolic trunk of Henle: venous confluence at the lower border of the pancreas draining a colic vein and the right gastroepiploic vein into the SMV. Traction on the hepatic flexure tears it.',
+'Toldt’s fascia: the fused embryological plane between the mesocolon and the retroperitoneum. The duodenum, right ureter and gonadal vessels lie behind it.'
+],
+table:{title:'Vessels divided by operation', head:['Operation','Vessels','Distal division'], rows:[
+['Ileocaecal resection (benign, Crohn’s)','Close to the bowel; no high ligation','Ascending colon'],
+['Right hemicolectomy','Ileocolic, right colic, right branch of middle colic','Proximal to mid transverse colon'],
+['Extended right hemicolectomy','As above, plus the middle colic trunk','Distal transverse colon or splenic flexure']
+]},
+danger:[
+'Duodenum (D2 and D3): directly behind the mesocolon; thermal injury from an energy device.',
+'SMV and the gastrocolic trunk: bleeding from the SMV side is hard to control laparoscopically.',
+'Right ureter and gonadal vessels: on psoas, behind the plane.',
+'Head of pancreas: at the root of the middle colic and Henle’s trunk.',
+'Gallbladder and liver: at the hepatic flexure.'
+]
+},
+
+pitfalls:[
+{t:'Bleeding from Henle’s trunk or the SMV', a:'Gentle traction on the hepatic flexure; see the SMV before clipping near it.', r:'Pressure with a gauze through a port and wait. Call. Convert if it does not settle; repair under vision with 5-0 Prolene. Do not clip blindly near the SMV.'},
+{t:'Duodenal injury', a:'Keep energy devices off the duodenum; sweep it down early.', r:'Recognised: repair in two layers, consider a drain. Call. Unrecognised thermal injury presents days later as a leak.'},
+{t:'Wrong plane', a:'Smooth mesocolon above, Gerota’s fascia below; yellow lobulated fat means too deep.', r:'Come back up into the plane. A breach in the mesocolon over the tumour compromises the specimen: tell the senior and note it.'},
+{t:'Ureteric or gonadal injury', a:'Identify them as you develop the medial plane.', r:'Ureter: call urology for repair over a stent. Gonadal vein bleeding: clip or tie.'},
+{t:'Twisted anastomosis', a:'Line up the cut edges of the mesentery before the first stitch.', r:'Take it down and redo it.'},
+{t:'Tumour cannot be found', a:'Check the tattoo and colonoscopy report before starting.', r:'On-table colonoscopy. Do not resect the wrong segment on a guess.'},
+{t:'Tumour invading adjacent structures', a:'Review the CT: duodenum, pancreas, abdominal wall, Gerota’s fascia.', r:'En bloc resection of the adherent structure. Convert to open. Call.'},
+{t:'Anastomotic leak', a:'Well-perfused, tension-free ends; correct orientation.', r:'Day 3–7 tachycardia, fever, ileus, rising CRP: CT with contrast. Contained: antibiotics and drainage. Peritonitis: laparotomy, take down, end ileostomy.'}
+],
+call:['Bleeding near the SMV or Henle’s trunk','Duodenal or ureteric injury','Tumour fixed to duodenum, pancreas or abdominal wall','Tumour not found','A dusky end after division','Unexpected metastases'],
+
+setup:{
+theatre:['Lloyd-Davies (house), both arms tucked','Urinary catheter','Surgeon and camera on the patient’s left; screen on the right','Tilt: head down, left side down for the medial approach'],
+kit:['Laparoscopic stack, 10 mm Hasson port, 12 mm and two 5 mm ports','Energy device','Grena clips (house)','Wound protector','3-0 PDS for the anastomosis','2-0 Vicryl for the 12 mm port fascia; PDS 1 for the mini-laparotomy','Skin stapler'],
+standby:['Laparotomy set','Linear cutter for a stapled anastomosis','5-0 Prolene and vascular instruments','Colonoscope for on-table localisation']
+},
+
+consent:{
+note:`Consent for laparoscopic right hemicolectomy, possible open operation
+Diagnosis and indication explained: [[adenocarcinoma of hepatic flexure, MDT decision for surgery]]
+Nature of operation explained: keyhole operation under general anaesthesia to remove the right side of the large bowel with its lymph nodes and the end of the small bowel, then join the small bowel to the large bowel; a [[5 to 7 cm]] cut near the umbilicus to remove the bowel; possible conversion to open
+Alternatives discussed: [[open operation]]; [[non-operative treatment: not curative]]
+Benefits: removal of the cancer; lymph node staging to guide further treatment
+General risks: bleeding, wound infection, chest infection, deep vein thrombosis and pulmonary embolism, cardiac events
+Anaesthetic risks in brief; anaesthetist to discuss in detail
+Specific risks: anastomotic leak needing further operation and possible stoma, injury to duodenum, ureter, blood vessels or other bowel, prolonged ileus, intra-abdominal collection, incisional hernia, looser bowel motions
+Risk of death explained
+Risks as charted in consent form acknowledged
+Patient showed good understanding, questions answered
+Consent signed`,
+figures:[
+['Leak, stapled against hand-sewn ileocolic anastomosis','2.5% against 6.0%','Cochrane review; cancer subgroup 1.3% against 6.7%'],
+['Surgical complications within 30 days','20–22%','RELARC, 995 laparoscopic right colectomies'],
+['Clavien-Dindo grade III–IV','1–3%','RELARC, CME against D2'],
+['Leak, intracorporeal against extracorporeal anastomosis','No difference','Meta-analysis, 7 RCTs, 720 patients']
+],
+versus:'If asked why not open: equivalent cancer outcomes with faster recovery (COST, COLOR, CLASICC). If asked about the join: house is hand-sewn; the Cochrane review favours stapled after cancer resection.'
+},
+
+notes:{
+findings:`[[Tumour at hepatic flexure]]
+[[No liver or peritoneal metastases]]
+[[Congenital adhesions between transverse colon and D2]]
+[[Specimen: 2 cm near-circumferential tumour at hepatic flexure, a few shotty lymph nodes in the mesentery, multiple diverticula in ascending colon]]`,
+procedure:`Supine, general anaesthesia, Lloyd-Davies position
+10 mm subumbilical incision, Hasson trocar inserted by {{open method}}, CO2 pneumoperitoneum created
+[[12 mm, 5 mm and 5 mm]] working ports inserted over [[LLQ, RLQ and RUQ]] {{under vision}}
+Laparoscopy performed with above findings
+Medial approach
+{{Right ureter, right gonadal vessels and duodenum safeguarded}}
+Ileocolic vessels ligated with [[Grena clips]] and divided
+Ascending colon mobilised along lateral peritoneal reflection
+Hepatic flexure taken down
+Gastrocolic ligament divided
+Right colic and right branch of middle colic vessels ligated and divided
+Midline mini-laparotomy incision [[joining epigastric port]], peritoneal cavity entered
+Entire right colon delivered to skin within wound protector
+Proximal transection [[10 cm]] proximal to IC valve
+Distal transection at [[mid transverse colon]]
+{{Both ends well perfused}}
+End-to-end ileocolic anastomosis with [[3-0 PDS]] single layer interrupted, {{mesentery correctly orientated}}
+Haemostasis secured
+[[12 mm]] port fascia closed with [[2-0 Vicryl]]
+Midline mini-laparotomy wound closed with [[PDS 1]]
+Skin closed with skin stapler
+Dressing
+{{Swab, needle and instrument counts correct}}`,
+decisions:[
+['Stapled anastomosis','Side-to-side ileocolic anastomosis with [[linear cutter 75 mm]], common enterotomy closed with [[linear stapler]], {{staple line checked for bleeding}}'],
+['Extended right hemicolectomy','Middle colic [[trunk]] ligated at origin, distal transection at [[distal transverse colon]]'],
+['Mesenteric defect closed','Mesenteric defect closed with [[3-0 Vicryl]] continuous']
+],
+deviations:[
+['Open, locally advanced',`[[Ureteric catheter and Foley inserted by urology]]
+Supine, Ryle's tube inserted, midline incision, peritoneum entered
+[[Adhesiolysis]]
+Lateral to medial approach
+Gastrocolic ligament dissected, lesser sac entered, hepatic flexure taken down
+Right colon and terminal ileum mobilised [[with a cuff of lateral abdominal wall]] en bloc
+{{Duodenum and right ureter safeguarded}}
+Dissection laterally to mid transverse colon
+Right branch of middle colic, right colic and ileocolic vessels doubly ligated with [[silk]] ties and divided
+Mesentery controlled in between ligatures
+Right hemicolectomy performed
+[[Anastomosis and closure: not in the template photo, add from your senior]]`],
+['Converted to open',`Converted to open in view of [[__]]
+[[Midline]] laparotomy
+Senior kindly scrubbed in`],
+['Bleeding from Henle’s trunk',`Bleeding from [[gastrocolic trunk of Henle]] during [[hepatic flexure mobilisation]]
+Pressure applied, senior kindly scrubbed in
+[[Controlled with 5-0 Prolene]], {{SMV intact}}`],
+['Senior called',`Senior kindly scrubbed in at [[__:__]]
+[[Dr __]] continued as chief surgeon`]
+],
+postop:`[[Free fluids D1, diet as tolerated]]
+IVF until tolerating
+Analgesics regular and PRN
+[[BP/P Q1H x4 then Q4H if stable]]
+Strict I/O, inform if UO < 0.5 ml/kg/h
+Remove urinary catheter [[D1]]
+Chest physio, early mobilisation, DVT prophylaxis as assessed
+Inform if T > 38, P > 100, abdominal distension or increasing pain`,
+discharge:`Home when DAT, BO, pain controlled on oral analgesia, [[D4 to D7]]
+FU surgical clinic [[2 weeks]], trace histology
+[[Refer oncology as per MDT]]
+To return if fever, abdominal pain, vomiting or wound discharge`
+},
+
+viva:[
+['CME or D2 for right colon cancer?','RELARC randomised 1,072 patients: 3-year disease-free survival 86.1% with CME against 81.9% with D2 (HR 0.74, p = 0.06), overall survival not different. CME had more intraoperative vascular injury (3% against 1%) but fewer grade III–IV complications. The authors advise D2 routinely and CME for obvious mesocolic node disease. CME specimens do carry more mesocolon and nodes (median 30 against 18 in the Erlangen–Leeds comparison).'],
+['Which vessels do you divide, and which is unreliable?','Ileocolic, right colic and the right branch of the middle colic. The right colic is the variable one: from the SMA in about 37%, the ileocolic in 32%, the middle colic root in 28%, and absent in 9%.'],
+['What is Henle’s trunk and why does it matter?','A short venous trunk at the lower border of the pancreas joining a colic vein and the right gastroepiploic vein to the SMV. Pulling on the hepatic flexure or transverse mesocolon avulses it, and the bleeding comes from the SMV side. Pressure, call, and convert if it does not settle.'],
+['Laparoscopic or open?','COST, COLOR and CLASICC: equivalent oncological outcomes with faster recovery laparoscopically. Open for locally advanced tumours needing en bloc resection, as in the house open template.'],
+['How many nodes, and why?','At least 12 (ESMO 2020). Fewer than 12 under-stages the cancer and is a high-risk feature in stage II when deciding on adjuvant chemotherapy.'],
+['Obstructing caecal cancer in a fit patient?','Right hemicolectomy with primary anastomosis: WSES treats one-stage resection as standard for all but the frailest. End ileostomy if unstable or the bowel is poor.'],
+['Intracorporeal or extracorporeal anastomosis?','Meta-analysis of 7 RCTs: no difference in leak; intracorporeal gave less ileus, fewer wound infections and a shorter stay by about half a day. House is extracorporeal.'],
+['Leak after a right hemicolectomy?','Day 3–7: tachycardia, fever, ileus, rising CRP. CT with contrast. Contained collection: antibiotics and percutaneous drainage. Peritonitis or instability: laparotomy, take down the anastomosis, end ileostomy, with or without a mucous fistula.']
+],
+
+sources:{
+steps:[
+'House technique: senior’s CMS personal templates “Lap R Hemicolectomy” and “Right hemicolectomy” (YO Templates). The open template photo ends before the anastomosis and closure.',
+'Port sites as written in the template: LLQ, RLQ and RUQ, with the mini-laparotomy “joining epigastric port”. Confirm these with your senior.',
+'Tips marked with a lamp are craft points. Treat them as unverified until you have tried them.'],
+anatomy:[
+'<a href="https://doi.org/10.1007/s10151-017-1717-6">Haywood M et al. Right colic artery anatomy: a systematic review of cadaveric studies. Tech Coloproctol 2017;21:937–943</a>: 10 studies, 1,073 cadavers.',
+'Henle’s trunk, Toldt’s fascia and retroperitoneal relations: standard texts.'],
+pitfalls:['<a href="https://doi.org/10.1016/S1470-2045(20)30685-9">Xu L et al. RELARC short-term outcomes. Lancet Oncol 2021;22:391–401</a>: vascular injury 3% with CME against 1% with D2.','Bleeding, duodenal and leak management: standard practice.'],
+setup:['House set-up: senior’s CMS template “Lap R Hemicolectomy”. Team positions are common practice, not from the template.'],
+consent:[
+'<a href="https://doi.org/10.1002/14651858.CD004320.pub3">Choy PY et al. Stapled versus handsewn methods for ileocolic anastomoses. Cochrane Database Syst Rev</a>.',
+'<a href="https://doi.org/10.1016/S1470-2045(20)30685-9">Xu L et al. RELARC short-term outcomes. Lancet Oncol 2021</a>.',
+'<a href="https://doi.org/10.1159/000541373">Wei P et al. Intracorporeal versus extracorporeal anastomosis in laparoscopic right hemicolectomy: meta-analysis of RCTs. Dig Surg 2024;41:224–244</a>.'],
+notes:['Wording follows the senior’s CMS personal template “Lap R Hemicolectomy”; the open deviation follows “Right hemicolectomy” as far as the photo shows. Orders and discharge use common HA short forms.'],
+viva:[
+'<a href="https://doi.org/10.1200/JCO.24.00393">Lu J et al. Extent of lymphadenectomy for right-sided colon cancer: the RELARC trial. J Clin Oncol 2024;42:3957–3966</a>.',
+'<a href="https://doi.org/10.1200/JCO.2009.24.1448">West NP et al. CME with central vascular ligation produces an oncologically superior specimen. J Clin Oncol 2010;28:272–278</a>.',
+'Clinical Outcomes of Surgical Therapy Study Group (COST). N Engl J Med 2004;350:2050–2059. Buunen M et al. (COLOR). Lancet Oncol 2009;10:44–52. Guillou PJ et al. (CLASICC). Lancet 2005;365:1718–1726.',
+'Argilés G et al. Localised colon cancer: ESMO Clinical Practice Guidelines. Ann Oncol 2020;31:1291–1305.',
+'Pisano M et al. 2017 WSES guidelines on colon and rectal cancer emergencies: obstruction and perforation. World J Emerg Surg 2018;13:36.',
+'Wei P et al. Dig Surg 2024, as above.']
+},
+
+dg:{
+setup:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Port sites, extraction incision and team positions for laparoscopic right hemicolectomy">
+<g fill="none" stroke="var(--muted-text)" stroke-width="1.5"><circle cx="170" cy="24" r="14"/><path d="M122 44H218Q226 44 226 52V188Q226 196 218 196H122Q114 196 114 188V52Q114 44 122 44Z"/><path d="M136 196L108 288M204 196L232 288"/><circle cx="170" cy="118" r="2.5"/></g>
+<path d="M170 88V122" stroke="var(--accent-text)" stroke-width="3" stroke-linecap="round"/>
+<g fill="var(--surface)" stroke="var(--accent-text)" stroke-width="2"><circle cx="170" cy="134" r="5"/><circle cx="206" cy="168" r="6"/><circle cx="136" cy="168" r="4"/><circle cx="136" cy="74" r="4"/></g>
+<g fill="var(--surface-high)" stroke="var(--border)" stroke-width="1"><rect x="12" y="20" width="84" height="30" rx="4"/><rect x="244" y="118" width="84" height="30" rx="4"/><rect x="244" y="232" width="84" height="30" rx="4"/></g>
+<text class="b" x="54" y="39" text-anchor="middle">Screen</text><text class="b" x="286" y="137" text-anchor="middle">Surgeon</text><text class="b" x="286" y="251" text-anchor="middle">Camera</text>
+<g fill="none" stroke="var(--muted-text)" stroke-width="1"><path d="M131 75L76 88"/><path d="M131 169L76 178"/><path d="M164 134L92 126"/><path d="M213 170L242 190"/><path d="M175 96L242 76"/></g>
+<text class="b" x="12" y="92">RUQ 5 mm</text>
+<text class="b" x="12" y="182">RLQ 5 mm</text>
+<text class="b" x="12" y="130">Camera 10 mm,</text><text x="12" y="144">open entry</text>
+<text class="b" x="244" y="200">LLQ 12 mm</text>
+<text class="b" x="244" y="72">Mini-laparotomy</text><text x="244" y="86">for extraction</text>
+</svg><figcaption>Lloyd-Davies, as in the template. Camera port below the umbilicus by open entry; a 12 mm port in the left lower quadrant and 5 mm ports in the right lower and right upper quadrants, as the template states. The colon comes out through a midline mini-laparotomy. Surgeon and camera on the patient’s left with the screen opposite is common practice, not from the template.</figcaption></figure>`,
+anat:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Right colon blood supply and lines of division for a right hemicolectomy">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M322 56H112Q72 56 72 96V232Q72 260 98 260Q118 260 118 242" stroke="var(--muted-text)" stroke-width="26"/>
+<path d="M322 56H112Q72 56 72 96V232Q72 260 98 260Q118 260 118 242" stroke="var(--surface)" stroke-width="22"/>
+<path d="M120 240Q154 234 196 246" stroke="var(--muted-text)" stroke-width="14"/>
+<path d="M120 240Q154 234 196 246" stroke="var(--surface)" stroke-width="10"/>
+</g>
+<path d="M190 84V228" stroke="var(--muted-text)" stroke-width="5" stroke-linecap="round"/>
+<path d="M206 84V228" stroke="var(--text)" stroke-width="2.5" stroke-linecap="round"/>
+<g fill="none" stroke="var(--text)" stroke-width="1.5" stroke-linecap="round"><path d="M206 92Q204 80 198 74"/><path d="M198 74Q166 80 132 72"/><path d="M198 74Q232 80 272 72"/><path d="M206 132Q150 128 90 142"/><path d="M206 176Q160 196 116 230"/></g>
+<path d="M200 76Q182 100 180 140V210Q178 226 166 232" fill="none" stroke="var(--accent-text)" stroke-width="1.25" stroke-dasharray="2 3"/>
+<path d="M200 34V76" stroke="var(--accent-text)" stroke-width="2.5" stroke-dasharray="5 3"/>
+<path d="M166 226V256" stroke="var(--accent-text)" stroke-width="2.5" stroke-dasharray="5 3"/>
+<path d="M166 260V270" stroke="var(--muted-text)" stroke-width="1"/>
+<text class="b" x="100" y="96">Middle colic,</text><text x="100" y="110">right branch</text>
+<text class="b" x="100" y="126">Right colic</text>
+<text class="b" x="100" y="178">Ileocolic</text>
+<text x="174" y="164" text-anchor="end">SMV</text><text x="214" y="164">SMA</text>
+<text class="b" x="210" y="16">Distal line:</text><text x="210" y="30">mid transverse colon</text>
+<text class="b" x="100" y="284">Ileum divided 10 cm</text><text x="100" y="298">from the valve</text>
+</svg><figcaption>Anterior view; the patient’s right is on your left. A standard right hemicolectomy divides the ileocolic, right colic and right branch of the middle colic vessels, with the mesentery (dotted) cut along the right side of the SMV. The right colic artery varies: it arises from the SMA in about 37%, the ileocolic in 32% and the middle colic root in 28%, and is absent in 9%.</figcaption></figure>`}
+});
+
+P.push({
+id:'colonoscopy-polypectomy', team:'CRS', name:'Colonoscopy and polypectomy', aka:'colonoscopy polypectomy polyp cold snare hot snare emr endoscopic mucosal resection adenoma serrated pedunculated tattoo bowel preparation boston caecal intubation adenoma detection rate withdrawal time surveillance lower gi endoscopy perforation post-polypectomy bleeding',
+system:'Endoscopy', list:'elective', approach:'Endoscopic',
+aim:'Reach the caecum, see all of the mucosa on the way out, and remove each polyp completely with the safest technique for its size and type.',
+status:'Draft 0.1 · 01/12/2026 · sourced, not yet tested by you in the endoscopy room',
+houseTitle:'Practice and evidence', houseLead:'No senior template yet: the middle column is common practice for you to correct to your unit’s.', houseHead:['Step','Common practice','Guideline'],
+
+steps:[
+{t:'Before you start', how:'Check the indication, bowel preparation, consent, allergies and antithrombotics. Polypectomy counts as a high-risk procedure for antithrombotic planning. Agree the sedation plan; monitoring on.', why:'Stopping the wrong drug risks a stroke or stent thrombosis; continuing the wrong one risks delayed bleeding.'},
+{t:'Position and examine', how:'Left lateral, knees flexed. Inspect the perianal skin and do a digital rectal examination.', why:'Finds low rectal lesions the scope can pass, and lubricates the canal.'},
+{t:'Insert', how:'Minimal insufflation (CO2 if available). Steer with torque and tip; withdraw to straighten the sigmoid; use position change or abdominal pressure for loops.', why:'Loops cause pain and perforation: pushing against a fixed loop transmits force to the bowel wall.', tip:'If the tip moves backwards as you push, you are forming a loop. Pull back until the tip moves one-to-one with your hand.'},
+{t:'Confirm the caecum', how:'Identify the appendiceal orifice, IC valve and triradiate fold, and photograph them. Intubate the terminal ileum if indicated.', why:'Caecal intubation needs photographic proof; light in the right iliac fossa is not proof.'},
+{t:'Withdraw and inspect', how:'At least 6 minutes on withdrawal in a negative procedure: flatten folds, wash and suction, change position. Score the preparation on the Boston scale.', why:'Withdrawal time and adenoma detection go together. A poorly prepared colon is not a normal colonoscopy.'},
+{t:'Assess each polyp', how:'Size against the open snare or forceps, Paris shape, surface pattern. Look for signs of deep invasion: depression, non-lifting, disrupted pit or vessel pattern.', why:'A lesion that may be invasive should not be snared piecemeal: biopsy, tattoo and refer for en bloc resection or surgery.'},
+{t:'Resect by size and type', how:'Up to 9 mm: cold snare with a 1–2 mm margin. Non-pedunculated adenoma 10–19 mm: hot snare, with a submucosal lift. Serrated lesion without dysplasia: cold snare or cold EMR at any size. 20 mm or more: EMR by a trained endoscopist. Pedunculated: hot snare, with a loop, clips or adrenaline first if the head is 20 mm or more or the stalk 10 mm or more.', why:'ESGE 2024. Cold biopsy forceps leave too much behind and are not recommended.'},
+{t:'Check the defect and retrieve', how:'Look at the defect for residual polyp and for the target sign of muscle injury. Clip a deep injury. After EMR of a lesion of 20 mm or more in the right colon, close the defect with clips. Retrieve the polyp for histology.', why:'A target sign means the muscularis propria is cut: close it now or it perforates later. Clip closure after right-sided EMR reduces delayed bleeding.'},
+{t:'Tattoo when needed', how:'For lesions that may need surgery or relocation: a saline bleb first, then ink (common practice: [[2–3 cm distal, in 2–3 quadrants]]). Record where the tattoo is in relation to the lesion.', why:'A flat lesion cannot be felt laparoscopically. Ink placed carelessly stains the field and misleads the surgeon.'},
+{t:'Retroflex and finish', how:'Retroflex in the rectum. Decompress the colon on the way out. Report extent, preparation, withdrawal time, findings, therapy and the surveillance plan.', why:'Retroflexion shows the anorectal junction; decompression reduces pain after the procedure.'}
+],
+house:[
+['Caecal intubation','Photograph the landmarks','BSG 2016: at least 90% unadjusted (aspirational 95%), with photographic proof.'],
+['Adenoma detection rate','Know your own','BSG 2016: at least 15% (aspirational 20%). ESGE uses 25%.'],
+['Withdrawal time','At least 6 minutes','BSG 2016: mean at least 6 minutes in negative procedures (aspirational 10).'],
+['Rectal retroversion','Routine','BSG 2016: at least 90%.'],
+['Polyps up to 9 mm','Cold snare','ESGE 2024: cold snare with a 1–2 mm margin (strong, high quality). Not cold biopsy forceps.'],
+['Non-pedunculated adenoma 10–19 mm','Hot snare','ESGE 2024 (strong, high quality). ESGE 2017: consider a submucosal injection first.'],
+['Serrated lesion without dysplasia','Cold snare or cold EMR','ESGE 2024, any size (strong, moderate quality).'],
+['20 mm or more, non-pedunculated','EMR; snare-tip soft coagulation of the margins','ESGE 2024; clip closure of the defect in the right colon (strong, high quality).'],
+['Pedunculated, head 20 mm or stalk 10 mm or more','Loop or clips, with or without adrenaline, before hot snare','ESGE 2017 (strong, moderate quality).'],
+['Antiplatelets','Continue aspirin; stop P2Y12 inhibitors 7 days before','BSG–ESGE 2021: polypectomy is high-risk. If thrombotic risk is high, for example a recent coronary stent, discuss with the cardiologist.'],
+['Anticoagulants','[[Per BSG–ESGE 2021 table]]','BSG–ESGE 2021: warfarin stopped 5 days before, bridged if thrombotic risk is high; DOAC timing depends on the drug and renal function.'],
+['Surveillance','Per BSG 2020','High risk (two or more premalignant polyps including one advanced, or five or more): one colonoscopy at 3 years. After cancer resection: at 1 year, then 3 years later.']
+],
+
+anatomy:{
+points:[
+'Rectum: three valves of Houston. Retroflex to see the anorectal junction.',
+'Sigmoid: mobile on its mesentery, where most loops form. Diverticular disease narrows and fixes it.',
+'Descending colon: retroperitoneal and straight. The splenic flexure is high and acute.',
+'Transverse colon: triangular lumen; mobile, and can sag into the pelvis.',
+'Hepatic flexure: the blue shadow of the liver through the wall.',
+'Caecum: the triradiate fold where the taeniae meet, the appendiceal orifice and the IC valve on its fold. It has the thinnest wall in the colon.'
+],
+table:{title:'Technique by size and type (ESGE 2024)', head:['Lesion','Technique','Note'], rows:[
+['Up to 5 mm','Cold snare','1–2 mm margin; not cold forceps'],
+['6–9 mm','Cold snare','1–2 mm margin'],
+['10–19 mm, non-pedunculated adenoma','Hot snare','Consider a submucosal lift'],
+['Serrated, no dysplasia, any size','Cold snare or cold EMR','Piecemeal acceptable'],
+['20 mm or more, non-pedunculated','Hot EMR','Treat margins; clip the defect in the right colon'],
+['Suspected superficial invasion','En bloc: EMR, ESD or surgery','Do not piecemeal; biopsy, tattoo, refer']
+]},
+danger:[
+'Caecum and right colon: thin wall; deep thermal injury perforates.',
+'Sigmoid with diverticular disease: narrow, fixed, easy to perforate with force.',
+'Spleen: traction at the splenic flexure can tear its capsule; rare, but presents with pain and falling haemoglobin.',
+'Right colon after large EMR: delayed bleeding.'
+]
+},
+
+pitfalls:[
+{t:'Perforation', a:'Do not push against resistance; look for the target sign after every hot resection.', r:'Seen at the time: close with clips, switch to CO2, antibiotics, surgical review. Pain, distension or free air afterwards: CT and surgical review. Call.'},
+{t:'Immediate bleeding', a:'Prophylaxis for large pedunculated polyps.', r:'Snare-tip soft coagulation, clips or adrenaline injection. For a bleeding stalk, re-grasp it with the snare and hold.'},
+{t:'Delayed bleeding', a:'Clip closure after right-sided EMR; a clear antithrombotic plan.', r:'Most stop. Resuscitate; repeat colonoscopy and clip if bleeding continues.'},
+{t:'Post-polypectomy syndrome', a:'Submucosal lift before hot snare of flat or sessile lesions.', r:'Pain, fever and localised tenderness without free air: CT to exclude perforation, antibiotics, bowel rest.'},
+{t:'Looping and pain', a:'Withdraw to straighten; position change; abdominal pressure.', r:'Stop rather than push through pain. CT colonography or a more experienced colonoscopist.'},
+{t:'Incomplete resection', a:'A 1–2 mm margin of normal mucosa; inspect the defect.', r:'Snare the remnant now; mark the site; early check endoscopy.'},
+{t:'Poor preparation', a:'Split-dose preparation and diet advice.', r:'Report it honestly and repeat; do not call it normal.'}
+],
+call:['Perforation','Bleeding you cannot control','A lesion that may be invasive','Failed caecal intubation with a significant indication','A distressed patient under sedation'],
+
+setup:{
+theatre:['Endoscopy room; patient left lateral on a trolley','Oxygen, suction, continuous saturation and blood pressure monitoring','Endoscopist behind the patient, screen across the trolley; assistant alongside for the snare and clips','CO2 insufflation if available'],
+kit:['Colonoscope','Cold and hot snares','Injection needle; saline with a dye; dilute adrenaline','Clips and detachable loops','Polyp trap and specimen pots','Tattoo ink','Diathermy unit with endoscopic settings'],
+standby:['Reversal agents: naloxone and flumazenil','Extra clips for defect closure']
+},
+
+consent:{
+note:`Consent for colonoscopy [[and polypectomy]] under [[sedation]]
+Indication explained: [[change in bowel habit / positive FIT / polyp surveillance]]
+Nature of procedure explained: flexible camera passed through the back passage to examine the large bowel; biopsies and removal of polyps if found; tattoo if needed
+Alternatives discussed: [[CT colonography: no biopsy or polyp removal]]
+Benefits: diagnosis; removing polyps lowers bowel cancer risk
+Risks: discomfort and bloating; bleeding, especially after polyp removal, which may be delayed; perforation, which may need an operation; reaction to sedation; missed lesions; incomplete examination
+Risks as charted in consent form acknowledged
+Patient showed good understanding, questions answered
+Consent signed`,
+figures:[
+['Perforation, all colonoscopies','0.5 per 1,000','Meta-analysis of 21 population-based studies'],
+['Perforation with polypectomy','0.8 per 1,000','Same'],
+['Bleeding after polypectomy','9.8 per 1,000','Same'],
+['Death','2.9 per 100,000','Same']
+],
+versus:'Complications were lower for screening and surveillance than for diagnostic colonoscopy. Against CT colonography: it cannot take biopsies or remove polyps, so a positive scan leads to colonoscopy anyway.'
+},
+
+notes:{
+findings:`[[Bowel preparation: Boston 3-3-3]]
+[[Caecum reached at __ min, confirmed by appendiceal orifice and IC valve (photographed)]]
+[[TI intubated, normal]]
+[[8 mm 0-Is polyp at 30 cm, sigmoid colon]]
+[[Scattered sigmoid diverticula]]
+[[No other lesion]]`,
+procedure:`{{Identity, consent and antithrombotic status checked}}
+[[Midazolam 2 mg IV, pethidine 25 mg IV]], monitored throughout
+Left lateral position, DRE normal
+Scope inserted to caecum, [[CO2 insufflation]]
+Withdrawal time [[__ min]]
+[[Polyp removed by cold snare with 1–2 mm margin, en bloc]]
+{{Defect inspected: no residual polyp, no target sign}}
+[[Polyp retrieved for histology]]
+Retroflexion in rectum: [[normal]]
+Colon decompressed on withdrawal
+{{Patient stable throughout}}`,
+decisions:[
+['Hot snare with lift','[[15 mm]] 0-Is adenoma at [[hepatic flexure]], submucosal lift with [[saline and dye]], resected by hot snare en bloc, {{defect inspected, no target sign}}'],
+['Pedunculated polyp','[[25 mm]] head, [[12 mm]] stalk at [[sigmoid]], [[detachable loop]] placed at base of stalk, resected by hot snare above the loop'],
+['Tattoo','Lesion tattooed: saline bleb then ink, [[3 cm distal]], [[3 quadrants]]'],
+['Biopsy only','[[25 mm]] lesion with features of deep invasion ([[depressed area, non-lifting]]); biopsies taken, tattooed, for MDT']
+],
+deviations:[
+['Perforation',`[[Target sign / 5 mm perforation]] at [[sigmoid]] after [[hot snare]]
+Closed with [[3]] clips, CO2 insufflation
+IV antibiotics, surgical team informed, [[CT abdomen]]`],
+['Bleeding',`Immediate bleeding after polypectomy
+Controlled with [[clips / adrenaline injection / snare-tip coagulation]]`],
+['Incomplete',`Caecum not reached due to [[looping / poor preparation / patient discomfort]]
+Reached [[splenic flexure]]
+[[CT colonography]] arranged`]
+],
+postop:`Obs [[Q30min x2 then Q1H]] until recovered from sedation
+Resume diet when awake
+[[Restart antithrombotics: __]]
+Inform if abdominal pain, distension, fever or PR bleeding`,
+discharge:`Home with escort after recovery from sedation; no driving for 24 h
+Trace histology; surveillance per BSG 2020
+To return if severe abdominal pain, fever or heavy PR bleeding`
+},
+
+viva:[
+['How do you remove a 15 mm sessile adenoma in the transverse colon?','Hot snare (ESGE 2024: strong, high quality), after a submucosal lift because the colon wall is thin. Check the defect for residual polyp and the target sign.'],
+['A pedunculated polyp with a 12 mm stalk?','Hot snare, after prophylaxis: a detachable loop or clips on the stalk, with or without adrenaline (ESGE 2017), because a thick stalk carries a feeding artery.'],
+['Patient on clopidogrel for a stent; polypectomy planned?','Polypectomy is high-risk (BSG–ESGE 2021). Continue aspirin. Stop clopidogrel 7 days before if thrombotic risk is low; if high, such as a recent coronary stent, discuss with the cardiologist before stopping it. Diagnostic colonoscopy with biopsy is low-risk and needs no change.'],
+['What are the UK colonoscopy standards?','BSG 2016: caecal intubation at least 90% (95% aspirational), adenoma detection at least 15% (20%), mean withdrawal at least 6 minutes in negative procedures (10), rectal retroversion at least 90%, adequate preparation at least 90%.'],
+['Surveillance after polypectomy?','BSG 2020: one colonoscopy at 3 years for high-risk findings, which means two or more premalignant polyps including at least one advanced, or five or more premalignant polyps. After cancer resection: colonoscopy at 1 year, then 3 years later.'],
+['A malignant polyp has been removed. Is that enough?','MDT decision on the pathology. Pedunculated: Haggitt level. Sessile: Kikuchi depth (sm1–sm3). Favourable: removed en bloc with a clear margin, well or moderately differentiated, no lymphovascular invasion, little budding, shallow invasion. Otherwise, consider surgery.'],
+['You see a perforation during colonoscopy. What now?','Stop insufflating air; switch to CO2. Small defect: close with clips. Antibiotics, surgical review, CT. Operate for a large or unclosable defect, peritonitis, or deterioration.']
+],
+
+sources:{
+steps:[
+'<a href="https://doi.org/10.1055/a-2304-3219">Ferlitsch M et al. Colorectal polypectomy and EMR: ESGE Guideline, update 2024. Endoscopy 2024;56:516–545</a>.',
+'<a href="https://doi.org/10.1055/s-0043-102569">Ferlitsch M et al. Colorectal polypectomy and EMR: ESGE Clinical Guideline. Endoscopy 2017;49:270–297</a>: pedunculated prophylaxis; submucosal lift for 10–19 mm.',
+'<a href="https://doi.org/10.1136/gutjnl-2016-312044">Rees CJ et al. UK key performance indicators and quality assurance standards for colonoscopy. Gut 2016;65:1923–1929</a>.',
+'Tattoo placement is common practice; no single trial behind the distance.',
+'Tips marked with a lamp are craft points. Treat them as unverified until you have tried them.'],
+anatomy:['ESGE 2024, as above, for the table. Colonic landmarks: standard texts.'],
+pitfalls:['ESGE 2024, as above.','<a href="https://doi.org/10.1038/ajg.2016.234">Reumkens A et al. Post-colonoscopy complications: systematic review and meta-analysis of population-based studies. Am J Gastroenterol 2016;111:1092–1101</a>.'],
+setup:['Common practice; units vary.'],
+consent:['<a href="https://doi.org/10.1038/ajg.2016.234">Reumkens A et al. Am J Gastroenterol 2016</a>: 21 studies.'],
+notes:['Report wording is common practice for you to correct: no senior template yet.'],
+viva:[
+'<a href="https://doi.org/10.1136/gutjnl-2021-325184">Veitch AM et al. BSG–ESGE guideline on antiplatelets and anticoagulants in endoscopy. Gut 2021;70:1611–1628</a>.',
+'<a href="https://doi.org/10.1136/gutjnl-2019-319858">Rutter MD et al. BSG/ACPGBI/PHE post-polypectomy and post-colorectal cancer resection surveillance guidelines. Gut 2020;69:201–223</a>.',
+'BSG 2016 and ESGE 2017 and 2024, as above.',
+'Malignant polyp features (Haggitt, Kikuchi): standard pathology teaching; the MDT decides.']
+},
+
+dg:{
+setup:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Endoscopy room layout for colonoscopy">
+<rect x="116" y="58" width="108" height="214" rx="8" fill="none" stroke="var(--muted-text)" stroke-width="1.5"/>
+<g fill="none" stroke="var(--muted-text)" stroke-width="1.5"><circle cx="170" cy="84" r="14"/><path d="M146 104Q140 170 150 236Q170 252 190 236Q200 170 194 104Q170 94 146 104Z"/></g>
+<circle cx="190" cy="212" r="4" fill="var(--accent-text)"/>
+<g fill="var(--surface-high)" stroke="var(--border)" stroke-width="1"><rect x="12" y="140" width="84" height="30" rx="4"/><rect x="244" y="182" width="84" height="30" rx="4"/><rect x="244" y="240" width="84" height="30" rx="4"/><rect x="128" y="14" width="84" height="30" rx="4"/></g>
+<text class="b" x="54" y="159" text-anchor="middle">Screen</text><text class="b" x="286" y="201" text-anchor="middle">Endoscopist</text><text class="b" x="286" y="259" text-anchor="middle">Assistant</text><text class="b" x="170" y="33" text-anchor="middle">Nurse</text>
+<path d="M194 212L242 198" fill="none" stroke="var(--muted-text)" stroke-width="1"/>
+<text x="244" y="132">Patient left</text><text x="244" y="146">lateral, back</text><text x="244" y="160">to the endoscopist</text>
+</svg><figcaption>Left lateral, back towards the endoscopist, with the screen across the trolley. A nurse watches the airway and monitoring at the head; an assistant works the snare and clips. Common practice; units vary.</figcaption></figure>`,
+anat:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Colon from rectum to caecum with endoscopic landmarks">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M170 294V258Q170 236 200 234Q252 232 256 206Q258 186 290 170V62Q290 40 268 40H74Q50 40 50 64V222Q50 250 74 250Q92 250 92 232" stroke="var(--muted-text)" stroke-width="26"/>
+<path d="M170 294V258Q170 236 200 234Q252 232 256 206Q258 186 290 170V62Q290 40 268 40H74Q50 40 50 64V222Q50 250 74 250Q92 250 92 232" stroke="var(--surface)" stroke-width="22"/>
+<path d="M94 226Q120 214 148 222" stroke="var(--muted-text)" stroke-width="12"/>
+<path d="M94 226Q120 214 148 222" stroke="var(--surface)" stroke-width="8"/>
+</g>
+<circle cx="66" cy="240" r="4" fill="var(--accent-text)"/>
+<text class="b" x="170" y="22" text-anchor="middle">Transverse: triangular folds; can sag</text>
+<text class="b" x="78" y="76">Hepatic flexure:</text><text x="78" y="90">liver shadow</text>
+<text class="b" x="272" y="76" text-anchor="end">Splenic flexure:</text><text x="272" y="90" text-anchor="end">high and acute</text>
+<text class="b" x="272" y="136" text-anchor="end">Descending:</text><text x="272" y="150" text-anchor="end">fixed, straight</text>
+<text class="b" x="78" y="136">Ascending</text>
+<text class="b" x="120" y="186">Sigmoid: loops form;</text><text x="120" y="200">diverticula fix it</text>
+<text class="b" x="8" y="282">Caecum: landmarks;</text><text x="8" y="296">thinnest wall</text>
+<text class="b" x="188" y="282">Rectum: valves;</text><text x="188" y="296">retroflex</text>
+</svg><figcaption>Anterior view; the patient’s right is on your left. Loops form in the mobile sigmoid and transverse colon. Confirm the caecum by its landmarks (appendiceal orifice, IC valve, triradiate fold) and photograph them; its wall is the thinnest, so take care with thermal therapy there.</figcaption></figure>`}
+});
+
+P.push({
+id:'haemorrhoidectomy', team:'CRS', name:'Excisional haemorrhoidectomy', aka:'haemorrhoidectomy hemorrhoidectomy haemorrhoids hemorrhoids piles milligan morgan ferguson open closed ligasure energy device stapled haemorrhoidopexy pph thd hal rubber band ligation goligher grade prolapse anorectal',
+system:'Anorectal', list:'elective', approach:'Open (excisional)',
+aim:'Excise the prolapsing haemorrhoidal tissue and secure each pedicle, keeping bridges of skin and mucosa between the wounds and the internal sphincter intact.',
+status:'Draft 0.1 · 01/12/2026 · sourced, not yet tested by you in theatre',
+houseTitle:'Practice and evidence', houseLead:'No senior template yet: the middle column is common practice for you to correct to your consultant’s.', houseHead:['Step','Common practice','Guideline and trials'],
+
+steps:[
+{t:'Checks', how:'Confirm the grade, symptoms and failed treatments. Make sure rectal bleeding has been investigated as indicated. Check antithrombotics. Preoperative enema (common practice).', why:'Bleeding put down to piles may come from a cancer, and a haemorrhoidectomy will not treat it.'},
+{t:'Anaesthesia and position', how:'General or spinal anaesthesia. Lithotomy, buttocks at the end of the table (or prone jack-knife). Consider a pudendal block or local infiltration.', why:'PROSPECT 2022 supports bilateral pudendal block for pain, weighing the risk of nerve injury with a blind technique.'},
+{t:'Examine', how:'Proctoscope. Identify the primary piles (left lateral, right anterior and right posterior: 3, 11 and 7 o’clock in lithotomy), skin tags, fissure, fistula or any other lesion.', why:'Plan all the excisions before cutting so that bridges remain between them.'},
+{t:'Grasp and plan', how:'Artery forceps on the skin component of each pile and a second on its internal part. Gentle traction everts it. Mark V-shaped skin incisions with bridges between them.', why:'The bridges of skin and mucosa are what prevent anal stenosis.'},
+{t:'Excise', how:'Incise the skin in a V at the outer end and dissect the pile off the internal sphincter towards its pedicle, just superficial to the white transverse fibres of the sphincter.', why:'The internal sphincter lies directly under the pile; cutting it causes incontinence.', tip:'Lift the pile and let the sphincter fall away: the fibres look like pale, horizontal bands.'},
+{t:'Secure the pedicle', how:'Transfix and ligate the pedicle at its apex with absorbable suture (common practice: 2-0 Vicryl), or seal it with an energy device, then excise the pile below the tie.', why:'The pedicle carries a terminal branch of the superior rectal artery; a slipped tie bleeds into the rectum.'},
+{t:'Repeat and check the bridges', how:'Repeat for the other primary piles. Check that intact bridges remain and that the canal still admits a proctoscope easily.', why:'Too much anoderm removed means a stricture weeks later.'},
+{t:'Open or closed', how:'Open (Milligan–Morgan): leave the wounds open. Closed (Ferguson): close each wound with continuous absorbable suture.', why:'Meta-analysis: closed wounds gave less pain, faster healing and less bleeding, but took longer.'},
+{t:'Finish', how:'Check haemostasis. Topical agent and dressing. Send each pile for histology.', why:'Histology occasionally finds an unexpected anal lesion.'}
+],
+house:[
+['Indication','Grade III–IV, or lower grades failing office treatment','SICCR 2020: excision remains first choice for grade III–IV (Level 1, Grade A). ESCP 2020 and ASCRS 2024 guidelines.'],
+['Excision or stapled haemorrhoidopexy','Excision','eTHoS (777 patients): better quality of life over 24 months after excision; stapled less painful in the first 6 weeks; serious adverse events 9% after excision, 7% after stapling.'],
+['Open or closed','[[Open]]','SICCR meta-analysis of 11 RCTs (1,326 patients): closed had less pain, faster healing and less bleeding, but a longer operation.'],
+['Energy device','[[Not routine]]','PROSPECT 2022: Milligan–Morgan is more painful than LigaSure, ultrasonic or stapled techniques. SICCR: energy devices may reduce complications, at higher cost.'],
+['Grade II–III: banding or artery ligation','Banding first','HubBLe: recurrence at 1 year 30% after artery ligation against 49% after a single banding, mainly from repeat bandings; artery ligation was more painful.'],
+['Analgesia','Paracetamol and an NSAID, laxatives, topical agent','PROSPECT 2022: paracetamol with an NSAID, single-dose dexamethasone, laxatives; topical metronidazole, diltiazem, sucralfate or GTN at the surgeon’s choice; opioids for rescue only.'],
+['Urinary retention','Limit IV fluids','SICCR: multimodal analgesia reduces urinary retention (Level 1, Grade B).']
+],
+
+anatomy:{
+points:[
+'Anal cushions: three primary positions, left lateral, right anterior and right posterior (3, 11 and 7 o’clock in lithotomy), supplied by terminal branches of the superior rectal artery.',
+'Dentate line: above it, visceral innervation, so internal haemorrhoids and mucosa are insensate; below it, anoderm supplied by the inferior rectal nerve (from the pudendal), which is painful.',
+'Internal sphincter: the thickened circular smooth muscle of the rectum; pale, transverse fibres directly beneath the pile.',
+'External sphincter: skeletal muscle outside the intersphincteric groove, palpable at the lower border of the internal sphincter.',
+'Anterior relations: urethra and prostate in men, vagina in women. Keep anterior excisions shallow.'
+],
+table:{title:'Goligher grade', head:['Grade','Prolapse','Usual treatment'], rows:[
+['I','None; bleeding only','Fibre and fluids; banding'],
+['II','Prolapses, reduces by itself','Banding; artery ligation'],
+['III','Prolapses, reduced by hand','Banding, artery ligation or excision'],
+['IV','Cannot be reduced','Excision']
+]},
+danger:[
+'Internal sphincter: directly under each pile.',
+'Bridges of skin and mucosa: lose them and the canal strictures.',
+'Pedicle vessel: a slipped tie causes reactionary bleeding.',
+'Urethra (men) and vagina (women): anterior to the canal.',
+'Pudendal nerve: at risk from a blind block.'
+]
+},
+
+pitfalls:[
+{t:'Reactionary bleeding', a:'Transfix each pedicle securely; check haemostasis before leaving.', r:'Within 24 hours: back to theatre, under-run the pedicle. A Foley balloon in the rectum can tamponade while you arrange it.'},
+{t:'Delayed bleeding', a:'Laxatives to avoid hard stool; a clear antithrombotic plan.', r:'Usually in the second week. Admit, resuscitate, examine under anaesthesia if heavy. SICCR reports massive delayed bleeding in patients on antithrombotics after banding.'},
+{t:'Urinary retention', a:'Limit IV fluids; multimodal analgesia.', r:'Catheterise. Reported in 3–50%, most studies around 15%.'},
+{t:'Anal stenosis', a:'Keep bridges; do not take too much anoderm.', r:'Dilators; anoplasty if established. 1–7.5% after excisional or stapled surgery.'},
+{t:'Sphincter injury', a:'Stay superficial to the internal sphincter.', r:'Recognise it, call, repair. Incontinence after haemorrhoid surgery ranges 0.1–17.8%.'},
+{t:'Severe pain', a:'Multimodal analgesia, topical agent, laxatives.', r:'Exclude retention, haematoma or abscess before escalating opioids.'},
+{t:'Missed pathology', a:'Examine fully; investigate bleeding beforehand.', r:'Send every specimen and act on the histology.'}
+],
+call:['Bleeding you cannot control','Sphincter injury','An unexpected lesion','Circumferential prolapse needing more than three excisions','Anterior excision in a woman near the vagina'],
+
+setup:{
+theatre:['Lithotomy, buttocks just over the end of the table (or prone jack-knife)','Surgeon seated at the perineum; light over the shoulder','Scrub nurse beside the surgeon'],
+kit:['Proctoscope and anal retractor','Artery forceps, fine scissors, diathermy','Absorbable suture for the pedicles, and for closure if closed technique','Energy device if used','Local anaesthetic for infiltration or block','Topical agent and dressing'],
+standby:['Foley catheter for tamponade','Extra suture for under-running a pedicle']
+},
+
+consent:{
+note:`Consent for excisional haemorrhoidectomy under [[general / spinal anaesthesia]]
+Diagnosis and indication explained: [[grade III–IV haemorrhoids, symptomatic despite banding]]
+Nature of operation explained: removal of the haemorrhoids through the back passage, leaving small wounds that heal over [[several weeks]]
+Alternatives discussed: [[rubber band ligation]]; [[haemorrhoidal artery ligation]]; [[stapled haemorrhoidopexy]]; conservative treatment
+Benefits: relief of prolapse and bleeding; lower recurrence than other procedures
+General risks: bleeding, infection, deep vein thrombosis, anaesthetic risks
+Specific risks: pain, urinary retention needing a catheter, bleeding including delayed bleeding needing a return to theatre, narrowing of the anus, leakage of wind or stool, recurrence, skin tags
+Risks as charted in consent form acknowledged
+Patient showed good understanding, questions answered
+Consent signed`,
+figures:[
+['Urinary retention','About 15% (3–50%)','SICCR consensus: range across studies'],
+['Clinically significant bleeding','0.3–6% (about 2%)','Conventional or LigaSure; reoperation 1–2%'],
+['Anal stenosis','1–7.5%','After excisional or stapled surgery'],
+['Incontinence to wind or stool','0.1–17.8%','Range across studies'],
+['Recurrence','2.8–7.8% open; 2–8% closed','SICCR consensus']
+],
+versus:'Against stapled haemorrhoidopexy: less pain early, but eTHoS found better quality of life over two years with excision. Against banding: repeat bandings are common (HubBLe).'
+},
+
+notes:{
+findings:`[[Three primary haemorrhoids at 3, 7 and 11 o'clock, grade III]]
+[[Associated skin tags]]
+[[No fissure, fistula or other lesion]]`,
+procedure:`[[Lithotomy]], [[general anaesthesia]], skin prepped and draped
+EUA and proctoscopy, findings as above
+[[Pudendal block / local infiltration]] with [[__ ml __]]
+[[Milligan–Morgan]] haemorrhoidectomy
+Haemorrhoids at [[3, 7 and 11 o'clock]] grasped, V-shaped skin incisions made
+Dissected off the internal sphincter, {{internal sphincter preserved}}
+Pedicles transfixed with [[2-0 Vicryl]] and haemorrhoids excised
+{{Adequate skin and mucosal bridges preserved}}
+{{Haemostasis checked}}
+[[Wounds left open]]
+Dressing applied
+Specimens sent for histology
+{{Swab, needle and instrument counts correct}}`,
+decisions:[
+['Closed (Ferguson)','Wounds closed with [[3-0 Vicryl]] continuous'],
+['Energy device','Haemorrhoids excised and pedicles sealed with [[LigaSure]]'],
+['Skin tag excised','[[Skin tag at __ o’clock]] excised']
+],
+deviations:[
+['Reactionary bleeding',`Return to theatre for bleeding at [[__ h]] post-op
+Senior kindly scrubbed in
+Bleeding from [[pedicle at __ o'clock]], under-run with [[2-0 Vicryl]]`],
+['Senior called',`Senior kindly scrubbed in at [[__:__]]
+[[Dr __]] continued as chief surgeon`]
+],
+postop:`DAT
+[[Lactulose 15 ml BD]], fibre
+Analgesics: [[paracetamol and NSAID]] regular; [[topical __]]
+Encourage to PU; [[bladder scan if not PU by 6 h]]
+Sitz bath after BO
+Inform if heavy PR bleeding, fever or unable to PU`,
+discharge:`Home when PU and pain controlled, [[same day / D1]]
+Laxatives and analgesics as charted
+FU surgical clinic [[6 weeks]], trace histology
+To return if heavy bleeding, fever, unable to PU or severe pain`
+},
+
+viva:[
+['Grade these haemorrhoids and match the treatment.','Goligher: I bleed without prolapse; II prolapse and reduce by themselves; III need manual reduction; IV cannot be reduced. Office treatment (banding) for I–II and many III; excision for IV, for III failing banding, and for large external components.'],
+['Why excision rather than a stapled haemorrhoidopexy?','eTHoS randomised 777 patients: stapled was less painful in the first 6 weeks, but quality of life over 24 months was better after excision The authors recommend excision as the operation of choice.'],
+['Banding or haemorrhoidal artery ligation for grade II–III?','HubBLe: recurrence at 1 year was 30% after artery ligation against 49% after a single banding, but most of the difference was the need for repeat banding, and artery ligation was more painful. A course of banding is reasonable first.'],
+['Day 8 after haemorrhoidectomy, heavy bleeding. Management?','Resuscitate, check clotting and antithrombotics. Most settle. Persistent or heavy bleeding: examine under anaesthesia and under-run the vessel; a Foley balloon in the rectum can tamponade in the meantime.'],
+['Thrombosed external haemorrhoid?','Excision within 72 hours of onset benefits most (SICCR: Level 1, Grade B). After that, conservative treatment as the pain is already settling.'],
+['How do you reduce pain after haemorrhoidectomy?','PROSPECT 2022: paracetamol with an NSAID, single-dose dexamethasone, laxatives, a topical agent (metronidazole, diltiazem, sucralfate or GTN), and a pudendal block. Opioids only for rescue.'],
+['How do you prevent urinary retention?','Limit IV fluids, use multimodal analgesia with less opioid, and get the patient up early (SICCR: Grade B). Catheterise if needed.']
+],
+
+sources:{
+steps:[
+'No senior template yet. Technique: standard Milligan–Morgan and Ferguson descriptions.',
+'<a href="https://doi.org/10.1111/codi.14975">van Tol RR et al. European Society of Coloproctology: guideline for haemorrhoidal disease. Colorectal Dis 2020;22:650–662</a>.',
+'<a href="https://doi.org/10.1097/DCR.0000000000003276">Hawkins AT et al. ASCRS clinical practice guidelines for the management of hemorrhoids. Dis Colon Rectum 2024;67:614–623</a>.',
+'<a href="https://doi.org/10.1007/s10151-020-02149-1">Gallo G et al. SICCR consensus statement: management and treatment of hemorrhoidal disease. Tech Coloproctol 2020;24:145–164</a>.',
+'<a href="https://esraeurope.org/prospect/procedures/haemorrhoidectomy-2022/summary-recommendations-27/">PROSPECT haemorrhoidectomy recommendations, 2022 update</a>.',
+'Tips marked with a lamp are craft points. Treat them as unverified until you have tried them.'],
+anatomy:['Standard texts. Goligher grading as widely used; ESCP notes its limits.'],
+pitfalls:['SICCR consensus 2020, as above: complication rates are ranges across studies.'],
+setup:['Common practice; correct to your unit’s.'],
+consent:['SICCR consensus 2020, as above.','<a href="https://doi.org/10.1016/S0140-6736(16)31803-7">Watson AJM et al. Stapled haemorrhoidopexy versus traditional excisional surgery (eTHoS). Lancet 2016;388:2375–2385</a>.','<a href="https://doi.org/10.1016/S0140-6736(16)30584-0">Brown SR et al. Haemorrhoidal artery ligation versus rubber band ligation (HubBLe). Lancet 2016;388:356–364</a>.'],
+notes:['Wording is common practice for you to correct: no senior template yet. Orders and discharge use common HA short forms.'],
+viva:['eTHoS, HubBLe, SICCR and PROSPECT, as above.']
+},
+
+dg:{
+setup:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Lithotomy set-up for haemorrhoidectomy">
+<g fill="none" stroke="var(--muted-text)" stroke-width="1.5"><circle cx="170" cy="60" r="14"/><path d="M138 80H202Q210 80 210 88V170Q210 182 198 182H142Q130 182 130 170V88Q130 80 138 80Z"/><path d="M148 182L96 236M192 182L244 236"/></g>
+<g fill="none" stroke="var(--muted-text)" stroke-width="1"><rect x="80" y="232" width="24" height="12" rx="3"/><rect x="236" y="232" width="24" height="12" rx="3"/></g>
+<circle cx="170" cy="190" r="5" fill="none" stroke="var(--accent-text)" stroke-width="2"/>
+<g fill="var(--surface-high)" stroke="var(--border)" stroke-width="1"><rect x="128" y="256" width="84" height="30" rx="4"/><rect x="244" y="256" width="84" height="30" rx="4"/><rect x="12" y="14" width="84" height="30" rx="4"/></g>
+<text class="b" x="170" y="275" text-anchor="middle">Surgeon</text><text class="b" x="286" y="275" text-anchor="middle">Scrub nurse</text><text class="b" x="54" y="33" text-anchor="middle">Anaesthetist</text>
+<path d="M176 192L242 200" fill="none" stroke="var(--muted-text)" stroke-width="1"/>
+<text class="b" x="244" y="196">Perineum at</text><text x="244" y="210">the table edge</text>
+<text x="12" y="216">Legs in</text><text x="12" y="230">stirrups</text>
+</svg><figcaption>Lithotomy, buttocks just over the end of the table. Surgeon seated at the perineum with the light over the shoulder; scrub nurse beside. Prone jack-knife is the alternative. Common practice.</figcaption></figure>`,
+anat:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Anus in lithotomy view showing the three primary haemorrhoids and the excision wedges with bridges between them">
+<circle cx="170" cy="150" r="70" fill="none" stroke="var(--muted-text)" stroke-width="1.5"/>
+<circle cx="170" cy="150" r="40" fill="none" stroke="var(--muted-text)" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="170" cy="150" r="10" fill="none" stroke="var(--muted-text)" stroke-width="1.5"/>
+<g fill="var(--surface-high)" stroke="var(--text)" stroke-width="1.25">
+<ellipse cx="225" cy="150" rx="24" ry="15"/>
+<ellipse cx="142.5" cy="197.6" rx="24" ry="15" transform="rotate(120 142.5 197.6)"/>
+<ellipse cx="142.5" cy="102.4" rx="24" ry="15" transform="rotate(60 142.5 102.4)"/>
+</g>
+<g fill="none" stroke="var(--accent-text)" stroke-width="1.75" stroke-dasharray="4 3" stroke-linejoin="round">
+<path d="M200 150L267.8 129.2L267.8 170.8Z"/>
+<path d="M155 176L139.1 245.1L103.1 224.3Z"/>
+<path d="M155 124L103.1 75.7L139.1 54.9Z"/>
+</g>
+<text class="b" x="170" y="20" text-anchor="middle">Anterior</text><text class="b" x="170" y="292" text-anchor="middle">Posterior</text>
+<text class="b" x="276" y="146">Left lateral,</text><text x="276" y="160">3 o’clock</text>
+<text class="b" x="8" y="46">Right anterior,</text><text x="8" y="60">11 o’clock</text>
+<text class="b" x="8" y="256">Right posterior,</text><text x="8" y="270">7 o’clock</text>
+<g fill="none" stroke="var(--muted-text)" stroke-width="1"><path d="M206 92L236 66"/><path d="M198 178L236 206"/><path d="M215 204L262 236"/></g>
+<text class="b" x="238" y="62">Bridge of skin</text><text x="238" y="76">and mucosa</text>
+<text x="238" y="212">Dentate line</text>
+<text x="264" y="242">Anal verge</text>
+</svg><figcaption>Lithotomy view: anterior is at the top and the patient’s right is on your left. The three primary piles sit at 3, 7 and 11 o’clock. Each is excised as a V from the skin to its pedicle above the dentate line (dashed outline), leaving bridges of skin and mucosa between the wounds.</figcaption></figure>`}
+});
+
+P.push({
 id:'pr-access', depth:'principle', team:'GEN', name:'Abdominal access', aka:'entry hasson open entry veress needle optical trocar palmer point first port laparotomy incision previous surgery adhesions',
 what:'Getting into the abdomen without injuring bowel or a major vessel: open (Hasson) entry, Veress needle, direct optical entry, and the midline laparotomy.',
 status:'Draft 0.1 · 29/11/2026 · sourced, not yet tested by you in theatre',
@@ -3988,7 +4808,7 @@ evidence:[
 'Cochrane 2019 (57 trials, 9,865 patients): evidence insufficient to show that any entry technique reduces vascular or visceral injury. Open entry and direct trocar entry had fewer failed entries than closed Veress entry.',
 'EHS and AHS 2022: close the fascia at trocar sites of 10 mm and larger, especially at the umbilicus and after single-incision surgery.'
 ],
-ops:['lap-appendicectomy','lap-cholecystectomy','lap-gastric-wedge','lap-d2-distal-gastrectomy','laparotomy-sbo','perforated-peptic-ulcer','trauma-laparotomy'],
+ops:['lap-appendicectomy','lap-cholecystectomy','lap-gastric-wedge','lap-d2-distal-gastrectomy','laparotomy-sbo','perforated-peptic-ulcer','trauma-laparotomy','small-bowel-resection','right-hemicolectomy'],
 viva:[
 ['Which entry technique is safest?','No technique has been shown to cause fewer vascular or visceral injuries; the evidence is too thin. Open entry and direct trocar entry fail less often than the Veress needle. Choose by the patient: open entry for most, and away from scars after previous surgery.'],
 ['The patient has had a midline laparotomy. How do you get in?','Decompress the stomach. Enter away from the scar: open entry in the left upper quadrant or a Veress at Palmer’s point. Look at the underside of the old scar first and divide adhesions under vision before placing further ports.'],
@@ -4022,7 +4842,7 @@ evidence:[
 'Cochrane, ileocolic anastomosis: stapled functional end-to-end anastomosis leaked less than hand-sewn (2.5% vs 6.0%; OR 0.48), driven by the cancer trials; no difference in the non-cancer group.',
 'Indocyanine green perfusion check, EssentiAL (850 patients, minimally invasive rectal cancer surgery): leak 7.6% with ICG vs 11.8% without. The fall was smaller than the trial was designed to show, and the authors report ICG as not superior.'
 ],
-ops:['laparotomy-sbo','lap-d2-distal-gastrectomy','total-gastrectomy','gastrojejunostomy-feeding-jejunostomy','hartmanns-procedure','trauma-laparotomy'],
+ops:['laparotomy-sbo','lap-d2-distal-gastrectomy','total-gastrectomy','gastrojejunostomy-feeding-jejunostomy','hartmanns-procedure','trauma-laparotomy','small-bowel-resection','right-hemicolectomy'],
 viva:[
 ['Stapled or hand-sewn for an ileocolic anastomosis after right hemicolectomy?','Stapled side-to-side. The Cochrane review found fewer leaks with stapling (2.5% vs 6.0%), mainly in cancer patients (1.3% vs 6.7%). In Crohn’s disease there was no difference.'],
 ['When would you not do an anastomosis?','When the patient or the bowel cannot heal it: shock or unstable physiology, faecal peritonitis, ischaemic or grossly oedematous bowel. Stoma, or damage control with the bowel left in discontinuity and a planned return.'],
@@ -4056,7 +4876,7 @@ evidence:[
 'PRIMA: patients with an AAA or BMI of 27 or more. Incisional hernia at 2 years: primary suture 30%, onlay mesh 13%, sublay mesh 18%. Long-term follow-up kept the benefit of both meshes.',
 'EHS and AHS 2022: continuous small-bites closure with a slowly absorbable suture for elective midline laparotomy; non-midline and laparoscopic approaches preferred when safe.'
 ],
-ops:['laparotomy-sbo','perforated-peptic-ulcer','hartmanns-procedure','trauma-laparotomy','gastrojejunostomy-feeding-jejunostomy'],
+ops:['laparotomy-sbo','perforated-peptic-ulcer','hartmanns-procedure','trauma-laparotomy','gastrojejunostomy-feeding-jejunostomy','small-bowel-resection','right-hemicolectomy'],
 viva:[
 ['Describe the small bites technique.','A continuous slowly absorbable monofilament, bites of the aponeurosis only, 5 mm from the edge and 5 mm apart, giving a suture length at least four times the wound length. In STITCH it cut incisional hernia at 1 year from 21% to 13%.'],
 ['Who would you close with a prophylactic mesh?','Patients at high risk of incisional hernia: an abdominal aortic aneurysm or obesity. PRIMA, in patients with an AAA or BMI of 27 or more, cut incisional hernia from 30% to 13% with onlay mesh and 18% with sublay mesh.'],
@@ -4100,7 +4920,7 @@ evidence:[
 'WSES open abdomen guideline 2018 (1B): negative pressure temporary closure with continuous fascial traction gives the best chance of later fascial closure; re-explore no later than 24–48 hours.',
 'PROPPR (680 patients): 1:1:1 against 1:1:2 plasma, platelets and red cells. No significant difference in 24-hour or 30-day mortality, but fewer exsanguination deaths at 24 hours (9.2% vs 14.6%) and more patients reaching haemostasis (86.1% vs 78.1%).'
 ],
-ops:['trauma-laparotomy','hartmanns-procedure','laparotomy-sbo'],
+ops:['trauma-laparotomy','hartmanns-procedure','laparotomy-sbo','small-bowel-resection'],
 viva:[
 ['What is damage control, and what are its stages?','Damage control resuscitation from the start; an abbreviated laparotomy to stop bleeding and contamination; correction of the lethal triad in intensive care over 24–48 hours; a planned relook for definitive repair; then abdominal closure.'],
 ['How do you close the abdomen temporarily?','Negative pressure temporary abdominal closure with fascial traction (WSES 1B). Avoid a Bogota bag where negative pressure is available. Record the packs left in, and plan the relook.'],
@@ -4136,7 +4956,7 @@ evidence:[
 'ASCRS and WOCN: every patient scheduled for a stoma should be marked before the operation by an experienced, trained clinician.',
 'European Hernia Society 2018 strongly recommended a prophylactic synthetic non-absorbable mesh when making an end colostomy. The 2023 EHS rapid guideline, after newer trials, made this conditional for patients with an end colostomy and a fair life expectancy, and strong only for those at high risk of parastomal hernia.'
 ],
-ops:['hartmanns-procedure','laparotomy-sbo','trauma-laparotomy'],
+ops:['hartmanns-procedure','laparotomy-sbo','trauma-laparotomy','small-bowel-resection'],
 viva:[
 ['Where do you site a stoma, and why?','Through the rectus abdominis, which supports it and lowers the hernia risk; on a flat area the patient can see and reach; away from creases, scars, the umbilicus, the costal margin and the belt line. Marked before the operation, checked sitting and standing, ideally by the stoma nurse.'],
 ['Would you put a mesh around an end colostomy?','The 2018 EHS guideline strongly recommended it; the 2023 rapid guideline, after newer trials, made it conditional for patients with a fair life expectancy and strong for those at high risk of parastomal hernia. In an emergency Hartmann’s, contamination makes most surgeons avoid it.', 'local practice varies'],
@@ -4224,21 +5044,33 @@ const CONDITIONS=[
 {id:'enteral-feeding', team:'EGI', name:'Long-term enteral feeding', aka:'dysphagia stroke feeding tube gastrostomy',
  ops:[['peg','Feeding expected for more than 4 weeks'],['gastrojejunostomy-feeding-jejunostomy','Feeding jejunostomy at laparotomy']], pr:[]},
 {id:'adhesive-sbo', team:'GEN', name:'Adhesive small bowel obstruction', aka:'sbo adhesions obstruction',
- ops:[['laparotomy-sbo','Failed conservative management, or strangulation']], pr:['pr-access','pr-anastomosis','pr-closure']},
+ ops:[['laparotomy-sbo','Failed conservative management, or strangulation'],['small-bowel-resection','Bowel non-viable after release and warming']], pr:['pr-access','pr-anastomosis','pr-closure']},
 {id:'perforated-diverticulitis', team:'CRS', name:'Perforated diverticulitis', aka:'hinchey peritonitis sigmoid',
  ops:[['hartmanns-procedure','Purulent or faecal peritonitis in an unstable or high-risk patient']], pr:['pr-stomas','pr-damage-control','pr-closure']},
 {id:'large-bowel-obstruction', team:'CRS', name:'Large bowel obstruction', aka:'lbo obstructing colon cancer closed loop',
- ops:[['hartmanns-procedure','Obstructing left colon cancer in a high-risk patient']], pr:['pr-stomas','pr-anastomosis']},
+ ops:[['hartmanns-procedure','Obstructing left colon cancer in a high-risk patient'],['right-hemicolectomy','Obstructing right colon cancer: one-stage resection in all but the frailest']], pr:['pr-stomas','pr-anastomosis']},
 {id:'sigmoid-volvulus', team:'CRS', name:'Sigmoid volvulus', aka:'volvulus twisted sigmoid detorsion',
  ops:[['hartmanns-procedure','Detorsion fails, or the colon is non-viable or perforated']], pr:['pr-stomas']},
 {id:'perianal-abscess', team:'CRS', name:'Perianal abscess', aka:'anorectal abscess fistula',
  ops:[['perianal-abscess','Incision and drainage']], pr:[]},
+{id:'colon-cancer', team:'CRS', name:'Colon cancer', aka:'colorectal cancer caecal hepatic flexure ascending adenocarcinoma',
+ ops:[['right-hemicolectomy','Caecum to proximal transverse colon'],['colonoscopy-polypectomy','Diagnosis, and tattoo before surgery'],['hartmanns-procedure','Obstructing left-sided cancer in a high-risk patient']], pr:['pr-anastomosis','pr-access']},
+{id:'colorectal-polyps', team:'CRS', name:'Colorectal polyps', aka:'adenoma serrated polyp malignant polyp surveillance',
+ ops:[['colonoscopy-polypectomy','Technique by size and type; surveillance after removal']], pr:[]},
+{id:'haemorrhoids', team:'CRS', name:'Haemorrhoids', aka:'piles prolapse bleeding pr bleeding goligher',
+ ops:[['haemorrhoidectomy','Grade III–IV, or lower grades failing banding']], pr:[]},
+{id:'small-bowel-tumour', team:'GEN', name:'Small bowel tumour', aka:'gist neuroendocrine carcinoid small intestine tumour',
+ ops:[['small-bowel-resection','Segmental resection; margins and nodes depend on the tumour']], pr:['pr-anastomosis']},
+{id:'crohns-small-bowel', team:'CRS', name:'Crohn’s disease of the small bowel', aka:'crohns stricture terminal ileum ibd',
+ ops:[['small-bowel-resection','Resection with 2 cm margins, or strictureplasty']], pr:['pr-anastomosis','pr-stomas']},
+{id:'mesenteric-ischaemia', team:'GEN', name:'Acute mesenteric ischaemia', aka:'ischaemic bowel infarcted bowel ami',
+ ops:[['small-bowel-resection','Resect dead bowel; relook if viability is in doubt']], pr:['pr-damage-control','pr-stomas']},
 {id:'rectal-cancer', team:'CRS', name:'Rectal cancer', aka:'anterior resection tme',
  ops:[], pr:['pr-tme','pr-anastomosis','pr-stomas']},
 {id:'breast-cancer', team:'BRS', name:'Early breast cancer', aka:'sentinel node axilla',
  ops:[], pr:['pr-z0011']},
 {id:'abdominal-trauma', team:'GEN', name:'Abdominal trauma', aka:'blunt penetrating haemorrhage',
- ops:[['trauma-laparotomy','Unstable with abdominal bleeding, or peritonitis']], pr:['pr-damage-control','pr-closure']}
+ ops:[['trauma-laparotomy','Unstable with abdominal bleeding, or peritonitis'],['small-bowel-resection','Destructive small bowel injury']], pr:['pr-damage-control','pr-closure']}
 ];
 /* ── helpers ── */
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];

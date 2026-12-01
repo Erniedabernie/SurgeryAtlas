@@ -20,7 +20,7 @@ evidence:[
 'WSES open abdomen guideline 2018 (1B): negative pressure temporary closure with continuous fascial traction gives the best chance of later fascial closure; re-explore no later than 24–48 hours.',
 'PROPPR (680 patients): 1:1:1 against 1:1:2 plasma, platelets and red cells. No significant difference in 24-hour or 30-day mortality, but fewer exsanguination deaths at 24 hours (9.2% vs 14.6%) and more patients reaching haemostasis (86.1% vs 78.1%).'
 ],
-ops:['trauma-laparotomy','hartmanns-procedure','laparotomy-sbo'],
+ops:['trauma-laparotomy','hartmanns-procedure','laparotomy-sbo','small-bowel-resection'],
 viva:[
 ['What is damage control, and what are its stages?','Damage control resuscitation from the start; an abbreviated laparotomy to stop bleeding and contamination; correction of the lethal triad in intensive care over 24–48 hours; a planned relook for definitive repair; then abdominal closure.'],
 ['How do you close the abdomen temporarily?','Negative pressure temporary abdominal closure with fascial traction (WSES 1B). Avoid a Bogota bag where negative pressure is available. Record the packs left in, and plan the relook.'],

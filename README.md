@@ -56,6 +56,8 @@ Draft pages:
 - 19/11/2026: laparotomy for adhesive small bowel obstruction, Hartmann’s procedure, emergency groin hernia repair, drainage of perianal abscess, trauma laparotomy and damage control
 - 23/11/2026: percutaneous endoscopic gastrostomy (PEG); redesign with team tiles and contents-first pages
 - 29/11/2026: twelve principle pages (access, laparotomy closure, anastomosis, stomas, damage control, and seven moved from v1); browse by condition
+- 01/12/2026: large bowel obstruction and sigmoid volvulus conditions
+- 01/12/2026: small bowel resection and anastomosis, right hemicolectomy (from the senior’s laparoscopic and open templates), colonoscopy and polypectomy, excisional haemorrhoidectomy; six more conditions
 
 Decision support only — verify against local protocols.
 
