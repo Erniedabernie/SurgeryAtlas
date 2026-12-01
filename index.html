@@ -3132,7 +3132,7 @@ anat:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Small
 });
 
 P.push({
-id:'hartmanns-procedure', team:'CRS', name:'Hartmann’s procedure', aka:'hartmann hartmanns sigmoid colectomy end colostomy perforated diverticulitis hinchey faecal peritonitis purulent obstructing left colon cancer large bowel obstruction rectal stump',
+id:'hartmanns-procedure', team:'CRS', name:'Hartmann’s procedure', aka:'hartmann hartmanns sigmoid colectomy end colostomy perforated diverticulitis hinchey faecal peritonitis purulent obstructing left colon cancer large bowel obstruction rectal stump sigmoid volvulus',
 system:'Colorectal and small bowel', list:'emergency', approach:'Open, after diagnostic laparoscopy',
 aim:'Remove the diseased left colon, close the rectum and bring out an end colostomy. It controls sepsis or obstruction without an anastomosis in a patient who could not survive a leak.',
 status:'Draft 0.1 · 19/11/2026 · sourced, not yet tested by you in theatre',
@@ -3156,6 +3156,7 @@ house:[
 ['Critically ill or many comorbidities','Hartmann’s','WSES 2020: Hartmann’s for critically ill patients or those with multiple comorbidities; damage control (resect, staple the ends, relook) if unstable.'],
 ['Purulent peritonitis, laparoscopic lavage','Not house practice','Selected Hinchey III patients only; more reinterventions than resection. ASCRS does not regard it as a routine alternative.'],
 ['Obstructing left colon cancer','Hartmann’s','WSES 2018 obstruction guideline: Hartmann’s for high-risk patients; resection with primary anastomosis, with or without a stoma, for low-risk; a stent as a bridge to surgery is an option.'],
+['Sigmoid volvulus','Not on the template','ASCRS 2021: endoscopic detorsion first if there is no ischaemia or perforation; urgent sigmoid resection if detorsion fails or the colon is non-viable or perforated; after a successful detorsion, consider sigmoid colectomy in the same admission.'],
 ['Mesentery','Ligated in silk close to bowel','Diverticular disease: no need for high ligation. Cancer: ligate at the origin for an oncological resection.'],
 ['Distal margin','Upper rectum','Resect to where the taeniae splay to reduce recurrence after diverticulitis.'],
 ['Drains','Two tube drains','No evidence for routine drains in this setting.']
@@ -3301,6 +3302,7 @@ viva:[
 ['Hinchey IV in a stable 60-year-old: Hartmann’s or primary anastomosis?','In a stable, immunocompetent patient, primary anastomosis with a defunctioning ileostomy. LADIES found better stoma-free survival at 12 months (94.6% against 71.7%) without more short-term harm, and reversing an ileostomy is a smaller operation. Hartmann’s if unstable, immunosuppressed, or the bowel or patient is poor.'],
 ['What about laparoscopic lavage?','For purulent (Hinchey III) peritonitis without a visible perforation, lavage avoids a stoma in many patients. The trials (LOLA, DILALA, SCANDIV) found more reinterventions and missed cancers, so it is for selected patients in experienced hands, not routine.'],
 ['An obstructing sigmoid cancer in a fit patient: options?','Resection with primary anastomosis, with or without a defunctioning stoma; Hartmann’s if high risk; a stent as a bridge to elective resection; or a defunctioning colostomy then neoadjuvant treatment or elective resection. Check the caecum: a closed loop with a competent ileocaecal valve threatens caecal perforation.'],
+['Sigmoid volvulus: when do you operate, and which operation?','With no signs of ischaemia or perforation, flexible sigmoidoscopic detorsion and a flatus tube first. Operate urgently if detorsion fails or the colon is non-viable or perforated: sigmoid colectomy, as a Hartmann’s when the bowel is gangrenous or the patient frail. After a successful detorsion, offer sigmoid colectomy in the same admission, because volvulus recurs; sigmoidopexy and mesosigmoidoplasty are inferior to resection (ASCRS 2021).'],
 ['Why mature the stoma after closing the wound?','The colostomy opens on to a contaminated field. Sealing the wound first keeps faeces off it and lowers wound infection.'],
 ['When and how do you reverse a Hartmann’s?','At 3–6 months, when the patient has recovered and the colon has been checked by colonoscopy or CT colonography. Contrast enema of the stump. Laparoscopic or open; mobilise the splenic flexure if needed; circular stapled colorectal anastomosis; consider a defunctioning ileostomy. Complications in 22.9–68.4% and death in 0–4.7% across series.'],
 ['What causes stomal necrosis, and what do you do?','Excess tension, a tight trephine, a mesentery stripped too far, or a twisted colon. Check depth with a test tube and a light inside the stoma: mucosal necrosis above the fascia can be watched; necrosis below the fascia needs re-fashioning.']
@@ -3320,7 +3322,7 @@ consent:[
 '<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5958852">Hallam S et al. Hartmann’s procedure, reversal and rate of stoma-free survival. Ann R Coll Surg Engl 2018</a>.',
 '<a href="https://doi.org/10.1038/s41598-020-73791-w">Analysis of factors affecting reversal of Hartmann’s procedure and post-reversal complications. Sci Rep 2020;10:16820</a>: ranges quoted from its review of series.'],
 notes:['Wording follows the senior’s CMS personal template “Hartmann’s Operation”. Orders and discharge use common HA short forms.'],
-viva:['LADIES and WSES 2020, as above.','Pisano M et al. 2017 WSES guidelines on colon and rectal cancer emergencies: obstruction and perforation. World J Emerg Surg 2018;13:36.','Derek’s notes, diverticular disease: laparoscopic lavage series.']
+viva:['LADIES and WSES 2020, as above.','Pisano M et al. 2017 WSES guidelines on colon and rectal cancer emergencies: obstruction and perforation. World J Emerg Surg 2018;13:36.','Derek’s notes, diverticular disease: laparoscopic lavage series.','<a href="https://doi.org/10.1097/DCR.0000000000002159">Alavi K et al. ASCRS clinical practice guidelines for the management of colonic volvulus and acute colonic pseudo-obstruction. Dis Colon Rectum 2021;64:1046–1057</a>.']
 },
 
 dg:{
@@ -4224,7 +4226,11 @@ const CONDITIONS=[
 {id:'adhesive-sbo', team:'GEN', name:'Adhesive small bowel obstruction', aka:'sbo adhesions obstruction',
  ops:[['laparotomy-sbo','Failed conservative management, or strangulation']], pr:['pr-access','pr-anastomosis','pr-closure']},
 {id:'perforated-diverticulitis', team:'CRS', name:'Perforated diverticulitis', aka:'hinchey peritonitis sigmoid',
- ops:[['hartmanns-procedure','Purulent or faecal peritonitis, or an unfit patient']], pr:['pr-stomas','pr-damage-control','pr-closure']},
+ ops:[['hartmanns-procedure','Purulent or faecal peritonitis in an unstable or high-risk patient']], pr:['pr-stomas','pr-damage-control','pr-closure']},
+{id:'large-bowel-obstruction', team:'CRS', name:'Large bowel obstruction', aka:'lbo obstructing colon cancer closed loop',
+ ops:[['hartmanns-procedure','Obstructing left colon cancer in a high-risk patient']], pr:['pr-stomas','pr-anastomosis']},
+{id:'sigmoid-volvulus', team:'CRS', name:'Sigmoid volvulus', aka:'volvulus twisted sigmoid detorsion',
+ ops:[['hartmanns-procedure','Detorsion fails, or the colon is non-viable or perforated']], pr:['pr-stomas']},
 {id:'perianal-abscess', team:'CRS', name:'Perianal abscess', aka:'anorectal abscess fistula',
  ops:[['perianal-abscess','Incision and drainage']], pr:[]},
 {id:'rectal-cancer', team:'CRS', name:'Rectal cancer', aka:'anterior resection tme',
