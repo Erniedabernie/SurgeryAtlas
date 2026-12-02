@@ -15,6 +15,7 @@ No patient data is stored or entered anywhere in the app.
 | `src/data/*.js` | One file per procedure: team, steps, anatomy, pitfalls, set-up, consent, post-op note, viva, sources, diagrams |
 | `src/app.js`, `src/app.css`, `src/body.html` | The shell: library, team lists, on call, search, contents and section pages |
 | `src/organs.js` | Line drawings of the organ on each team tile |
+| `src/conditions.js` | Browse by condition: each condition with its operations and principles |
 | `src/head.html`, `src/defs.html` | Page head with the base stylesheet; the mark and icon symbols |
 | `build.py` | Joins `src/` into `index.html` |
 | `manifest.webmanifest`, `icon-*.png`, `apple-touch-icon.png`, `favicon.*` | Home-screen install and icons |
@@ -35,7 +36,9 @@ Every page carries a `team`: EGI (upper GI), CRS (colorectal and anorectal), HBP
 
 ## Layout
 
-The bottom bar has Library, On call, Conditions and Search. The library opens on one tile per team. An operation opens on its contents page; each section (Steps, Anatomy, Pitfalls, Set-up, Consent, Viva, Post-op note) is a page of its own. Links: `#library`, `#team/EGI`, `#oncall`, `#search`, `#p/<id>`, `#p/<id>/<section>`.
+The bottom bar has Library, On call, Conditions and Search. The library opens on one tile per team. An operation opens on its contents page; each section (Steps, Anatomy, Pitfalls, Set-up, Consent, Viva, Post-op note) is a page of its own. Principles sit below the team tiles and on each team page; an operation's contents page lists the principles that apply to it. The Conditions tab starts from the diagnosis. Links: `#library`, `#team/EGI`, `#principles`, `#oncall`, `#conditions`, `#c/<id>`, `#search`, `#p/<id>`, `#p/<id>/<section>`.
+
+A principle page (`depth:'principle'`) explains a rule behind several operations: `what`, `points`, an optional `table`, `evidence`, `ops` (the operation ids it applies to), `viva`, `sources` and an optional `dg.ref`; see `src/data/pr-closure.js`. Principle files start with `pr-`.
 
 A reference entry is a one-screen page for an operation you watch or are examined on but do not write up. Give it `depth:'ref'` and the fields `what`, `when`, `outline`, `points`, `viva`, `sources` and `dg.ref`; see `src/data/total-gastrectomy.js`.
 
@@ -52,6 +55,9 @@ Draft pages:
 - 19/11/2026: laparoscopic wedge resection of gastric GIST, gastrojejunostomy and feeding jejunostomy, laparoscopic distal gastrectomy with D2 lymphadenectomy; reference entry for total and completion gastrectomy
 - 19/11/2026: laparotomy for adhesive small bowel obstruction, Hartmann’s procedure, emergency groin hernia repair, drainage of perianal abscess, trauma laparotomy and damage control
 - 23/11/2026: percutaneous endoscopic gastrostomy (PEG); redesign with team tiles and contents-first pages
+- 29/11/2026: twelve principle pages (access, laparotomy closure, anastomosis, stomas, damage control, and seven moved from v1); browse by condition
+- 01/12/2026: large bowel obstruction and sigmoid volvulus conditions
+- 01/12/2026: small bowel resection and anastomosis, right hemicolectomy (from the senior’s laparoscopic and open templates), colonoscopy and polypectomy, excisional haemorrhoidectomy; six more conditions
 
 Decision support only — verify against local protocols.
 

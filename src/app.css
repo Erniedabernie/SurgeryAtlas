@@ -1,12 +1,12 @@
 /* ── EDB 2.4 category colours (team codes use these; never an accent, never a status) ── */
-:root{--cat-1:#0ea5e9;--cat-1-text:#0ea5e9;--cat-2:#ee7623;--cat-2-text:#ee7623;--cat-3:#6b3fa0;--cat-3-text:#9c71d6;--cat-4:#43b3ae;--cat-4-text:#43b3ae;--cat-5:#f3e3b0;--cat-5-text:#f3e3b0;--cat-6:#004225;--cat-6-text:#5a9371;--cat-7:#a11d33;--cat-7-text:#de5964;--cat-8:#6265f0;--cat-8-text:#7077fd;--cat-9:#3e2a20;--cat-9-text:#998175;--cat-10:#8a9a8e;--cat-10-text:#8a9a8e}
-[data-theme="light"]{--cat-1-text:#0575a8;--cat-2-text:#b45200;--cat-3-text:#6b3fa0;--cat-4-text:#107c79;--cat-5-text:#7d6e3f;--cat-6-text:#004225;--cat-7-text:#a11d33;--cat-8-text:#5c5de7;--cat-9-text:#3e2a20;--cat-10-text:#637266}
-@media (prefers-color-scheme: light){:root:not([data-theme="dark"]):not([data-theme="light"]){--cat-1-text:#0575a8;--cat-2-text:#b45200;--cat-3-text:#6b3fa0;--cat-4-text:#107c79;--cat-5-text:#7d6e3f;--cat-6-text:#004225;--cat-7-text:#a11d33;--cat-8-text:#5c5de7;--cat-9-text:#3e2a20;--cat-10-text:#637266}}
+:root{--pink-text:#f472b6;--cat-1:#0ea5e9;--cat-1-text:#0ea5e9;--cat-2:#ee7623;--cat-2-text:#ee7623;--cat-3:#6b3fa0;--cat-3-text:#9c71d6;--cat-4:#43b3ae;--cat-4-text:#43b3ae;--cat-5:#f3e3b0;--cat-5-text:#f3e3b0;--cat-6:#004225;--cat-6-text:#5a9371;--cat-7:#a11d33;--cat-7-text:#de5964;--cat-8:#6265f0;--cat-8-text:#7077fd;--cat-9:#3e2a20;--cat-9-text:#998175;--cat-10:#8a9a8e;--cat-10-text:#8a9a8e}
+[data-theme="light"]{--pink-text:#b5246f;--cat-1-text:#0575a8;--cat-2-text:#b45200;--cat-3-text:#6b3fa0;--cat-4-text:#107c79;--cat-5-text:#7d6e3f;--cat-6-text:#004225;--cat-7-text:#a11d33;--cat-8-text:#5c5de7;--cat-9-text:#3e2a20;--cat-10-text:#637266}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]):not([data-theme="light"]){--pink-text:#b5246f;--cat-1-text:#0575a8;--cat-2-text:#b45200;--cat-3-text:#6b3fa0;--cat-4-text:#107c79;--cat-5-text:#7d6e3f;--cat-6-text:#004225;--cat-7-text:#a11d33;--cat-8-text:#5c5de7;--cat-9-text:#3e2a20;--cat-10-text:#637266}}
 /* team → category: change a team's colour here only */
 .team-EGI{--ct:var(--cat-7-text)}   /* Garnet */
 .team-CRS{--ct:var(--cat-6-text)}   /* Racing green */
 .team-HBP{--ct:var(--cat-1-text)}   /* Sky */
-.team-BRS{--ct:var(--cat-3-text)}   /* Royal */
+.team-BRS{--ct:var(--pink-text)}    /* Pink: app-level, Ernest's choice 29/11/2026; not in the EDB category set */
 .team-ECS{--ct:var(--cat-5-text)}   /* Champagne */
 .team-GEN{--ct:var(--cat-2-text)}   /* Pumpkin */
 .code{font-family:var(--font-serif);font-weight:600;letter-spacing:0.08em;line-height:1;color:var(--ct);font-size:22px}
