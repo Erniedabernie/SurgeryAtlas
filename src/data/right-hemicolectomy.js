@@ -14,17 +14,17 @@ steps:[
 {t:'Lateral mobilisation', how:'Mobilise the ascending colon along the lateral peritoneal reflection to join the medial plane.', why:'With the medial plane already open, the lateral attachment is a thin sheet and the colon falls medially.'},
 {t:'Hepatic flexure and gastrocolic ligament', how:'Take down the hepatic flexure. Divide the gastrocolic ligament towards the mid transverse colon.', why:'Frees the transverse colon for the distal division and an anastomosis without tension.', tip:'Gentle traction here: the gastrocolic trunk of Henle lies at the lower border of the pancreas and tears if the flexure is pulled hard.'},
 {t:'Right colic and middle colic', how:'Ligate and divide the right colic vessels and the right branch of the middle colic vessels.', why:'Completes the vascular division for a standard right hemicolectomy. The right colic artery is variable and absent in about 1 in 11.'},
-{t:'Extract', how:'Midline mini-laparotomy (house: joining the epigastric port; confirm), wound protector, deliver the whole right colon.', why:'The protector reduces wound contamination and tumour implantation in the wound.'},
-{t:'Transect', how:'House: proximal transection 10 cm proximal to the IC valve; distal transection at the mid transverse colon. Check both ends bleed.', why:'The margins follow the vessels divided; an end that does not bleed will not heal.'},
-{t:'Anastomose', how:'House: end-to-end ileocolic anastomosis, hand-sewn, single layer interrupted 3-0 PDS. Check orientation of the mesentery before the first stitch.', why:'A twisted mesentery is the classic avoidable error of an extracorporeal anastomosis.'},
-{t:'Close', how:'Haemostasis. Close the 12 mm port fascia with 2-0 Vicryl and the mini-laparotomy with PDS 1. Skin staples and dressing.', why:'12 mm port sites herniate if left open.'}
+{t:'Transect inside', how:'Divide the ileum 10 cm proximal to the IC valve and the transverse colon at its mid point with an endoscopic linear stapler. Check both ends are well perfused.', why:'The margins follow the vessels divided; an end that is not perfused will not heal.'},
+{t:'Anastomose inside', how:'Intracorporeal side-to-side ileocolic anastomosis with an endoscopic linear stapler; close the common enterotomy with barbed suture. Check the mesentery is not twisted before firing. House practice is extracorporeal and hand-sewn: see the table below.', why:'A 2026 meta-analysis of RCTs found fewer wound infections and a shorter stay with an intracorporeal join. Stapled and hand-sewn did no differently, so the technique of the join is your choice.', tip:'Line the cut edge of the mesentery up in one straight line from ileum to colon before you fire: a twist is the classic error of the join.'},
+{t:'Extract', how:'Specimen in a bag through a Pfannenstiel incision with a wound protector.', why:'With the join done inside, the incision only has to fit the specimen and can be sited away from the midline. The protector reduces wound contamination and tumour implantation.'},
+{t:'Close', how:'Haemostasis. Close the 12 mm port fascia with 2-0 Vicryl and the extraction wound in layers. Skin staples and dressing.', why:'12 mm port sites herniate if left open.'}
 ],
 house:[
-['Approach','Laparoscopic, medial to lateral; open, lateral to medial for locally advanced tumours','COST, COLOR and CLASICC: laparoscopic colectomy is oncologically equivalent to open, with faster recovery.'],
+['Approach','Laparoscopic, medial to lateral; open, lateral to medial for locally advanced tumours','COST, COLOR and CLASICC: laparoscopic colectomy is oncologically equivalent to open, with faster recovery. Meta-analysis of 12 RCTs (2026): more complications with open (OR 1.79).'],
 ['Extent of nodes','Ileocolic, right colic and right branch of middle colic divided','RELARC: CME against D2, 3-year disease-free survival 86.1% against 81.9% (HR 0.74, p = 0.06, not significant); more intraoperative vascular injury with CME (3% against 1%). Authors advise D2 routinely.'],
 ['Vessel control','Grena clips (laparoscopic); doubly ligated in silk (open)','Device choice is unit preference; check the clip size fits the pedicle.'],
-['Anastomosis','Extracorporeal, end-to-end, hand-sewn, single layer interrupted 3-0 PDS','Cochrane: stapled ileocolic anastomosis leaked less than hand-sewn (2.5% against 6.0%), mostly in cancer. Your house technique differs: know the evidence, do it your consultant’s way.'],
-['Intracorporeal anastomosis','Not house practice','Meta-analysis of 7 RCTs (720 patients): no difference in leak; less ileus and wound infection and a shorter stay with intracorporeal.'],
+['Where to join','Extracorporeal, through a midline mini-laparotomy','Meta-analysis of 33 RCTs (2026): extracorporeal joins had more wound infections (OR 3.04) and a longer stay (0.6 day). The steps use an intracorporeal join.'],
+['How to join','End-to-end, hand-sewn, single layer interrupted 3-0 PDS','Same meta-analysis: no difference between hand-sewn and stapled (13 RCTs, 1,385 patients), or end-to-end and side-to-side. The ESCP audit (3,041 patients) found stapled leaked more after adjustment (OR 1.43). The older Cochrane review favouring stapled is superseded. The house join is fine.'],
 ['Proximal margin','10 cm of ileum','ESMO 2020: at least 12 nodes for adequate staging.'],
 ['Locally advanced tumour','Open; en bloc with a cuff of abdominal wall; ureteric catheter by urology','Resect adherent structures en bloc rather than separating them: adhesion may be tumour.']
 ],
@@ -66,14 +66,14 @@ call:['Bleeding near the SMV or Henle’s trunk','Duodenal or ureteric injury','
 
 setup:{
 theatre:['Lloyd-Davies (house), both arms tucked','Urinary catheter','Surgeon and camera on the patient’s left; screen on the right','Tilt: head down, left side down for the medial approach'],
-kit:['Laparoscopic stack, 10 mm Hasson port, 12 mm and two 5 mm ports','Energy device','Grena clips (house)','Wound protector','3-0 PDS for the anastomosis','2-0 Vicryl for the 12 mm port fascia; PDS 1 for the mini-laparotomy','Skin stapler'],
-standby:['Laparotomy set','Linear cutter for a stapled anastomosis','5-0 Prolene and vascular instruments','Colonoscope for on-table localisation']
+kit:['Laparoscopic stack, 10 mm Hasson port, 12 mm and two 5 mm ports','Energy device','Grena clips (house)','Endoscopic linear stapler with reloads','Barbed suture for the enterotomy','Specimen bag and wound protector','2-0 Vicryl for the 12 mm port fascia; suture for the extraction wound','Skin stapler'],
+standby:['Laparotomy set','3-0 PDS for a hand-sewn join (house)','5-0 Prolene and vascular instruments','Colonoscope for on-table localisation']
 },
 
 consent:{
 note:`Consent for laparoscopic right hemicolectomy, possible open operation
 Diagnosis and indication explained: [[adenocarcinoma of hepatic flexure, MDT decision for surgery]]
-Nature of operation explained: keyhole operation under general anaesthesia to remove the right side of the large bowel with its lymph nodes and the end of the small bowel, then join the small bowel to the large bowel; a [[5 to 7 cm]] cut near the umbilicus to remove the bowel; possible conversion to open
+Nature of operation explained: keyhole operation under general anaesthesia to remove the right side of the large bowel with its lymph nodes and the end of the small bowel, then join the small bowel to the large bowel; a [[5 to 7 cm]] cut [[low in the abdomen]] to remove the bowel; possible conversion to open
 Alternatives discussed: [[open operation]]; [[non-operative treatment: not curative]]
 Benefits: removal of the cancer; lymph node staging to guide further treatment
 General risks: bleeding, wound infection, chest infection, deep vein thrombosis and pulmonary embolism, cardiac events
@@ -84,12 +84,13 @@ Risks as charted in consent form acknowledged
 Patient showed good understanding, questions answered
 Consent signed`,
 figures:[
-['Leak, stapled against hand-sewn ileocolic anastomosis','2.5% against 6.0%','Cochrane review; cancer subgroup 1.3% against 6.7%'],
+['Leak after right-sided resection','8.1%','ESCP audit, 3,041 anastomoses, 2015'],
+['Wound infection, extracorporeal against intracorporeal join','OR 3.04','Meta-analysis of 10 RCTs, 2026'],
 ['Surgical complications within 30 days','20–22%','RELARC, 995 laparoscopic right colectomies'],
 ['Clavien-Dindo grade III–IV','1–3%','RELARC, CME against D2'],
-['Leak, intracorporeal against extracorporeal anastomosis','No difference','Meta-analysis, 7 RCTs, 720 patients']
+['Leak, intracorporeal against extracorporeal','No difference','Meta-analysis, 7 RCTs, 720 patients']
 ],
-versus:'If asked why not open: equivalent cancer outcomes with faster recovery (COST, COLOR, CLASICC). If asked about the join: house is hand-sewn; the Cochrane review favours stapled after cancer resection.'
+versus:'If asked why not open: equivalent cancer outcomes with faster recovery and fewer complications. If asked about the join: an intracorporeal join has fewer wound infections; hand-sewn and stapled do equally well.'
 },
 
 notes:{
@@ -108,20 +109,22 @@ Ascending colon mobilised along lateral peritoneal reflection
 Hepatic flexure taken down
 Gastrocolic ligament divided
 Right colic and right branch of middle colic vessels ligated and divided
-Midline mini-laparotomy incision [[joining epigastric port]], peritoneal cavity entered
-Entire right colon delivered to skin within wound protector
-Proximal transection [[10 cm]] proximal to IC valve
-Distal transection at [[mid transverse colon]]
+Ileum transected [[10 cm]] proximal to IC valve and [[mid transverse colon]] transected with [[endoscopic linear stapler]]
 {{Both ends well perfused}}
-End-to-end ileocolic anastomosis with [[3-0 PDS]] single layer interrupted, {{mesentery correctly orientated}}
+Intracorporeal side-to-side ileocolic anastomosis with [[endoscopic linear stapler 60 mm]], common enterotomy closed with [[3-0 barbed suture]], {{mesentery correctly orientated, anastomosis patent and haemostatic}}
+Specimen retrieved in bag via [[Pfannenstiel]] incision with wound protector
 Haemostasis secured
 [[12 mm]] port fascia closed with [[2-0 Vicryl]]
-Midline mini-laparotomy wound closed with [[PDS 1]]
+Extraction wound closed [[in layers]]
 Skin closed with skin stapler
 Dressing
 {{Swab, needle and instrument counts correct}}`,
 decisions:[
-['Stapled anastomosis','Side-to-side ileocolic anastomosis with [[linear cutter 75 mm]], common enterotomy closed with [[linear stapler]], {{staple line checked for bleeding}}'],
+['Extracorporeal, hand-sewn (house)',`Midline mini-laparotomy incision [[joining epigastric port]], peritoneal cavity entered
+Entire right colon delivered to skin within wound protector
+Proximal transection [[10 cm]] proximal to IC valve, distal transection at [[mid transverse colon]]
+End-to-end ileocolic anastomosis with [[3-0 PDS]] single layer interrupted, {{mesentery correctly orientated}}
+Midline mini-laparotomy wound closed with [[PDS 1]]`],
 ['Extended right hemicolectomy','Middle colic [[trunk]] ligated at origin, distal transection at [[distal transverse colon]]'],
 ['Mesenteric defect closed','Mesenteric defect closed with [[3-0 Vicryl]] continuous']
 ],
@@ -168,13 +171,14 @@ viva:[
 ['Laparoscopic or open?','COST, COLOR and CLASICC: equivalent oncological outcomes with faster recovery laparoscopically. Open for locally advanced tumours needing en bloc resection, as in the house open template.'],
 ['How many nodes, and why?','At least 12 (ESMO 2020). Fewer than 12 under-stages the cancer and is a high-risk feature in stage II when deciding on adjuvant chemotherapy.'],
 ['Obstructing caecal cancer in a fit patient?','Right hemicolectomy with primary anastomosis: WSES treats one-stage resection as standard for all but the frailest. End ileostomy if unstable or the bowel is poor.'],
-['Intracorporeal or extracorporeal anastomosis?','Meta-analysis of 7 RCTs: no difference in leak; intracorporeal gave less ileus, fewer wound infections and a shorter stay by about half a day. House is extracorporeal.'],
+['Intracorporeal or extracorporeal anastomosis?','Intracorporeal. A 2026 meta-analysis of 10 RCTs found extracorporeal joins had more wound infections (OR 3.04) and a longer stay; another of 7 RCTs found no difference in leak. Extracorporeal is quicker by about 13 minutes.'],
+['Stapled or hand-sewn?','Either. The 2026 meta-analysis of 13 RCTs found no difference. The 2011 Cochrane review had favoured stapled; the 2015 ESCP audit of 3,041 patients found stapled leaked more after adjustment (OR 1.43).'],
 ['Leak after a right hemicolectomy?','Day 3–7: tachycardia, fever, ileus, rising CRP. CT with contrast. Contained collection: antibiotics and percutaneous drainage. Peritonitis or instability: laparotomy, take down the anastomosis, end ileostomy, with or without a mucous fistula.']
 ],
 
 sources:{
 steps:[
-'House technique: senior’s CMS personal templates “Lap R Hemicolectomy” and “Right hemicolectomy” (YO Templates). The open template photo ends before the anastomosis and closure.',
+'Steps follow the newest evidence (02/12/2026): intracorporeal join, Kessler 2026. The rest of the dissection follows the senior’s CMS template “Lap R Hemicolectomy”; its extracorporeal hand-sewn join is the house decision line. The open template “Right hemicolectomy” photo ends before the anastomosis and closure.',
 'Port sites as written in the template: LLQ, RLQ and RUQ, with the mini-laparotomy “joining epigastric port”. Confirm these with your senior.',
 'Tips marked with a lamp are craft points. Treat them as unverified until you have tried them.'],
 anatomy:[
@@ -183,23 +187,24 @@ anatomy:[
 pitfalls:['<a href="https://doi.org/10.1016/S1470-2045(20)30685-9">Xu L et al. RELARC short-term outcomes. Lancet Oncol 2021;22:391–401</a>: vascular injury 3% with CME against 1% with D2.','Bleeding, duodenal and leak management: standard practice.'],
 setup:['House set-up: senior’s CMS template “Lap R Hemicolectomy”. Team positions are common practice, not from the template.'],
 consent:[
-'<a href="https://doi.org/10.1002/14651858.CD004320.pub3">Choy PY et al. Stapled versus handsewn methods for ileocolic anastomoses. Cochrane Database Syst Rev</a>.',
+'<a href="https://doi.org/10.1007/s00464-026-12918-y">Kessler C et al. Access routes and anastomotic techniques for right-sided colonic resections: meta-analysis of RCTs. Surg Endosc 2026;40:7492–7513</a>.','<a href="https://doi.org/10.1111/codi.13646">2015 ESCP Collaborating Group. Method of anastomosis and anastomotic failure after right hemicolectomy and ileo-caecal resection. Colorectal Dis 2017;19:e296–e311</a>.',
 '<a href="https://doi.org/10.1016/S1470-2045(20)30685-9">Xu L et al. RELARC short-term outcomes. Lancet Oncol 2021</a>.',
 '<a href="https://doi.org/10.1159/000541373">Wei P et al. Intracorporeal versus extracorporeal anastomosis in laparoscopic right hemicolectomy: meta-analysis of RCTs. Dig Surg 2024;41:224–244</a>.'],
-notes:['Wording follows the senior’s CMS personal template “Lap R Hemicolectomy”; the open deviation follows “Right hemicolectomy” as far as the photo shows. Orders and discharge use common HA short forms.'],
+notes:['Wording follows the senior’s CMS personal template “Lap R Hemicolectomy”, with the join and extraction changed to the intracorporeal default; the house join is a decision line. The open deviation follows “Right hemicolectomy” as far as the photo shows. Orders and discharge use common HA short forms.'],
 viva:[
 '<a href="https://doi.org/10.1200/JCO.24.00393">Lu J et al. Extent of lymphadenectomy for right-sided colon cancer: the RELARC trial. J Clin Oncol 2024;42:3957–3966</a>.',
 '<a href="https://doi.org/10.1200/JCO.2009.24.1448">West NP et al. CME with central vascular ligation produces an oncologically superior specimen. J Clin Oncol 2010;28:272–278</a>.',
 'Clinical Outcomes of Surgical Therapy Study Group (COST). N Engl J Med 2004;350:2050–2059. Buunen M et al. (COLOR). Lancet Oncol 2009;10:44–52. Guillou PJ et al. (CLASICC). Lancet 2005;365:1718–1726.',
 'Argilés G et al. Localised colon cancer: ESMO Clinical Practice Guidelines. Ann Oncol 2020;31:1291–1305.',
 'Pisano M et al. 2017 WSES guidelines on colon and rectal cancer emergencies: obstruction and perforation. World J Emerg Surg 2018;13:36.',
-'Wei P et al. Dig Surg 2024, as above.']
+'Wei P et al. Dig Surg 2024, as above.','Kessler 2026 and ESCP 2017, as above.']
 },
 
 dg:{
 setup:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Port sites, extraction incision and team positions for laparoscopic right hemicolectomy">
 <g fill="none" stroke="var(--muted-text)" stroke-width="1.5"><circle cx="170" cy="24" r="14"/><path d="M122 44H218Q226 44 226 52V188Q226 196 218 196H122Q114 196 114 188V52Q114 44 122 44Z"/><path d="M136 196L108 288M204 196L232 288"/><circle cx="170" cy="118" r="2.5"/></g>
-<path d="M170 88V122" stroke="var(--accent-text)" stroke-width="3" stroke-linecap="round"/>
+<path d="M170 88V122" stroke="var(--muted-text)" stroke-width="2" stroke-dasharray="4 3" stroke-linecap="round"/>
+<path d="M144 184Q170 194 196 184" fill="none" stroke="var(--accent-text)" stroke-width="3" stroke-linecap="round"/>
 <g fill="var(--surface)" stroke="var(--accent-text)" stroke-width="2"><circle cx="170" cy="134" r="5"/><circle cx="206" cy="168" r="6"/><circle cx="136" cy="168" r="4"/><circle cx="136" cy="74" r="4"/></g>
 <g fill="var(--surface-high)" stroke="var(--border)" stroke-width="1"><rect x="12" y="20" width="84" height="30" rx="4"/><rect x="244" y="118" width="84" height="30" rx="4"/><rect x="244" y="232" width="84" height="30" rx="4"/></g>
 <text class="b" x="54" y="39" text-anchor="middle">Screen</text><text class="b" x="286" y="137" text-anchor="middle">Surgeon</text><text class="b" x="286" y="251" text-anchor="middle">Camera</text>
@@ -208,8 +213,9 @@ setup:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Port
 <text class="b" x="12" y="182">RLQ 5 mm</text>
 <text class="b" x="12" y="130">Camera 10 mm,</text><text x="12" y="144">open entry</text>
 <text class="b" x="244" y="200">LLQ 12 mm</text>
-<text class="b" x="244" y="72">Mini-laparotomy</text><text x="244" y="86">for extraction</text>
-</svg><figcaption>Lloyd-Davies, as in the template. Camera port below the umbilicus by open entry; a 12 mm port in the left lower quadrant and 5 mm ports in the right lower and right upper quadrants, as the template states. The colon comes out through a midline mini-laparotomy. Surgeon and camera on the patient’s left with the screen opposite is common practice, not from the template.</figcaption></figure>`,
+<text class="b" x="12" y="214">Extraction:</text><text x="12" y="228">Pfannenstiel</text><path d="M146 188L84 214" fill="none" stroke="var(--muted-text)" stroke-width="1"/>
+<text class="b" x="244" y="72">House: midline</text><text x="244" y="86">mini-laparotomy</text>
+</svg><figcaption>Lloyd-Davies, as in the template. Camera port below the umbilicus by open entry; a 12 mm port in the left lower quadrant and 5 mm ports in the right lower and right upper quadrants, as the template states. With the join done inside, the specimen comes out through a Pfannenstiel incision; the house way joins outside through a midline mini-laparotomy (dashed). Surgeon and camera on the patient’s left with the screen opposite is common practice, not from the template.</figcaption></figure>`,
 anat:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Right colon blood supply and lines of division for a right hemicolectomy">
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
 <path d="M322 56H112Q72 56 72 96V232Q72 260 98 260Q118 260 118 242" stroke="var(--muted-text)" stroke-width="26"/>

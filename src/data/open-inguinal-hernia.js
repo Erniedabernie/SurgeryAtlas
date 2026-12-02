@@ -96,7 +96,7 @@ procedure:`Supine, skin prepped and draped
 [[Local anaesthesia with 0.5% lignocaine with adrenaline]]
 [[Right]] suprainguinal incision, dissection down to external oblique aponeurosis
 External oblique aponeurosis split, cord slung
-{{Ilioinguinal nerve identified and preserved}}
+{{Ilioinguinal, iliohypogastric and genital branch of genitofemoral nerves identified and preserved}}
 {{Vas deferens and testicular vessels identified and safeguarded}}
 [[Indirect sac dissected out from cord structures down to deep inguinal ring then opened, contents reduced into peritoneal cavity]]
 [[Sac transfixed with 2-0 Vicryl at preperitoneal level then divided]]

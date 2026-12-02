@@ -13,7 +13,7 @@ steps:[
 {t:'Mesoappendix', how:'Open a window at the base. Divide the mesoappendix with diathermy, staying on the appendix, until the base is skeletonised all the way round.', why:'Staying close to the appendix keeps heat away from caecum and ileum. No device has been shown to be better than simple diathermy.', tip:'If the tip is buried, start at the base and work towards the tip (retrograde). The base is the only part you must see.'},
 {t:'Base', how:'Three PDS Endoloops: two on the stump, one on the specimen side. Divide between them. Leave a short stump and inspect it.', why:'Two on the stump for security; one on the specimen so the cut end does not spill. A long stump can inflame again years later.', tip:'Pass the grasper through the open loop first, then grasp the appendix and slide the loop down over it. Cut the tail at about 5 mm, not flush.'},
 {t:'Retrieve', how:'Appendix into an Endopouch and out through the subumbilical port. Cut it open on the back table and look at the lumen and mucosa.', why:'A bagged specimen never touches the wound. Opening it tells you today, not in two weeks, whether there is a faecolith, a mucocele or a tumour at the base.', tip:'Move the camera to the left 10 mm port and bring the bag out through the umbilicus under vision.'},
-{t:'Wash and drain', how:'House practice: irrigate with warm saline until clear, suck dry, drain through the suprapubic port site to the pelvis, anchored with 2-0 Nylon.', why:'See “House and evidence” below. The guideline position differs on both points.'},
+{t:'Suction, no drain', how:'Suck the pelvis and right paracolic gutter dry. No irrigation and no drain (WSES 2020, both strong). House practice irrigates until clear and drains to the pelvis: see the table below.', why:'Irrigation adds nothing over suction and does not prevent abscess; a drain lengthens stay without reducing abscess, even when the appendix has perforated.'},
 {t:'Close', how:'Ports out under vision. Fascia with 2-0 Vicryl at the 10 mm sites, skin with 3-0 Ethilon. Local anaesthetic to the wounds, dressing. Counts confirmed. Appendix to histology.', why:'Watching the ports come out is the only chance to see an abdominal wall bleeder. Every appendix goes to histology because the eye misses tumours.'}
 ],
 house:[
@@ -105,17 +105,16 @@ Base of appendix controlled with [[PDS Endoloops x3]] then divided
 {{Stump secure, haemostasis ensured}}
 Appendix retrieved via subumbilical port within Endopouch
 Specimen cut open, findings as above
-[[Irrigation with warm normal saline till clear, peritoneal fluid sucked dry]]
-[[Drain inserted via suprapubic port to pelvis, anchored with 2-0 Nylon]]
+[[Peritoneal fluid sucked dry from pelvis and right paracolic gutter, no irrigation]]
+[[No drain]]
 Ports removed {{under vision}}
 Fascia closed with [[2-0 Vicryl]], skin with [[3-0 Ethilon]]
 Local anaesthetic infiltration, dressing
 {{Swab, needle and instrument counts correct}}
 Appendix sent for histology`,
 decisions:[
-['No drain','No residual cavity or ongoing contamination, drain not placed'],
-['Drain','Drain placed to pelvis in view of [[purulent contamination]]'],
-['Suction only','Purulent fluid aspirated from pelvis and right paracolic gutter, no irrigation']
+['Irrigation (house)','Irrigation with warm normal saline till clear, peritoneal fluid sucked dry'],
+['Drain (house)','Drain inserted via suprapubic port to pelvis, anchored with [[2-0 Nylon]]']
 ],
 deviations:[
 ['Conversion to open',`Dense adhesions around caecum, appendix unable to be dissected safely laparoscopically
@@ -152,7 +151,7 @@ Analgesics regular and PRN
 [[No post-op Abx (uncomplicated appendicitis)]]
 [[BP/P Q1H x4 then Q4H if stable]]
 Early mobilisation, DVT prophylaxis as assessed
-[[Chart drain output, off drain when minimal and serous]]
+[[If drain: chart output, off when minimal and serous]]
 Inform if T > 38, P > 100 or increasing pain`,
 discharge:`Home when afebrile, DAT and pain controlled, [[D1]]
 Wound care advice given, [[STO D7 to D10]]

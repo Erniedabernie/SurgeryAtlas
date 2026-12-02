@@ -19,7 +19,7 @@ evidence:[
 'PRIMA: patients with an AAA or BMI of 27 or more. Incisional hernia at 2 years: primary suture 30%, onlay mesh 13%, sublay mesh 18%. Long-term follow-up kept the benefit of both meshes.',
 'EHS and AHS 2022: continuous small-bites closure with a slowly absorbable suture for elective midline laparotomy; non-midline and laparoscopic approaches preferred when safe.'
 ],
-ops:['laparotomy-sbo','perforated-peptic-ulcer','hartmanns-procedure','trauma-laparotomy','gastrojejunostomy-feeding-jejunostomy','small-bowel-resection','right-hemicolectomy'],
+ops:['laparotomy-sbo','perforated-peptic-ulcer','hartmanns-procedure','trauma-laparotomy','gastrojejunostomy-feeding-jejunostomy','small-bowel-resection','right-hemicolectomy','gallstone-ileus'],
 viva:[
 ['Describe the small bites technique.','A continuous slowly absorbable monofilament, bites of the aponeurosis only, 5 mm from the edge and 5 mm apart, giving a suture length at least four times the wound length. In STITCH it cut incisional hernia at 1 year from 21% to 13%.'],
 ['Who would you close with a prophylactic mesh?','Patients at high risk of incisional hernia: an abdominal aortic aneurysm or obesity. PRIMA, in patients with an AAA or BMI of 27 or more, cut incisional hernia from 30% to 13% with onlay mesh and 18% with sublay mesh.'],

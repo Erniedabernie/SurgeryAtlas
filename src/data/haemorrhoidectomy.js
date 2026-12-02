@@ -19,8 +19,8 @@ steps:[
 house:[
 ['Indication','Grade III–IV, or lower grades failing office treatment','SICCR 2020: excision remains first choice for grade III–IV (Level 1, Grade A). ESCP 2020 and ASCRS 2024 guidelines.'],
 ['Excision or stapled haemorrhoidopexy','Excision','eTHoS (777 patients): better quality of life over 24 months after excision; stapled less painful in the first 6 weeks; serious adverse events 9% after excision, 7% after stapling.'],
-['Open or closed','[[Open]]','SICCR meta-analysis of 11 RCTs (1,326 patients): closed had less pain, faster healing and less bleeding, but a longer operation.'],
-['Energy device','[[Not routine]]','PROSPECT 2022: Milligan–Morgan is more painful than LigaSure, ultrasonic or stapled techniques. SICCR: energy devices may reduce complications, at higher cost.'],
+['Open or closed','Open (confirm with your unit)','SICCR meta-analysis of 11 RCTs (1,326 patients): closed had less pain, faster healing and less bleeding, but a longer operation.'],
+['Energy device','Not routine (confirm with your unit)','PROSPECT 2022: Milligan–Morgan is more painful than LigaSure, ultrasonic or stapled techniques. SICCR: energy devices may reduce complications, at higher cost.'],
 ['Grade II–III: banding or artery ligation','Banding first','HubBLe: recurrence at 1 year 30% after artery ligation against 49% after a single banding, mainly from repeat bandings; artery ligation was more painful.'],
 ['Analgesia','Paracetamol and an NSAID, laxatives, topical agent','PROSPECT 2022: paracetamol with an NSAID, single-dose dexamethasone, laxatives; topical metronidazole, diltiazem, sucralfate or GTN at the surgeon’s choice; opioids for rescue only.'],
 ['Urinary retention','Limit IV fluids','SICCR: multimodal analgesia reduces urinary retention (Level 1, Grade B).']

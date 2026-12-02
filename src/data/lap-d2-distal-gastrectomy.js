@@ -22,7 +22,7 @@ steps:[
 {t:'Roux limb', how:'Divide the jejunum with the linear stapler and bury the stump. Bring the distal limb up antecolic. Side-to-side jejunojejunostomy with continuous 3/0 PDS, 40 cm or more down the Roux limb.', why:'A Roux limb of this length keeps bile out of the remnant.', tip:'Mark the proximal end of the Roux limb with a stitch before dividing. Joining the biliopancreatic limb to the stomach by mistake (a Roux-en-O) is a disaster.'},
 {t:'Gastrojejunostomy', how:'Stapled side-to-side gastrojejunostomy (house: NTLC 75). Close the common opening with 3/0 PDS.', why:'A wide stapled stoma empties well and is quick to make through a small wound.'},
 {t:'Close the windows', how:'Close the jejunojejunostomy mesenteric defect and Petersen’s space.', why:'Open defects allow internal herniation and closed-loop obstruction later.'},
-{t:'Check and close', how:'OGD to check the anastomosis for patency and bleeding. NG tube placed in the jejunum. Tube drain beneath the anastomosis, passing through Morison’s pouch to lie by the duodenal stump. Fascia PDS 1, port fascia 2/0 Vicryl, skin staples. Counts.', why:'An early stump or pancreatic leak declares itself in the drain.', tip:'Ask whether your unit sends the nodes separately by station. At least 16 nodes are needed for accurate staging.'}
+{t:'Check and close', how:'OGD to check the anastomosis for patency and bleeding. NG tube placed in the jejunum. No routine drain (Cochrane); house practice places a tube drain through Morison’s pouch to the duodenal stump. Fascia PDS 1, port fascia 2/0 Vicryl, skin staples. Counts.', why:'A routine drain has not been shown to improve outcome after gastrectomy. Where one is placed, an early stump or pancreatic leak declares itself in it.', tip:'Ask whether your unit sends the nodes separately by station. At least 16 nodes are needed for accurate staging.'}
 ],
 house:[
 ['Approach','Laparoscopy-assisted, extracorporeal anastomoses','Stage I: KLASS-01 and JCOG0912 showed laparoscopy non-inferior. Locally advanced: KLASS-02 and CLASS-01 showed the same, with qualified surgeons.'],
@@ -143,7 +143,7 @@ GJ anastomosis performed with [[NTLC 75]], GJ window closed with [[3/0 PDS]]
 {{Mesenteric windows closed}}
 {{Anastomosis checked with OGD}}, [[NG tube placed at jejunum]]
 Haemostasis secured
-[[Tubal drain placed underneath anastomosis, passing through Morison's pouch]], anchored with [[2-0 Nylon]]
+[[No drain]]
 Fascia closed with [[PDS 1]], port wounds closed with [[2/0 Vicryl]], skin with staples
 {{Swab, needle and instrument counts correct}}
 [[LN dissected off specimen by station and sent separately]]`,
@@ -151,6 +151,7 @@ decisions:[
 ['Cholecystectomy','Cholecystectomy done [[in view of gallstones]], gallbladder specimen out via mini-laparotomy'],
 ['Omentectomy','[[Greater omentum resected en bloc with specimen]]'],
 ['Nasojejunal tube','OGD-guided NJ tube inserted, tip at [[__ cm]]'],
+['Drain (house)','Tubal drain placed underneath anastomosis, passing through Morison’s pouch, anchored with [[2-0 Nylon]]'],
 ['Drains behind the GJ','[[Tubal drains placed posterior to GJ, passing through Morison’s pouch]], anchored with [[2-0 Nylon]]']
 ],
 deviations:[
@@ -174,12 +175,12 @@ IV PPI
 Analgesics regular and PRN [[PCA]]
 [[BP/P Q1H x4 then Q4H if stable]]
 Strict I/O, inform if UO < 0.5 ml/kg/h
-Chart drain output, drain amylase [[POD1 and POD3]]
+[[If drain: chart output, drain amylase POD1 and POD3]]
 [[Sips POD1, fluids POD2, soft diet POD3 to POD4 if no clinical leak]]
 Dietitian referral
 Chest physio, early mobilisation, DVT prophylaxis as assessed
 Inform if T > 38, P > 100, bile-stained or turbid drain, increasing pain`,
-discharge:`Home when DAT with small frequent meals, afebrile, drain off, [[POD5 to POD7]]
+discharge:`Home when DAT with small frequent meals, afebrile, [[drain off]], [[POD5 to POD7]]
 Dietary advice: small frequent meals, avoid sweet loads
 FU surgical clinic [[2 weeks]], trace histology: pTNM, nodes retrieved, margins
 Refer oncology for [[adjuvant chemotherapy]] as per MDT
