@@ -58,6 +58,7 @@ Draft pages:
 - 29/11/2026: twelve principle pages (access, laparotomy closure, anastomosis, stomas, damage control, and seven moved from v1); browse by condition
 - 01/12/2026: large bowel obstruction and sigmoid volvulus conditions
 - 01/12/2026: small bowel resection and anastomosis, right hemicolectomy (from the senior’s laparoscopic and open templates), colonoscopy and polypectomy, excisional haemorrhoidectomy; six more conditions
+- 02/12/2026: steps now follow the newest evidence, with the senior’s way kept as the house column and a decision line; enterolithotomy for gallstone ileus
 
 Decision support only — verify against local protocols.
 
