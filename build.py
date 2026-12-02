@@ -14,7 +14,8 @@ order = ["lap-appendicectomy", "lap-cholecystectomy", "open-inguinal-hernia", "h
          "perforated-peptic-ulcer", "bleeding-duodenal-ulcer", "ogd-haemostasis", "peg",
          "lap-gastric-wedge", "gastrojejunostomy-feeding-jejunostomy", "lap-d2-distal-gastrectomy", "total-gastrectomy",
          "laparotomy-sbo", "hartmanns-procedure", "emergency-groin-hernia", "perianal-abscess", "trauma-laparotomy",
-         "small-bowel-resection", "gallstone-ileus", "right-hemicolectomy", "colonoscopy-polypectomy", "haemorrhoidectomy"]
+         "small-bowel-resection", "gallstone-ileus", "right-hemicolectomy", "colonoscopy-polypectomy", "haemorrhoidectomy",
+         "wide-local-excision", "simple-mastectomy", "modified-radical-mastectomy", "sentinel-node-biopsy"]
 files = sorted(glob.glob(str(src / "data" / "*.js")),
                key=lambda f: (order.index(Path(f).stem) if Path(f).stem in order else 99, f))
 data = "const P = [];\n" + "\n".join(read(f) for f in files)

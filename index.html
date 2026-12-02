@@ -4992,6 +4992,695 @@ anat:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Anus 
 });
 
 P.push({
+id:'wide-local-excision', team:'BRS', name:'Wide local excision of breast', aka:'wide local excision wle lumpectomy breast conserving surgery bcs partial mastectomy wire localisation guidewire magseed seed localisation cavity shave margins orientation clips',
+system:'Breast', list:'elective', approach:'Open',
+aim:'Remove the cancer with a clear margin and a good shape, localised accurately, orientated for the pathologist, and marked for radiotherapy.',
+status:'Draft 0.1 · 02/12/2026 · sourced, not yet tested by you in theatre',
+houseHead:['Step','House','Guideline and trials'],
+
+steps:[
+{t:'Checks and marking', how:'WHO checklist. Side and site marked. Imaging on the screen: the lesion, any clip, and the localisation (wire or seed) placed before surgery for an impalpable lesion. Know whether a sentinel node biopsy is planned.', why:'Most errors in breast surgery are wrong side, wrong site, or the lesion not in the specimen. Check them before the knife.'},
+{t:'Position', how:'Supine, general anaesthesia, the arm on the operated side on a board at no more than 90°.', why:'More abduction stretches the brachial plexus.'},
+{t:'Incision', how:'Curvilinear incision over the lesion (house), placed so it could be included in a mastectomy later if needed.', why:'A curvilinear incision follows the skin tension lines and heals with a better scar; one sited badly makes a later mastectomy awkward.'},
+{t:'Find the lesion', how:'Palpable: by feel. Impalpable: follow the wire, or the seed with its probe. Intraoperative ultrasound where available.', why:'In meta-analyses of RCTs, ultrasound guidance gave more clear margins than wire guidance; seed techniques were non-inferior to wire.'},
+{t:'Excise', how:'Excise the lesion with a rim of normal tissue, down to the pectoral fascia if the lesion is deep (house: with or without the fascia). Keep the specimen in one piece; do not cut into it.', why:'A specimen cut into cannot be assessed for margins.'},
+{t:'Orientate and X-ray', how:'House: 2-0 silk stitches, two short superiorly and two long laterally. Specimen X-ray for an impalpable lesion: the lesion and its marker must be in the specimen.', why:'The pathologist reports which margin is close; without orientation a positive margin means re-excising the whole cavity.', tip:'Check your unit’s stitch convention before you tie: “short superior, long lateral” is common but not universal.'},
+{t:'Shave the cavity', how:'Take a further shave of each cavity wall, labelled by side.', why:'In an RCT, cavity shaves halved positive margins (19% against 34%) and second operations for margins (10% against 21%). Not in the house template: see the table.'},
+{t:'Haemostasis and clips', how:'Haemostasis. House: four metal clips to the cavity walls.', why:'Clips mark the tumour bed for the radiotherapy boost.'},
+{t:'Close', how:'House: breast tissue apposed with 2-0 Vicryl; irrigate with water; skin with 3-0 Vicryl and 4-0 Monocryl; Steri-Strips and dressing. No drain.', why:'Apposing the gland avoids a dent. A drain is not needed after a wide local excision: see the table.'}
+],
+house:[
+['Incision','Curvilinear over the lesion','Standard practice.'],
+['Localisation','Not in the template','Review of RCTs and cohorts (2023): radioactive seed non-inferior to wire; ultrasound guidance gave more clear margins in meta-analyses of RCTs; magnetic and radar devices comparable in cohorts.'],
+['Margins','Not in the template','SSO–ASTRO 2014: no ink on tumour is adequate for invasive cancer with whole-breast radiotherapy; wider margins did not lower recurrence. DCIS: 2 mm (SSO–ASTRO–ASCO 2016).'],
+['Cavity shave','Not in the template','RCT (235 patients): positive margins 19% against 34%; second operation 10% against 21%; no difference in complications. The steps include it.'],
+['Orientation','2-0 silk: two short superior, two long lateral','Unit convention; agree it with your pathologists.'],
+['Cavity clips','Four metal clips','Common practice to guide the radiotherapy boost.'],
+['Irrigation','Water','No clinical evidence either way.'],
+['Drain','Minivac drain','Review of systematic reviews: a drain lowers seroma but lengthens stay; omitting it after wide local excision and sentinel node biopsy is possible, at the cost of more clinic aspirations. The steps leave it out.']
+],
+
+anatomy:{
+points:[
+'Extent: clavicle to inframammary fold, sternal edge to mid-axillary line, with the axillary tail running up into the axilla.',
+'Cooper’s ligaments run from the deep fascia to the skin; tumour involving them dimples the skin.',
+'The breast lies on the pectoral fascia over pectoralis major, separated by the loose retromammary space.',
+'Blood supply: internal thoracic perforators medially, lateral thoracic artery laterally, and intercostal perforators.',
+'Location is given by side, clock face and distance from the nipple: the template’s L4H is the left breast at 4 o’clock.'
+],
+table:{title:'Margin targets with whole-breast radiotherapy', head:['Disease','Adequate margin','Source'], rows:[
+['Invasive cancer','No ink on tumour','SSO–ASTRO 2014'],
+['DCIS','2 mm','SSO–ASTRO–ASCO 2016'],
+['Ink on tumour (either)','Re-excision','Both guidelines']
+]},
+danger:[
+'Pectoralis major and the chest wall under a deep lesion.',
+'Skin over a superficial lesion: too thin and it necroses, too thick and the margin is close.',
+'The wire: cut or pulled out, it no longer guides you.',
+'Lateral thoracic vessels near the axillary tail.'
+]
+},
+
+pitfalls:[
+{t:'Lesion not in the specimen', a:'Specimen X-ray for every impalpable lesion; compare with the films.', r:'Re-explore the cavity guided by the X-ray. If still missing, close, image after surgery, and plan again. Tell the patient.'},
+{t:'Wire cut or dislodged', a:'Deliver the wire tip into the wound early and keep it in the specimen.', r:'Use the films, the clip and ultrasound to find the lesion; specimen X-ray before you close.'},
+{t:'Positive margin', a:'Orientate, shave the cavity, keep the specimen intact.', r:'Re-excise the named margin at a second operation; mastectomy if margins stay positive.'},
+{t:'Haematoma', a:'Careful haemostasis before closure.', r:'Expanding: evacuate in theatre.'},
+{t:'Poor shape', a:'Appose the gland; plan oncoplastic techniques for larger resections.', r:'Refer for reshaping or volume replacement later.'}
+],
+call:['Lesion not in the specimen','Tumour involving skin or chest wall','Wire lost','Excision large for the breast size'],
+
+setup:{
+theatre:['Supine, arm on a board at 90° or less','Imaging on the screen','Surgeon on the operated side, assistant opposite'],
+kit:['Localisation probe if seed-localised','Specimen X-ray available','2-0 silk for orientation','Metal clips','2-0 Vicryl; 3-0 Vicryl and 4-0 Monocryl for skin','Steri-Strips'],
+standby:['Intraoperative ultrasound','Blue dye and gamma probe if sentinel node biopsy planned']
+},
+
+consent:{
+note:`Consent for [[left]] wide local excision [[with wire / seed localisation]] [[and sentinel lymph node biopsy]]
+Diagnosis and indication explained: [[invasive ductal carcinoma, left breast 4 o'clock, MDT decision for breast-conserving surgery]]
+Nature of operation explained: removal of the cancer with a rim of normal breast under general anaesthesia; metal clips left in the cavity to guide radiotherapy
+Alternatives discussed: mastectomy, with or without reconstruction; [[primary endocrine therapy]]
+Benefits: removal of the cancer while conserving the breast; with radiotherapy, survival equal to mastectomy
+General risks: bleeding, haematoma, infection, anaesthetic risks
+Specific risks: further operation if the margins are not clear, change in breast shape and asymmetry, seroma, numbness around the scar, need for radiotherapy afterwards
+Risks as charted in consent form acknowledged
+Patient showed good understanding, questions answered
+Consent signed`,
+figures:[
+['Second operation for margins, without cavity shave','21%','RCT, 235 patients'],
+['Second operation for margins, with cavity shave','10%','Same RCT'],
+['Positive margins, without and with shave','34% and 19%','Same RCT']
+],
+versus:'Against mastectomy: with whole-breast radiotherapy, breast conservation gives equal survival; the price is radiotherapy and a chance of further surgery for margins.'
+},
+
+notes:{
+findings:`[[2 cm firm lesion at left breast 4 o'clock, 3 cm from nipple]]
+[[Specimen X-ray: lesion and clip within specimen]]`,
+procedure:`Supine, GA, [[left]] arm on board
+Skin prepped & draped
+Curvilinear incision over [[L4H]]
+[[Wire / seed]] localised lesion identified
+Wide local excision performed [[with prepectoral fascia]]
+Orientation marked with 2-0 silk stitches (2 short stitches superiorly, 2 long stitches laterally)
+{{Specimen X-ray: lesion and marker within specimen}}
+Cavity shave margins taken: [[superior, inferior, medial, lateral, deep]], labelled separately
+Haemostasis secured
+Metal clips x4 applied to cavity walls
+Breast tissue apposed with 2-0 Vicryl
+Wound irrigation with water
+Wound closed with 3-0 Vicryl / 4-0 Monocryl
+Steri-Strips, dressing
+{{Swab, needle and instrument counts correct}}`,
+decisions:[
+['Drain (house)','Minivac drain inserted'],
+['Sentinel node biopsy','See sentinel node biopsy note'],
+['Palpable, no localisation','Lesion palpable, excised under palpation guidance']
+],
+deviations:[
+['Lesion not in specimen',`Specimen X-ray: [[lesion / marker]] not seen
+Cavity re-explored, further tissue excised from [[__]] aspect
+{{Repeat specimen X-ray: lesion within specimen}}`],
+['Senior called',`Senior kindly scrubbed in at [[__:__]]
+[[Dr __]] continued as chief surgeon`]
+],
+postop:`DAT
+Analgesics regular and PRN
+[[Wound check, dressing intact]]
+Encourage arm and shoulder exercises
+Inform if wound swelling, bleeding or fever`,
+discharge:`Home [[same day / D1]]
+FU breast clinic [[1 to 2 weeks]] for histology and margins
+[[Refer oncology for radiotherapy as per MDT]]
+To return if wound swelling, redness, discharge or fever`
+},
+
+viva:[
+['What margin do you need?','Invasive cancer with whole-breast radiotherapy: no ink on tumour (SSO–ASTRO 2014; wider margins did not lower recurrence). DCIS: 2 mm (SSO–ASTRO–ASCO 2016). Ink on tumour means re-excision.'],
+['How can you reduce re-excision?','Cavity shave margins: an RCT halved positive margins (34% to 19%) and second operations (21% to 10%). Also accurate localisation, intraoperative ultrasound, specimen X-ray, and orientation so only the named margin is re-excised.'],
+['Wire or seed?','Radioactive seeds were non-inferior to wire in RCTs; magnetic and radar devices look comparable in cohorts and decouple radiology from theatre scheduling. Ultrasound guidance gave more clear margins in meta-analyses of RCTs.'],
+['Why leave clips in the cavity?','To mark the tumour bed for the radiotherapy boost, especially after the gland has been moved to close the cavity.'],
+['Contraindications to breast conservation?','Multicentric disease that cannot be removed with acceptable shape, persistently positive margins, inability to have radiotherapy (previous chest wall radiotherapy, some connective tissue disorders, pregnancy at the time it would be given), and patient preference.'],
+['Do you drain after a wide local excision?','No routine drain: a drain reduces seroma but lengthens stay, and omitting it after wide local excision and sentinel node biopsy is possible; more patients need a clinic aspiration.']
+],
+
+sources:{
+steps:[
+'House technique: senior’s CMS personal template “Breast Lumpectomy” (YO Templates). Steps follow the newest evidence; the template’s drain is a decision line and its cavity shave is added.',
+'<a href="https://doi.org/10.1056/NEJMoa1504473">Chagpar AB et al. A randomized, controlled trial of cavity shave margins in breast cancer. N Engl J Med 2015;373:503–510</a>.',
+'<a href="https://doi.org/10.3390/cancers15041173">Banys-Paluchowski M et al. Localization techniques for non-palpable breast lesions: current status. Cancers 2023;15:1173</a>.',
+'Tips marked with a lamp are craft points. Treat them as unverified until you have tried them.'],
+anatomy:[
+'<a href="https://doi.org/10.1245/s10434-014-3481-4">Moran MS et al. SSO–ASTRO consensus guideline on margins in invasive breast cancer. Ann Surg Oncol 2014;21:704–716</a>.',
+'<a href="https://doi.org/10.1245/s10434-016-5449-z">Morrow M et al. SSO–ASTRO–ASCO consensus guideline on margins in DCIS. Ann Surg Oncol 2016;23:3801–3810</a>.',
+'Breast anatomy: standard texts.'],
+pitfalls:['Chagpar 2015, as above.','Management of a missed lesion: common practice.'],
+setup:['Common practice; correct to your unit’s.'],
+consent:['Chagpar 2015, as above.'],
+notes:['Wording follows the senior’s CMS template “Breast Lumpectomy”, with cavity shave and specimen X-ray added and the drain moved to a decision line. Orders and discharge use common HA short forms.'],
+viva:['Moran 2014, Morrow 2016, Chagpar 2015 and Banys-Paluchowski 2023, as above.','<a href="https://doi.org/10.1159/000360928">Ebner F et al. Should a drain be placed in early breast cancer surgery? Breast Care 2014;9:116–122</a>.','Contraindications to breast conservation: standard teaching.']
+},
+
+dg:{setup:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Theatre set-up for breast surgery on the left side">
+<g fill="none" stroke="var(--muted-text)" stroke-width="1.5"><circle cx="170" cy="24" r="14"/><path d="M122 44H218Q226 44 226 52V188Q226 196 218 196H122Q114 196 114 188V52Q114 44 122 44Z"/><path d="M136 196L108 288M204 196L232 288"/><path d="M122 58H40"/></g>
+<rect x="226" y="48" width="104" height="18" rx="3" fill="none" stroke="var(--muted-text)" stroke-width="1.5"/>
+<path d="M226 57H322" stroke="var(--muted-text)" stroke-width="1.5"/>
+<circle cx="196" cy="96" r="18" fill="none" stroke="var(--accent-text)" stroke-width="2"/>
+<g fill="var(--surface-high)" stroke="var(--border)" stroke-width="1"><rect x="244" y="96" width="84" height="30" rx="4"/><rect x="12" y="96" width="84" height="30" rx="4"/><rect x="244" y="232" width="84" height="30" rx="4"/></g>
+<text class="b" x="286" y="115" text-anchor="middle">Surgeon</text><text class="b" x="54" y="115" text-anchor="middle">Assistant</text><text class="b" x="286" y="251" text-anchor="middle">Scrub nurse</text>
+<text class="b" x="228" y="38">Arm board, ≤ 90°</text>
+<path d="M214 104L242 140" fill="none" stroke="var(--muted-text)" stroke-width="1"/><text class="b" x="244" y="152">Operated</text><text x="244" y="166">breast</text>
+</svg><figcaption>Shown for a left breast. Supine, the arm on the operated side on a board abducted to no more than 90° to protect the brachial plexus; surgeon on the operated side, assistant opposite. Common practice.</figcaption></figure>`, anat:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Left breast clock face with a lesion at 4 o’clock, curvilinear incision and specimen orientation stitches">
+<circle cx="170" cy="150" r="110" fill="none" stroke="var(--muted-text)" stroke-width="1.5"/>
+<path d="M250 76Q280 50 300 24" fill="none" stroke="var(--muted-text)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<g stroke="var(--muted-text)" stroke-width="1" stroke-dasharray="3 3"><path d="M170 40V260M60 150H280"/></g>
+<circle cx="170" cy="150" r="16" fill="var(--surface-high)" stroke="var(--text)" stroke-width="1.5"/>
+<circle cx="230.6" cy="185" r="12" fill="var(--surface-high)" stroke="var(--text)" stroke-width="1.5"/>
+<path d="M253.7 177.2A88 88 0 0 1 235.4 208.9" fill="none" stroke="var(--accent-text)" stroke-width="3" stroke-linecap="round"/>
+<text class="b" x="170" y="34" text-anchor="middle">12</text><text class="b" x="288" y="154">3</text><text class="b" x="170" y="276" text-anchor="middle">6</text><text class="b" x="48" y="154" text-anchor="end">9</text>
+<text class="b" x="296" y="16" text-anchor="end">Axillary tail</text>
+<text class="b" x="92" y="100">Medial</text><text class="b" x="214" y="100">Lateral</text>
+<path d="M226 196L234 233" fill="none" stroke="var(--muted-text)" stroke-width="1"/>
+<text class="b" x="214" y="246">Lesion at 4 o’clock</text><text x="214" y="260">(L4H), incision</text><text x="214" y="274">curved over it</text>
+<rect x="16" y="246" width="56" height="38" rx="2" fill="none" stroke="var(--text)" stroke-width="1.25"/>
+<g stroke="var(--accent-text)" stroke-width="2" stroke-linecap="round"><path d="M34 246V240M44 246V240M72 258H84M72 270H84"/></g>
+<text x="16" y="236">Sup: 2 short</text><text x="16" y="298">Lat: 2 long</text>
+</svg><figcaption>Left breast from the front: the patient’s left (lateral) is on your right, so 3 o’clock is lateral. The template’s lesion at 4 o’clock sits in the lower outer quadrant; the incision curves over it. Inset: the house orientation stitches, two short superiorly and two long laterally.</figcaption></figure>`}
+});
+
+P.push({
+id:'simple-mastectomy', team:'BRS', name:'Simple mastectomy', aka:'simple mastectomy total mastectomy breast removal flap fixation quilting seroma drain stewart incision skin flaps',
+system:'Breast', list:'elective', approach:'Open',
+aim:'Remove the whole breast with the nipple and pectoral fascia, leave flaps that live and lie flat, and close the dead space.',
+status:'Draft 0.1 · 02/12/2026 · sourced, not yet tested by you in theatre',
+houseTitle:'Practice and evidence', houseLead:'No senior template for this yet. The steps follow the newest evidence; the middle column is common practice for you to correct to your consultant’s.', houseHead:['Step','Common practice','Evidence'],
+
+steps:[
+{t:'Checks and marking', how:'WHO checklist. Side marked with the patient sitting up, including the inframammary fold. Know whether a sentinel node biopsy or axillary surgery is planned.', why:'The fold and the ellipse are easier to judge with the breast hanging.'},
+{t:'Position', how:'Supine, general anaesthesia, the arm on the operated side on a board at no more than 90°.', why:'More abduction stretches the brachial plexus.'},
+{t:'Plan the ellipse', how:'A transverse or oblique ellipse that takes the nipple–areola complex and any biopsy scar. Pinch the skin to check the edges will meet without tension.', why:'Too much skin leaves dog ears and a baggy closure; too little leaves the closure under tension.'},
+{t:'Raise the flaps', how:'Incise and raise the flaps under traction in the plane between subcutaneous fat and breast: up to the clavicle, medially to the sternal edge, down to the inframammary fold, laterally to the front edge of latissimus dorsi.', why:'The plane is bloodless when you are in it. Flaps cut too thin necrose; too thick and breast tissue is left behind.', tip:'Even traction on the skin hooks and counter-traction on the breast shows the plane as a pale line.'},
+{t:'Take the breast off the chest wall', how:'Lift the breast off pectoralis major with its fascia, working from superomedial to inferolateral. Control the internal thoracic perforators near the sternal edge.', why:'Taking the fascia clears the deep margin; the perforators retract and bleed if cut blindly.'},
+{t:'Axillary tail', how:'Include the axillary tail. Sentinel node biopsy or clearance through the same incision if planned.', why:'The tail is breast tissue and part of the specimen.'},
+{t:'Orientate', how:'Orientation stitch (common practice: long lateral, short superior). Weigh the specimen if your unit records it.', why:'The pathologist needs orientation to report a close margin.'},
+{t:'Haemostasis', how:'Check the chest wall and flaps under good light, including the perforators.', why:'A haematoma means a return to theatre; find the bleeding now, not at midnight.'},
+{t:'Fix the flaps', how:'Quilt the flaps to the pectoralis fascia with interrupted absorbable sutures in rows, closing the dead space.', why:'In an RCT, flap fixation cut seroma from 28.6% to 5.7%; a meta-analysis found fixation without a drain gave similar seroma to a drain.'},
+{t:'Drain or not', how:'With the flaps fixed, a drain is optional. Without fixation, a suction drain.', why:'A drain-free RCT is under way; its interim results showed no clear difference.'},
+{t:'Close', how:'Deep dermal and subcuticular absorbable sutures; deal with any dog ear at the lateral end.', why:'A dog ear rubs under the arm and annoys the patient for years.'}
+],
+house:[
+['Flap fixation','Not routine (confirm with your unit)','RCT (70 patients): seroma 5.7% with fixation against 28.6% without, and a shorter stay. Meta-analysis (8 studies): fixation without a drain gave similar seroma to a drain (OR 0.76).'],
+['Drain','Suction drain','Drain-free RCT, interim (112 patients): clinically significant seroma 9.1% with a drain against 21% without, not significant; final results awaited.'],
+['Pectoral fascia','Removed with the specimen','Standard practice for the deep margin.'],
+['Skin-sparing or nipple-sparing','When immediate reconstruction is planned','Oncoplastic decision with the reconstructive surgeon.']
+],
+
+anatomy:{
+points:[
+'Flap limits: clavicle, sternal edge, inframammary fold and the front edge of latissimus dorsi.',
+'Plane: the superficial fascia splits around the breast; the flap is raised in the layer of subcutaneous fat just superficial to the breast tissue.',
+'Internal thoracic perforators pierce the intercostal spaces next to the sternum; tie or seal them.',
+'Lateral thoracic vessels run along the lateral chest wall towards the axillary tail.',
+'Intercostobrachial nerve crosses the axilla from the second intercostal space to the arm; injury gives numbness of the inner arm.'
+],
+table:{title:'Mastectomy types', head:['Type','Removes','Use'], rows:[
+['Simple (total)','Breast, nipple–areola, pectoral fascia','Most mastectomies'],
+['Skin-sparing','As simple, keeping most of the skin envelope','Immediate reconstruction'],
+['Nipple-sparing','Breast, keeping skin and nipple–areola','Selected patients with reconstruction'],
+['Modified radical','Simple mastectomy plus axillary clearance','Node-positive disease needing clearance']
+]},
+danger:[
+'Flaps: too thin and they necrose.',
+'Internal thoracic perforators at the sternal edge.',
+'Pectoralis major: stay on its fascia, not in the muscle.',
+'Axillary vessels and nerves if the dissection goes high in the axilla.'
+]
+},
+
+pitfalls:[
+{t:'Flap necrosis', a:'Stay in the plane; avoid thin flaps and tension at closure.', r:'Demarcate, then debride; small areas heal by secondary intention.'},
+{t:'Haematoma', a:'Meticulous haemostasis, especially perforators; check blood pressure is normal before closing.', r:'Expanding swelling: back to theatre, evacuate, find the vessel.'},
+{t:'Seroma', a:'Fix the flaps; early but gentle arm movement.', r:'Aspirate in clinic if symptomatic.'},
+{t:'Residual breast tissue', a:'Follow the plane to the full limits, including the axillary tail and inframammary fold.', r:'Note it; discuss at MDT.'},
+{t:'Dog ears and tension', a:'Plan the ellipse with the patient sitting; pinch test.', r:'Excise the dog ear at closure; revise later if needed.'}
+],
+call:['Tumour fixed to pectoralis or chest wall','Bleeding from a perforator you cannot see','Flaps that look dusky at closure','Unexpected axillary disease'],
+
+setup:{
+theatre:['Supine, arm on a board at 90° or less','Surgeon on the operated side, assistant opposite'],
+kit:['Skin hooks or retractors for flap traction','Diathermy and an energy device','Absorbable sutures for flap fixation','Suction drain if used','Absorbable sutures for skin'],
+standby:['Sentinel node kit if planned','Extra clips and ties for perforators']
+},
+
+consent:{
+note:`Consent for [[left]] simple mastectomy [[and sentinel lymph node biopsy]]
+Diagnosis and indication explained: [[__]], MDT decision for mastectomy
+Nature of operation explained: removal of the whole breast including the nipple under general anaesthesia, leaving a flat scar across the chest wall
+Alternatives discussed: [[breast-conserving surgery with radiotherapy]]; [[mastectomy with immediate or delayed reconstruction]]
+Benefits: removal of the cancer [[and avoidance of radiotherapy in some patients]]
+General risks: bleeding, haematoma, infection, anaesthetic risks
+Specific risks: seroma needing aspiration, flap necrosis, numbness of the chest wall and inner arm, chronic pain, change in body image, prosthesis fitting afterwards
+Risks as charted in consent form acknowledged
+Patient showed good understanding, questions answered
+Consent signed`,
+figures:[
+['Seroma with flap fixation','5.7%','RCT, 70 patients'],
+['Seroma without flap fixation','28.6%','Same RCT']
+],
+versus:'Against breast conservation: no radiotherapy is needed in some patients, but the breast is gone. Against reconstruction: a shorter operation and recovery, without the shape.'
+},
+
+notes:{
+findings:`[[Tumour __ cm at left breast __ o'clock]]
+[[No skin or chest wall involvement]]`,
+procedure:`Supine, GA, [[left]] arm on board
+Skin prepped & draped
+Elliptical incision including nipple–areola complex [[and biopsy scar]]
+Skin flaps raised superiorly to clavicle, medially to sternal edge, inferiorly to inframammary fold, laterally to anterior border of latissimus dorsi
+Breast removed with pectoral fascia, {{pectoralis major intact}}
+Internal thoracic perforators [[ligated / sealed]]
+Orientation marked with [[long stitch laterally, short stitch superiorly]]
+Haemostasis secured
+Flaps fixed to pectoral fascia with [[2-0 Vicryl]] quilting sutures
+Wound closed with [[3-0 Vicryl and 4-0 Monocryl]]
+Dressing
+{{Swab, needle and instrument counts correct}}`,
+decisions:[
+['Drain','[[Suction drain]] inserted via separate stab incision, anchored with [[2-0 Nylon]]'],
+['Sentinel node biopsy','See sentinel node biopsy note'],
+['Skin-sparing','Skin-sparing mastectomy via [[periareolar]] incision for immediate reconstruction']
+],
+deviations:[
+['Return for haematoma',`Return to theatre for haematoma at [[__ h]] post-op
+Senior kindly scrubbed in
+Haematoma evacuated, bleeding from [[perforator at __]] controlled`],
+['Senior called',`Senior kindly scrubbed in at [[__:__]]
+[[Dr __]] continued as chief surgeon`]
+],
+postop:`DAT
+Analgesics regular and PRN
+[[If drain: chart output]]
+Arm and shoulder exercises as advised by physiotherapy
+Inform if wound swelling, bleeding or fever`,
+discharge:`Home [[D1 to D2]]
+[[Drain removal plan]]
+FU breast clinic [[1 to 2 weeks]] for histology
+Breast care nurse: prosthesis fitting
+To return if wound swelling, redness, discharge or fever`
+},
+
+viva:[
+['What are the limits of a mastectomy?','Clavicle, sternal edge, inframammary fold and the front edge of latissimus dorsi, with the pectoral fascia taken as the deep margin.'],
+['How do you reduce seroma?','Close the dead space: quilt the flaps to the chest wall. In an RCT this cut seroma from 28.6% to 5.7%; a meta-analysis found fixation without a drain gave similar seroma to a drain.'],
+['Simple, skin-sparing or nipple-sparing?','Skin-sparing and nipple-sparing keep the envelope for immediate reconstruction; nipple-sparing needs a tumour away from the nipple. The decision is made with the reconstructive surgeon at MDT.'],
+['What causes flap necrosis and how do you avoid it?','Thin flaps, tension and diathermy burns to the dermis. Stay in the plane, avoid tension, and check the flaps before closing.'],
+['When is radiotherapy needed after mastectomy?','An oncological decision at MDT: typically for larger tumours or node-positive disease.']
+],
+
+sources:{
+steps:[
+'No senior template. Steps follow standard technique and the evidence on seroma.',
+'<a href="https://doi.org/10.5604/01.3001.0015.8569">Parikshith Manjunath P et al. Effect of mastectomy flap fixation on drainage and seroma: double-blinded RCT. Pol Przegl Chir 2022;95:1–8</a>.',
+'<a href="https://doi.org/10.1007/s00266-022-02814-w">Rao D et al. Flap fixation versus conventional closure with drainage after mastectomy: meta-analysis. Aesthetic Plast Surg 2022;46:1180–1188</a>.',
+'<a href="https://doi.org/10.1002/jso.27577">Spiekerman van Weezelenburg MA et al. Drain-free mastectomy and flap fixation: interim analysis of an RCT. J Surg Oncol 2024;129:975–980</a>.',
+'Tips marked with a lamp are craft points. Treat them as unverified until you have tried them.'],
+anatomy:['Standard texts.'],
+pitfalls:['Parikshith 2022 and Rao 2022, as above.'],
+setup:['Common practice; correct to your unit’s.'],
+consent:['Parikshith 2022, as above.'],
+notes:['Wording is common practice for you to correct: no senior template yet. Orders and discharge use common HA short forms.'],
+viva:['Parikshith 2022, Rao 2022, as above. Mastectomy types and radiotherapy indications: standard teaching.']
+},
+
+dg:{setup:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Theatre set-up for breast surgery on the left side">
+<g fill="none" stroke="var(--muted-text)" stroke-width="1.5"><circle cx="170" cy="24" r="14"/><path d="M122 44H218Q226 44 226 52V188Q226 196 218 196H122Q114 196 114 188V52Q114 44 122 44Z"/><path d="M136 196L108 288M204 196L232 288"/><path d="M122 58H40"/></g>
+<rect x="226" y="48" width="104" height="18" rx="3" fill="none" stroke="var(--muted-text)" stroke-width="1.5"/>
+<path d="M226 57H322" stroke="var(--muted-text)" stroke-width="1.5"/>
+<circle cx="196" cy="96" r="18" fill="none" stroke="var(--accent-text)" stroke-width="2"/>
+<g fill="var(--surface-high)" stroke="var(--border)" stroke-width="1"><rect x="244" y="96" width="84" height="30" rx="4"/><rect x="12" y="96" width="84" height="30" rx="4"/><rect x="244" y="232" width="84" height="30" rx="4"/></g>
+<text class="b" x="286" y="115" text-anchor="middle">Surgeon</text><text class="b" x="54" y="115" text-anchor="middle">Assistant</text><text class="b" x="286" y="251" text-anchor="middle">Scrub nurse</text>
+<text class="b" x="228" y="38">Arm board, ≤ 90°</text>
+<path d="M214 104L242 140" fill="none" stroke="var(--muted-text)" stroke-width="1"/><text class="b" x="244" y="152">Operated</text><text x="244" y="166">breast</text>
+</svg><figcaption>Shown for a left breast. Supine, the arm on the operated side on a board abducted to no more than 90° to protect the brachial plexus; surgeon on the operated side, assistant opposite. Common practice.</figcaption></figure>`, anat:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Simple mastectomy: elliptical incision around the nipple and the limits of the skin flaps">
+<rect x="70" y="40" width="200" height="226" rx="6" fill="none" stroke="var(--muted-text)" stroke-width="1.25" stroke-dasharray="5 4"/>
+<circle cx="170" cy="152" r="92" fill="none" stroke="var(--muted-text)" stroke-width="1.5"/>
+<ellipse cx="172" cy="152" rx="84" ry="42" transform="rotate(-18 172 152)" fill="none" stroke="var(--accent-text)" stroke-width="3"/>
+<circle cx="172" cy="152" r="14" fill="var(--surface-high)" stroke="var(--text)" stroke-width="1.5"/>
+<text class="b" x="170" y="30" text-anchor="middle">Clavicle</text>
+<text class="b" x="170" y="290" text-anchor="middle">Inframammary fold</text>
+<text class="b" x="8" y="146">Sternal</text><text x="8" y="160">edge</text>
+<text class="b" x="278" y="146">Latissimus,</text><text x="278" y="160">front edge</text>
+</svg><figcaption>Left breast from the front. The ellipse (accent) takes the nipple–areola complex and any biopsy scar, and is planned so the edges close without tension. Flaps are raised in the plane between subcutaneous fat and breast to the limits shown (dashed); the breast comes off pectoralis major with its fascia.</figcaption></figure>`}
+});
+
+P.push({
+id:'modified-radical-mastectomy', team:'BRS', name:'Modified radical mastectomy', aka:'modified radical mastectomy mrm axillary clearance axillary lymph node dissection alnd anc levels i ii long thoracic thoracodorsal intercostobrachial lymphoedema',
+system:'Breast', list:'elective', approach:'Open',
+aim:'Remove the breast and the level I–II axillary nodes in one piece, keep the long thoracic and thoracodorsal nerves, and leave the axillary vein alone.',
+status:'Draft 0.1 · 02/12/2026 · sourced, not yet tested by you in theatre',
+houseTitle:'Practice and evidence', houseLead:'No senior template for this yet. The steps follow the newest evidence; the middle column is common practice for you to correct to your consultant’s.', houseHead:['Step','Common practice','Evidence'],
+
+steps:[
+{t:'Confirm the indication', how:'Axillary clearance is now for proven node-positive disease that will not be treated otherwise: clinically or biopsy-proven nodes, or sentinel node disease beyond the de-escalation trials. Check the MDT decision.', why:'Z0011, AMAROS and SENOMAC showed that most patients with one or two positive sentinel nodes do not need clearance; it carries about four times the lymphoedema of a sentinel node biopsy.'},
+{t:'Mastectomy', how:'As for simple mastectomy: ellipse, flaps, breast off pectoralis major with its fascia, keeping the axillary tail attached.', why:'The breast and axillary contents come out in one piece.'},
+{t:'Open the axilla', how:'Continue along the lateral border of pectoralis major; open the clavipectoral fascia along the lateral edge of pectoralis minor.', why:'This is the door into the axilla.'},
+{t:'Find the axillary vein', how:'Identify the axillary vein as the upper limit. Clear the fat below it without stripping the vein.', why:'Dissection above the vein risks the brachial plexus and gives more lymphoedema without oncological gain.'},
+{t:'Find and keep the nerves', how:'Long thoracic nerve on the medial wall over serratus anterior; thoracodorsal bundle on the posterior wall running to latissimus dorsi. Keep the intercostobrachial nerve if it is not involved. Preserve the medial pectoral nerve as it passes through pectoralis minor.', why:'Long thoracic injury gives a winged scapula; thoracodorsal, a weak latissimus; intercostobrachial, numbness of the inner arm; medial pectoral, wasting of pectoralis major.', tip:'Find the thoracodorsal bundle where it enters latissimus, then trace it up: the long thoracic lies further medial, flat on the chest wall.'},
+{t:'Clear levels I and II', how:'Remove the nodal fat lateral to and behind pectoralis minor (levels I and II), retracting the muscle medially, en bloc with the breast.', why:'Level III clearance is not routine; it adds morbidity.'},
+{t:'Orientate', how:'Mark the axillary tail and the level II apex (common practice: a stitch at the highest node).', why:'Tells the pathologist where the highest node was.'},
+{t:'Haemostasis and drain', how:'Haemostasis. A suction drain to the axilla is common practice after clearance; quilt the mastectomy flaps.', why:'Axillary clearance produces more seroma than mastectomy alone.'},
+{t:'Close', how:'Deep dermal and subcuticular absorbable sutures; deal with any lateral dog ear.', why:'As for simple mastectomy.'}
+],
+house:[
+['Who needs a clearance?','Proven node-positive disease (MDT)','Z0011 (10 years): survival with sentinel node alone non-inferior (86.3% against 83.6%) with 1–2 positive nodes and breast conservation. SENOMAC (2024, 2,540 patients incl. mastectomy, 1–2 macrometastases): omission non-inferior, 5-year recurrence-free survival 89.7% against 88.7%. AMAROS (10 years): axillary radiotherapy matches clearance with half the lymphoedema.'],
+['Lymphoedema','Warn every patient','Meta-analysis: about 20% after clearance against 5.6% after sentinel node biopsy. AMAROS: 24.5% after clearance against 11.9% after axillary radiotherapy.'],
+['Levels cleared','I and II','Standard; level III only for gross disease there.'],
+['Drain','Axillary suction drain','Review of systematic reviews: drains reduce seroma but lengthen stay.'],
+['Flap fixation','Not routine (confirm with your unit)','RCT in modified radical mastectomy: seroma 5.7% with fixation against 28.6% without.']
+],
+
+anatomy:{
+points:[
+'Levels are defined by pectoralis minor: level I lateral to it, level II behind it, level III medial to it up to the apex.',
+'Axillary vein: the upper limit of a level I–II clearance.',
+'Long thoracic nerve (C5–7): on serratus anterior on the medial wall, deep to the fascia; injury gives a winged scapula.',
+'Thoracodorsal nerve and vessels: on the posterior wall to latissimus dorsi; latissimus is the flap of choice for later reconstruction, so keep its supply.',
+'Intercostobrachial nerve: crosses the axilla from the second intercostal space to the inner arm.',
+'Medial pectoral nerve: pierces pectoralis minor to reach pectoralis major; the lateral pectoral nerve runs medial to pectoralis minor.'
+],
+table:{title:'Nerves in the axilla', head:['Nerve','Supplies','If injured'], rows:[
+['Long thoracic','Serratus anterior','Winged scapula'],
+['Thoracodorsal','Latissimus dorsi','Weak adduction; loses the latissimus flap'],
+['Intercostobrachial','Skin of the inner upper arm','Numbness, sometimes pain'],
+['Medial pectoral','Pectoralis minor and part of major','Wasting of pectoralis major']
+]},
+danger:[
+'Axillary vein: torn by traction or stripping.',
+'Brachial plexus: above the vein.',
+'Long thoracic and thoracodorsal nerves.',
+'Lateral thoracic vessels and the subscapular tributaries: bleed into the axilla.'
+]
+},
+
+pitfalls:[
+{t:'Axillary vein injury', a:'Find the vein first; clear the fat below it with sharp dissection, not traction.', r:'Pressure; call; repair with fine Prolene under vision.'},
+{t:'Long thoracic nerve injury', a:'Identify it on serratus before dividing anything on the medial wall.', r:'Note it; physiotherapy; tell the patient.'},
+{t:'Thoracodorsal injury', a:'Trace the bundle from latissimus upwards and keep it in view.', r:'Note it; it removes the latissimus flap as a later option.'},
+{t:'Seroma', a:'Drain; quilt the flaps.', r:'Aspirate in clinic.'},
+{t:'Lymphoedema', a:'Clear only levels I–II; leave tissue above the vein.', r:'Early referral to lymphoedema services.'}
+],
+call:['Bulky nodes encasing the vein or nerves','Bleeding from the axillary vein','Nodes at level III','Tumour fixed to pectoralis or chest wall'],
+
+setup:{
+theatre:['Supine, arm on a board at 90° or less, prepped into the field if your unit does','Surgeon on the operated side, assistant opposite'],
+kit:['Skin hooks or retractors; Langenbeck retractors for the axilla','Diathermy and an energy device','Fine ligatures and clips','Suction drain','Absorbable sutures for flap fixation and skin'],
+standby:['Vascular instruments and 5-0 Prolene','Nerve stimulator if available']
+},
+
+consent:{
+note:`Consent for [[left]] modified radical mastectomy
+Diagnosis and indication explained: [[__ with biopsy-proven axillary nodal disease]], MDT decision
+Nature of operation explained: removal of the whole breast including the nipple and the lymph nodes from the armpit under general anaesthesia; drain in the armpit
+Alternatives discussed: [[axillary radiotherapy instead of clearance where suitable]]; [[breast conservation with clearance]]; [[reconstruction]]
+Benefits: removal of the cancer and the involved nodes; staging to guide further treatment
+General risks: bleeding, haematoma, infection, anaesthetic risks
+Specific risks: arm swelling (lymphoedema), seroma, numbness of the inner arm, shoulder stiffness, winged shoulder blade or weak shoulder from nerve injury, flap necrosis, chronic pain, change in body image
+Risks as charted in consent form acknowledged
+Patient showed good understanding, questions answered
+Consent signed`,
+figures:[
+['Lymphoedema after axillary clearance','About 20%','Meta-analysis of 72 studies'],
+['Lymphoedema at 5 years, clearance against axillary radiotherapy','24.5% against 11.9%','AMAROS, 1,425 patients']
+],
+versus:'Against axillary radiotherapy (AMAROS): equal axillary control and survival at 10 years, with half the lymphoedema after radiotherapy.'
+},
+
+notes:{
+findings:`[[Tumour __ cm at left breast __ o'clock]]
+[[Palpable level I axillary nodes, largest __ cm]]
+[[No skin or chest wall involvement]]`,
+procedure:`Supine, GA, [[left]] arm on board
+Skin prepped & draped
+Elliptical incision including nipple–areola complex
+Skin flaps raised to clavicle, sternal edge, inframammary fold and anterior border of latissimus dorsi
+Breast removed with pectoral fascia, axillary tail left attached
+Clavipectoral fascia opened along lateral border of pectoralis minor
+Axillary vein identified as upper limit, {{axillary vein intact}}
+{{Long thoracic nerve identified and preserved}}
+{{Thoracodorsal bundle identified and preserved}}
+[[Intercostobrachial nerve preserved]]
+Level I and II axillary clearance en bloc with breast
+Highest node marked with [[__]] stitch
+Haemostasis secured
+[[Suction drain]] to axilla via separate stab incision, anchored with [[2-0 Nylon]]
+Flaps fixed to pectoral fascia with [[2-0 Vicryl]] quilting sutures
+Wound closed with [[3-0 Vicryl and 4-0 Monocryl]]
+Dressing
+{{Swab, needle and instrument counts correct}}`,
+decisions:[
+['Intercostobrachial divided','Intercostobrachial nerve divided as [[involved by nodes]]'],
+['Level III','Level III cleared in view of [[palpable nodes]], medial to pectoralis minor'],
+['No flap fixation','Flaps not fixed; additional drain to mastectomy bed']
+],
+deviations:[
+['Vein injury',`Injury to [[tributary of]] axillary vein during clearance
+Pressure applied, senior kindly scrubbed in
+Repaired with [[5-0 Prolene]], {{venous return to arm preserved}}`],
+['Senior called',`Senior kindly scrubbed in at [[__:__]]
+[[Dr __]] continued as chief surgeon`]
+],
+postop:`DAT
+Analgesics regular and PRN
+Chart drain output
+Arm and shoulder exercises as advised by physiotherapy
+Inform if wound swelling, bleeding, fever or arm swelling`,
+discharge:`Home [[D1 to D3]], [[with drain / after drain removal]]
+FU breast clinic [[1 to 2 weeks]] for histology
+Lymphoedema advice; breast care nurse for prosthesis
+To return if wound swelling, redness, discharge, fever or arm swelling`
+},
+
+viva:[
+['Who still needs an axillary clearance?','Proven node-positive disease the MDT will not treat otherwise. After a positive sentinel node, most patients avoid clearance: Z0011 (1–2 nodes, breast conservation; 10-year survival 86.3% against 83.6%), SENOMAC (1–2 macrometastases, including mastectomy; recurrence-free survival 89.7% against 88.7%) and AMAROS (axillary radiotherapy instead).'],
+['Describe the levels.','Defined by pectoralis minor: I lateral, II behind, III medial up to the apex. A standard clearance takes I and II.'],
+['Which nerves must you find, and what happens if you injure them?','Long thoracic: winged scapula. Thoracodorsal: weak latissimus, and the latissimus flap is lost. Intercostobrachial: numb inner arm. Medial pectoral: pectoralis major wasting.'],
+['How common is lymphoedema?','About one in five after clearance against 5.6% after sentinel node biopsy (meta-analysis of 72 studies). In AMAROS, 24.5% after clearance against 11.9% after axillary radiotherapy at 5 years.'],
+['Why not go above the axillary vein?','The brachial plexus lies there, and higher dissection increases lymphoedema without oncological benefit.']
+],
+
+sources:{
+steps:[
+'No senior template. Technique: standard modified radical mastectomy (Patey or Auchincloss) with level I–II clearance.',
+'<a href="https://doi.org/10.1001/jama.2017.11470">Giuliano AE et al. ACOSOG Z0011, 10-year overall survival. JAMA 2017;318:918–926</a>.',
+'<a href="https://doi.org/10.1056/NEJMoa2313487">de Boniface J et al. Omitting axillary dissection in breast cancer with sentinel-node metastases (SENOMAC). N Engl J Med 2024;390:1163–1175</a>.',
+'<a href="https://doi.org/10.1200/JCO.22.01565">Bartels SAL et al. AMAROS 10-year results. J Clin Oncol 2023;41:2159–2165</a>.',
+'Tips marked with a lamp are craft points. Treat them as unverified until you have tried them.'],
+anatomy:['Standard texts.'],
+pitfalls:['<a href="https://doi.org/10.1016/S1470-2045(13)70076-7">DiSipio T et al. Incidence of arm lymphoedema after breast cancer: systematic review and meta-analysis. Lancet Oncol 2013;14:500–515</a>.'],
+setup:['Common practice; correct to your unit’s.'],
+consent:['DiSipio 2013 and AMAROS 2023, as above.'],
+notes:['Wording is common practice for you to correct: no senior template yet. Orders and discharge use common HA short forms.'],
+viva:['Z0011, SENOMAC, AMAROS and DiSipio, as above.','<a href="https://doi.org/10.1159/000360928">Ebner F et al. Should a drain be placed in early breast cancer surgery? Breast Care 2014;9:116–122</a>.','<a href="https://doi.org/10.5604/01.3001.0015.8569">Parikshith Manjunath P et al. Flap fixation RCT. Pol Przegl Chir 2022</a>.']
+},
+
+dg:{setup:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Theatre set-up for breast surgery on the left side">
+<g fill="none" stroke="var(--muted-text)" stroke-width="1.5"><circle cx="170" cy="24" r="14"/><path d="M122 44H218Q226 44 226 52V188Q226 196 218 196H122Q114 196 114 188V52Q114 44 122 44Z"/><path d="M136 196L108 288M204 196L232 288"/><path d="M122 58H40"/></g>
+<rect x="226" y="48" width="104" height="18" rx="3" fill="none" stroke="var(--muted-text)" stroke-width="1.5"/>
+<path d="M226 57H322" stroke="var(--muted-text)" stroke-width="1.5"/>
+<circle cx="196" cy="96" r="18" fill="none" stroke="var(--accent-text)" stroke-width="2"/>
+<g fill="var(--surface-high)" stroke="var(--border)" stroke-width="1"><rect x="244" y="96" width="84" height="30" rx="4"/><rect x="12" y="96" width="84" height="30" rx="4"/><rect x="244" y="232" width="84" height="30" rx="4"/></g>
+<text class="b" x="286" y="115" text-anchor="middle">Surgeon</text><text class="b" x="54" y="115" text-anchor="middle">Assistant</text><text class="b" x="286" y="251" text-anchor="middle">Scrub nurse</text>
+<text class="b" x="228" y="38">Arm board, ≤ 90°</text>
+<path d="M214 104L242 140" fill="none" stroke="var(--muted-text)" stroke-width="1"/><text class="b" x="244" y="152">Operated</text><text x="244" y="166">breast</text>
+</svg><figcaption>Shown for a left breast. Supine, the arm on the operated side on a board abducted to no more than 90° to protect the brachial plexus; surgeon on the operated side, assistant opposite. Common practice.</figcaption></figure>`, anat:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Axillary clearance: levels relative to pectoralis minor and the nerves to preserve">
+<path d="M14 46H330" stroke="var(--muted-text)" stroke-width="10" stroke-linecap="round"/>
+<path d="M14 46H330" stroke="var(--surface)" stroke-width="6" stroke-linecap="round"/>
+<rect x="112" y="40" width="44" height="170" rx="6" fill="var(--surface-high)" stroke="var(--muted-text)" stroke-width="1.25"/>
+<rect x="74" y="64" width="194" height="200" rx="10" fill="none" stroke="var(--accent-text)" stroke-width="1.25" stroke-dasharray="3 3"/>
+<g fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round"><path d="M64 62V286"/><path d="M262 62Q266 170 258 286"/><path d="M40 132Q170 112 326 126"/></g>
+<text class="b" x="170" y="34" text-anchor="middle">Axillary vein: upper limit</text>
+<text class="b" x="134" y="228" text-anchor="middle">Pec minor</text>
+<text x="92" y="90" text-anchor="middle">III</text><text x="134" y="90" text-anchor="middle">II</text><text x="200" y="90" text-anchor="middle">I</text>
+<text class="b" x="8" y="176">Long</text><text x="8" y="190">thoracic</text><text x="8" y="204">nerve</text>
+<text class="b" x="272" y="200">Thoraco-</text><text x="272" y="214">dorsal</text><text x="272" y="228">bundle</text>
+<text class="b" x="272" y="100">Intercosto-</text><text x="272" y="114">brachial</text>
+<text x="96" y="282">Levels I–II cleared (dashed)</text>
+</svg><figcaption>Schematic of the axilla with the arm abducted: chest wall (medial) on your left, arm (lateral) on your right, axillary vein along the top. Level I lies lateral to pectoralis minor, level II behind it, level III medial to it. Keep the long thoracic nerve on the chest wall, the thoracodorsal bundle on the posterior wall, and the intercostobrachial nerve if you can. Standard anatomy.</figcaption></figure>`}
+});
+
+P.push({
+id:'sentinel-node-biopsy', team:'BRS', name:'Sentinel lymph node biopsy', aka:'sentinel lymph node biopsy slnb sentinel node axilla blue dye patent blue isotope technetium gamma probe icg magtrace spio sound insema z0011 senomac amaros',
+system:'Breast', list:'elective', approach:'Open',
+aim:'Find and remove every node that is hot, blue or abnormal through a small axillary incision, and stage the axilla without a clearance.',
+status:'Draft 0.1 · 02/12/2026 · sourced, not yet tested by you in theatre',
+houseTitle:'Practice and evidence', houseLead:'No senior template for this yet. The steps follow the newest evidence; the middle column is common practice for you to correct to your consultant’s.', houseHead:['Step','Common practice','Evidence'],
+
+steps:[
+{t:'Confirm it is needed', how:'Clinically node-negative with a normal axillary ultrasound. Check the MDT has considered omitting it: in small tumours with a negative ultrasound, two RCTs found omission non-inferior.', why:'SOUND (tumours up to 2 cm) and INSEMA (T1–2, breast conservation) showed no survival cost from skipping axillary surgery where the result would not change treatment.'},
+{t:'Tracer', how:'Radioisotope injected before surgery as per protocol; in theatre, blue dye injected around the areola, then massage the breast for a few minutes. Alternatives: indocyanine green or a magnetic tracer.', why:'A dual technique (isotope and blue) was used in NSABP B-32.'},
+{t:'Find the hot spot', how:'Gamma probe over the axilla to locate the hot spot.', why:'Places the incision over the node.'},
+{t:'Incision', how:'Short transverse incision in the axillary hairline over the hot spot, placed so it can be included in a later clearance or mastectomy.', why:'A well-placed incision gives direct access and a hidden scar.'},
+{t:'Find the node', how:'Through the clavipectoral fascia; follow any blue lymphatic and the probe signal to the node. Remove each node that is hot, blue or palpably abnormal.', why:'A node can be hot without being blue, and the reverse; and a node replaced by tumour may take up neither.', tip:'Keep the probe angled away from the injection site, or shine-through from the breast mimics a hot node.'},
+{t:'Check the bed', how:'Re-check the bed with the probe and remove further nodes that remain hot (common practice: above 10% of the hottest ex vivo count). Palpate for any hard node.', why:'Leaving a sentinel node behind is how false negatives happen.'},
+{t:'Label and send', how:'Record ex vivo counts; send each node separately, labelled.', why:'The pathologist and MDT need to know how many nodes and which were positive.'},
+{t:'Close', how:'Haemostasis; close the clavipectoral fascia loosely if your unit does; subcuticular absorbable suture. No drain.', why:'A drain is not needed after sentinel node biopsy.'}
+],
+house:[
+['Sentinel node or clearance (node-negative)','Sentinel node biopsy','NSABP B-32 (5,611 patients): with negative sentinel nodes, sentinel biopsy alone matched clearance for 8-year survival (90.3% against 91.8%, not significant).'],
+['Omitting axillary surgery','MDT decision','SOUND (1,405 patients, tumours up to 2 cm, negative ultrasound): 5-year distant disease-free survival 98.0% without surgery against 97.7% with. INSEMA (4,858 patients, T1–2): invasive disease-free survival 91.9% against 91.7%; axillary recurrence 1.0% against 0.3%.'],
+['One or two positive nodes','No clearance for most','Z0011, SENOMAC, and AMAROS (axillary radiotherapy instead): see modified radical mastectomy.'],
+['Tracer','Isotope and blue dye','B-32 used both; allergic reactions, mostly to blue dye, were its commonest adverse events.'],
+['Drain','No drain','Review of systematic reviews: omitting a drain after sentinel node biopsy is possible.']
+],
+
+anatomy:{
+points:[
+'The sentinel node is the first node draining the tumour, usually in level I of the low axilla, below the axillary vein.',
+'Breast lymph drains mainly to the axilla; a minority drains to the internal mammary chain.',
+'The clavipectoral fascia covers the axilla; the nodes lie in the fat beneath it.',
+'Intercostobrachial nerve runs through the low axilla; keep it if you can.',
+'Lateral thoracic vessels run along the medial wall near the sentinel nodes.'
+],
+table:{title:'What to do with the sentinel result', head:['Finding','Usual next step','Trial'], rows:[
+['Negative','No further axillary surgery','NSABP B-32'],
+['1–2 positive, breast conservation','No clearance','Z0011'],
+['1–2 macrometastases, including mastectomy','No clearance, nodal radiotherapy','SENOMAC'],
+['Positive, radiotherapy preferred','Axillary radiotherapy','AMAROS']
+]},
+danger:[
+'Axillary vein above: do not go hunting high.',
+'Intercostobrachial nerve.',
+'Long thoracic nerve on the medial wall if you dissect deep.',
+'Lateral thoracic vessels.'
+]
+},
+
+pitfalls:[
+{t:'No node found', a:'Check the tracer was injected and the probe is set to the right isotope.', r:'Extend the search with the probe and palpation; remove any suspicious node; if none, an MDT decision (sampling or clearance).'},
+{t:'Shine-through from the breast', a:'Angle the probe away from the injection site.', r:'Re-check counts with the probe pointing laterally.'},
+{t:'Anaphylaxis to blue dye', a:'Know the patient’s allergies; anaesthetist aware.', r:'Stop, adrenaline, resuscitate; skin blue-green and hypotension can mask each other.'},
+{t:'Seroma or haematoma', a:'Haemostasis; small dissection.', r:'Aspirate or evacuate if symptomatic.'},
+{t:'Leaving a sentinel behind', a:'Re-check the bed; palpate.', r:'False negatives are reduced by removing all hot, blue or abnormal nodes.'}
+],
+call:['No sentinel node found','A grossly abnormal node','Anaphylaxis','Bleeding from a vessel near the axillary vein'],
+
+setup:{
+theatre:['Supine, arm on a board at 90° or less','Surgeon on the operated side, assistant opposite','Gamma probe set to the isotope used'],
+kit:['Gamma probe with a sterile sheath','Blue dye (or ICG or magnetic tracer) and a fine needle','Small self-retaining retractor','Specimen pots, one per node','Absorbable sutures for skin'],
+standby:['Adrenaline and anaphylaxis drugs','Instruments to extend to a clearance if planned']
+},
+
+consent:{
+note:`Consent for [[left]] sentinel lymph node biopsy
+Indication explained: staging of the armpit nodes for [[invasive breast cancer]], with a normal ultrasound
+Nature of operation explained: injection of tracer and blue dye, then removal of one to a few lymph nodes from the armpit through a small cut
+Alternatives discussed: [[omitting axillary surgery where it will not change treatment]]; [[axillary clearance]]
+Benefits: accurate staging with much less arm morbidity than clearance
+General risks: bleeding, infection, anaesthetic risks
+Specific risks: allergic reaction to the blue dye (rarely severe), blue-green urine and skin staining for a time, seroma, numbness of the inner arm, arm swelling (lymphoedema), further surgery or radiotherapy if nodes are positive, false-negative result
+Risks as charted in consent form acknowledged
+Patient showed good understanding, questions answered
+Consent signed`,
+figures:[
+['Lymphoedema after sentinel node biopsy','5.6%','Meta-analysis, 18 studies'],
+['Axillary recurrence at 5 years, sentinel biopsy against none','0.3% against 1.0%','INSEMA'],
+['8-year survival, sentinel alone against clearance (node-negative)','90.3% against 91.8%','NSABP B-32, not significant']
+],
+versus:'Against clearance: lymphoedema about 5.6% against about 20%. Against omitting surgery: a small rise in axillary recurrence without a survival cost in SOUND and INSEMA, but no nodal stage to guide treatment.'
+},
+
+notes:{
+findings:`[[2 hot and blue nodes, ex vivo counts __ and __]]
+[[No palpable abnormal node]]
+[[Background count in axilla < 10% of hottest node]]`,
+procedure:`Supine, GA, [[left]] arm on board
+[[Radioisotope injected pre-op]]
+[[2 ml]] blue dye injected [[periareolar]], breast massaged
+Skin prepped & draped
+Hot spot localised with gamma probe
+Transverse incision in axillary hairline
+Clavipectoral fascia opened
+[[2]] sentinel nodes identified ([[hot and blue]]) and excised, sent separately with ex vivo counts
+{{Axillary bed re-checked with probe and palpation: no residual hot or abnormal node}}
+[[Intercostobrachial nerve preserved]]
+Haemostasis secured
+Wound closed with [[3-0 Vicryl and 4-0 Monocryl]]
+Dressing
+{{Swab, needle and instrument counts correct}}`,
+decisions:[
+['ICG or magnetic tracer','[[ICG / magnetic tracer]] used instead of blue dye; nodes identified with [[camera / probe]]'],
+['Non-sentinel node','Additional palpably abnormal node excised and sent separately'],
+['With wide local excision','Performed with wide local excision, see that note']
+],
+deviations:[
+['No sentinel node found',`No hot or blue node identified after [[__ min]]
+[[Palpable node sampled]]
+Senior kindly scrubbed in`],
+['Senior called',`Senior kindly scrubbed in at [[__:__]]
+[[Dr __]] continued as chief surgeon`]
+],
+postop:`DAT
+Analgesics regular and PRN
+Warn: urine may be blue-green for 24 to 48 h
+Arm and shoulder exercises
+Inform if wound swelling, bleeding or fever`,
+discharge:`Home [[same day]]
+FU breast clinic [[1 to 2 weeks]] for histology
+To return if wound swelling, redness, discharge, fever or arm swelling`
+},
+
+viva:[
+['Who can skip sentinel node biopsy?','Patients whose axillary result will not change treatment: SOUND (tumours up to 2 cm with a negative axillary ultrasound) and INSEMA (T1–2 having breast conservation) found omission non-inferior. Usually older, ER-positive, HER2-negative, small tumours. An MDT decision.'],
+['One positive sentinel node after a wide local excision: clearance?','Usually not. Z0011: with 1–2 positive nodes, breast conservation and whole-breast radiotherapy, 10-year survival was 86.3% without clearance against 83.6% with. SENOMAC extends this to 1–2 macrometastases including mastectomy, mostly with nodal radiotherapy. AMAROS: axillary radiotherapy matches clearance with half the lymphoedema.'],
+['Why use two tracers?','Isotope and blue dye together were the technique in NSABP B-32; each finds nodes the other misses. Indocyanine green and magnetic tracers avoid radioactivity and blue dye.'],
+['What is a false negative and how do you reduce it?','A negative sentinel biopsy when other nodes contain cancer. Remove every hot, blue or palpable node, re-check the bed, and use dual tracers.'],
+['After neoadjuvant chemotherapy?','Sentinel node biopsy is standard for patients node-negative before chemotherapy and feasible in those who convert from node-positive to node-negative; trials are testing omitting axillary surgery in excellent responders.']
+],
+
+sources:{
+steps:[
+'No senior template. Technique: standard dual-tracer sentinel node biopsy.',
+'<a href="https://doi.org/10.1001/jamaoncol.2023.3759">Gentilini OD et al. Sentinel lymph node biopsy vs no axillary surgery (SOUND). JAMA Oncol 2023;9:1557–1564</a>.',
+'<a href="https://doi.org/10.1056/NEJMoa2412063">Reimer T et al. Axillary surgery in breast cancer: primary results of the INSEMA trial. N Engl J Med 2025;392:1051–1064</a>.',
+'<a href="https://doi.org/10.1016/S1470-2045(10)70207-2">Krag DN et al. NSABP B-32 overall survival. Lancet Oncol 2010;11:927–933</a>.',
+'The 10% rule for further hot nodes is common practice, not trial-derived.',
+'Tips marked with a lamp are craft points. Treat them as unverified until you have tried them.'],
+anatomy:['<a href="https://doi.org/10.1001/jama.2017.11470">Giuliano AE et al. Z0011 10-year results. JAMA 2017</a>; <a href="https://doi.org/10.1056/NEJMoa2313487">SENOMAC. N Engl J Med 2024</a>; <a href="https://doi.org/10.1200/JCO.22.01565">AMAROS 10-year. J Clin Oncol 2023</a>.','Axillary anatomy: standard texts.'],
+pitfalls:['B-32, as above: allergic reactions mostly to blue dye.','Anaphylaxis management: standard resuscitation.'],
+setup:['Common practice; correct to your unit’s.'],
+consent:['<a href="https://doi.org/10.1016/S1470-2045(13)70076-7">DiSipio T et al. Lymphoedema meta-analysis. Lancet Oncol 2013</a>.','INSEMA and B-32, as above.'],
+notes:['Wording is common practice for you to correct: no senior template yet. Orders and discharge use common HA short forms.'],
+viva:['SOUND, INSEMA, B-32, Z0011, SENOMAC and AMAROS, as above.','<a href="https://doi.org/10.4048/jbc.2025.0290">Park WK et al. Axillary surgery in breast cancer: evidence-based de-escalation. J Breast Cancer 2026;29:17–32</a>: neoadjuvant setting.']
+},
+
+dg:{setup:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Theatre set-up for breast surgery on the left side">
+<g fill="none" stroke="var(--muted-text)" stroke-width="1.5"><circle cx="170" cy="24" r="14"/><path d="M122 44H218Q226 44 226 52V188Q226 196 218 196H122Q114 196 114 188V52Q114 44 122 44Z"/><path d="M136 196L108 288M204 196L232 288"/><path d="M122 58H40"/></g>
+<rect x="226" y="48" width="104" height="18" rx="3" fill="none" stroke="var(--muted-text)" stroke-width="1.5"/>
+<path d="M226 57H322" stroke="var(--muted-text)" stroke-width="1.5"/>
+<circle cx="196" cy="96" r="18" fill="none" stroke="var(--accent-text)" stroke-width="2"/>
+<g fill="var(--surface-high)" stroke="var(--border)" stroke-width="1"><rect x="244" y="96" width="84" height="30" rx="4"/><rect x="12" y="96" width="84" height="30" rx="4"/><rect x="244" y="232" width="84" height="30" rx="4"/></g>
+<text class="b" x="286" y="115" text-anchor="middle">Surgeon</text><text class="b" x="54" y="115" text-anchor="middle">Assistant</text><text class="b" x="286" y="251" text-anchor="middle">Scrub nurse</text>
+<text class="b" x="228" y="38">Arm board, ≤ 90°</text>
+<path d="M214 104L242 140" fill="none" stroke="var(--muted-text)" stroke-width="1"/><text class="b" x="244" y="152">Operated</text><text x="244" y="166">breast</text>
+</svg><figcaption>Shown for a left breast. Supine, the arm on the operated side on a board abducted to no more than 90° to protect the brachial plexus; surgeon on the operated side, assistant opposite. Common practice.</figcaption></figure>`, anat:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Sentinel node biopsy: periareolar injection and lymphatic drainage to the first axillary node">
+<path d="M200 30H330" stroke="var(--muted-text)" stroke-width="8" stroke-linecap="round"/>
+<path d="M200 30H330" stroke="var(--surface)" stroke-width="4" stroke-linecap="round"/>
+<circle cx="124" cy="186" r="96" fill="none" stroke="var(--muted-text)" stroke-width="1.5"/>
+<circle cx="124" cy="186" r="16" fill="var(--surface-high)" stroke="var(--text)" stroke-width="1.5"/>
+<g fill="var(--accent-text)"><circle cx="124" cy="160" r="3"/><circle cx="150" cy="186" r="3"/><circle cx="124" cy="212" r="3"/><circle cx="98" cy="186" r="3"/></g>
+<path d="M140 172Q200 130 230 96Q252 72 270 64" fill="none" stroke="var(--accent-text)" stroke-width="1.75" stroke-dasharray="5 3"/>
+<circle cx="274" cy="62" r="10" fill="var(--accent-text)"/>
+<g fill="none" stroke="var(--muted-text)" stroke-width="1.5"><circle cx="302" cy="74" r="8"/><circle cx="290" cy="94" r="7"/></g>
+<text class="b" x="214" y="20">Axillary vein</text>
+<path d="M236 180L206 126" fill="none" stroke="var(--muted-text)" stroke-width="1"/><text class="b" x="228" y="194">Lymphatic channel</text>
+<text class="b" x="244" y="118">Sentinel: hot,</text><text x="244" y="132">blue or both</text>
+<path d="M98 194L40 270" fill="none" stroke="var(--muted-text)" stroke-width="1"/>
+<text class="b" x="8" y="284">Periareolar injection</text>
+</svg><figcaption>Left breast and axilla from the front. Tracer injected around the areola drains along the breast lymphatics to the first node (or nodes) in the lower axilla, below the axillary vein. Remove every node that is hot, blue, or feels abnormal.</figcaption></figure>`}
+});
+
+P.push({
 id:'pr-access', depth:'principle', team:'GEN', name:'Abdominal access', aka:'entry hasson open entry veress needle optical trocar palmer point first port laparotomy incision previous surgery adhesions',
 what:'Getting into the abdomen without injuring bowel or a major vessel: open (Hasson) entry, Veress needle, direct optical entry, and the midline laparotomy.',
 status:'Draft 0.1 · 29/11/2026 · sourced, not yet tested by you in theatre',
@@ -5209,12 +5898,13 @@ points:['Positively identify the recurrent laryngeal nerve, usually in the trach
 ops:['hemithyroidectomy'],
 viva:[['Where is the recurrent laryngeal nerve most at risk?','At the ligament of Berry and where it enters the larynx.'],['When is the nerve non-recurrent?','On the right, with an aberrant right subclavian artery (arteria lusoria).']],
 sources:['British Association of Endocrine and Thyroid Surgeons guidance.','International Neural Monitoring Study Group standards (Randolph).']},
-{id:'pr-z0011', team:'BRS', name:'Axillary de-escalation (Z0011)', aka:'z0011 acosog sentinel node biopsy slnb axillary clearance axillary radiotherapy breast conserving surgery',
-what:'When a positive sentinel node no longer means an axillary clearance.',
-points:['ACOSOG Z0011: in cT1–2, cN0 patients having breast-conserving surgery and whole-breast radiotherapy, with 1–2 positive sentinel nodes, completion axillary clearance can be omitted with no survival detriment.','Sentinel node biopsy uses dual localisation (radioisotope and blue dye) where available.','Node-positive disease on examination or ultrasound, or mastectomy patients outside the trial criteria, still generally need axillary treatment (clearance or radiotherapy), as decided at the multidisciplinary meeting.'],
-ops:[],
-viva:[['Who can skip axillary clearance after a positive sentinel node?','Z0011 patients: cT1–2, clinically node-negative, breast-conserving surgery with whole-breast radiotherapy, and only 1–2 positive sentinel nodes.']],
-sources:['ACOSOG Z0011 trial (Giuliano).','ASCO guideline on sentinel lymph node biopsy, 2025 update.']},
+{id:'pr-z0011', team:'BRS', name:'Axillary de-escalation', aka:'z0011 acosog senomac amaros sound insema sentinel node biopsy slnb axillary clearance axillary radiotherapy breast conserving surgery omission',
+status:'Updated 02/12/2026 · sources checked',
+what:'When a positive sentinel node no longer means a clearance, and when the sentinel node biopsy itself can be skipped.',
+points:['Z0011: cT1–2, clinically node-negative, breast conservation with whole-breast radiotherapy, 1–2 positive sentinel nodes. Ten-year survival without clearance 86.3% against 83.6% with: non-inferior.','SENOMAC (2024): 1–2 sentinel macrometastases, T1–3, including mastectomy, mostly with nodal radiotherapy. Five-year recurrence-free survival 89.7% without clearance against 88.7% with: non-inferior.','AMAROS (10 years): axillary radiotherapy instead of clearance gave the same axillary control and survival, with lymphoedema 11.9% against 24.5%.','SOUND (2023) and INSEMA (2025): in small clinically node-negative tumours, skipping the sentinel node biopsy altogether was non-inferior; axillary recurrence was slightly higher (INSEMA 1.0% against 0.3%).','Clearance remains for proven node-positive disease the MDT will not treat otherwise.'],
+ops:['sentinel-node-biopsy','modified-radical-mastectomy','wide-local-excision','simple-mastectomy'],
+viva:[['Who can skip axillary clearance after a positive sentinel node?','Most patients with 1–2 positive nodes: Z0011 (breast conservation), SENOMAC (including mastectomy, with nodal radiotherapy) and AMAROS (axillary radiotherapy instead).'],['Who can skip the sentinel node biopsy?','Small, clinically and ultrasound node-negative tumours where the result will not change treatment: SOUND and INSEMA. An MDT decision.']],
+sources:['<a href="https://doi.org/10.1001/jama.2017.11470">Giuliano AE et al. Z0011 10-year survival. JAMA 2017;318:918–926</a>.','<a href="https://doi.org/10.1056/NEJMoa2313487">de Boniface J et al. SENOMAC. N Engl J Med 2024;390:1163–1175</a>.','<a href="https://doi.org/10.1200/JCO.22.01565">Bartels SAL et al. AMAROS 10-year. J Clin Oncol 2023;41:2159–2165</a>.','<a href="https://doi.org/10.1001/jamaoncol.2023.3759">Gentilini OD et al. SOUND. JAMA Oncol 2023;9:1557–1564</a>.','<a href="https://doi.org/10.1056/NEJMoa2412063">Reimer T et al. INSEMA. N Engl J Med 2025;392:1051–1064</a>.']},
 {id:'pr-op-note', team:'GEN', name:'Operation note: minimum dataset', aka:'operation note op note documentation rcs good surgical practice dataset record',
 what:'What every operation note must contain, whatever the operation.',
 points:['Date and time; elective or emergency; surgeon, assistant and anaesthetist; type of anaesthesia.','Operative findings; incision; a step-by-step account; any problems or extra procedures.','Prosthesis or implant details (type, size, lot number); tissue removed or altered; closure technique.','Estimated blood loss; antibiotic and VTE prophylaxis; swab, needle and instrument counts; specimens sent.','Post-operative instructions; surgeon signature and grade. Write it at the time; amend with a dated addendum, never overwrite.'],
@@ -5276,8 +5966,10 @@ const CONDITIONS=[
  ops:[['small-bowel-resection','Resect dead bowel; relook if viability is in doubt']], pr:['pr-damage-control','pr-stomas']},
 {id:'rectal-cancer', team:'CRS', name:'Rectal cancer', aka:'anterior resection tme',
  ops:[], pr:['pr-tme','pr-anastomosis','pr-stomas']},
-{id:'breast-cancer', team:'BRS', name:'Early breast cancer', aka:'sentinel node axilla',
- ops:[], pr:['pr-z0011']},
+{id:'breast-cancer', team:'BRS', name:'Early breast cancer', aka:'sentinel node axilla invasive ductal lobular',
+ ops:[['wide-local-excision','Breast conservation where shape and margins allow, with radiotherapy'],['simple-mastectomy','Breast conservation not suitable or not wanted'],['sentinel-node-biopsy','Clinically and ultrasound node-negative, unless the MDT omits it'],['modified-radical-mastectomy','Proven node-positive disease needing clearance']], pr:['pr-z0011']},
+{id:'dcis', team:'BRS', name:'Ductal carcinoma in situ', aka:'dcis in situ microcalcification',
+ ops:[['wide-local-excision','Localised DCIS; a 2 mm margin'],['simple-mastectomy','Extensive DCIS']], pr:[]},
 {id:'abdominal-trauma', team:'GEN', name:'Abdominal trauma', aka:'blunt penetrating haemorrhage',
  ops:[['trauma-laparotomy','Unstable with abdominal bleeding, or peritonitis'],['small-bowel-resection','Destructive small bowel injury']], pr:['pr-damage-control','pr-closure']}
 ];

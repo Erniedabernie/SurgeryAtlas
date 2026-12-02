@@ -49,8 +49,10 @@ const CONDITIONS=[
  ops:[['small-bowel-resection','Resect dead bowel; relook if viability is in doubt']], pr:['pr-damage-control','pr-stomas']},
 {id:'rectal-cancer', team:'CRS', name:'Rectal cancer', aka:'anterior resection tme',
  ops:[], pr:['pr-tme','pr-anastomosis','pr-stomas']},
-{id:'breast-cancer', team:'BRS', name:'Early breast cancer', aka:'sentinel node axilla',
- ops:[], pr:['pr-z0011']},
+{id:'breast-cancer', team:'BRS', name:'Early breast cancer', aka:'sentinel node axilla invasive ductal lobular',
+ ops:[['wide-local-excision','Breast conservation where shape and margins allow, with radiotherapy'],['simple-mastectomy','Breast conservation not suitable or not wanted'],['sentinel-node-biopsy','Clinically and ultrasound node-negative, unless the MDT omits it'],['modified-radical-mastectomy','Proven node-positive disease needing clearance']], pr:['pr-z0011']},
+{id:'dcis', team:'BRS', name:'Ductal carcinoma in situ', aka:'dcis in situ microcalcification',
+ ops:[['wide-local-excision','Localised DCIS; a 2 mm margin'],['simple-mastectomy','Extensive DCIS']], pr:[]},
 {id:'abdominal-trauma', team:'GEN', name:'Abdominal trauma', aka:'blunt penetrating haemorrhage',
  ops:[['trauma-laparotomy','Unstable with abdominal bleeding, or peritonitis'],['small-bowel-resection','Destructive small bowel injury']], pr:['pr-damage-control','pr-closure']}
 ];
