@@ -14,7 +14,7 @@ steps:[
 {t:'Down to the upper rectum', how:'Dissect the mesorectum down to the sacral promontory. Find where the taeniae splay out: that is the rectum.', why:'Leaving sigmoid colon in the stump risks recurrent diverticulitis and a harder reversal.', tip:'Keep in the plane in front of the hypogastric nerves at the promontory; they lie on the presacral fascia.'},
 {t:'Rectal washout', how:'House: wash out the rectum with Betadine through the anus before dividing it.', why:'Clears faeces and, in cancer, exfoliated cells from the stump.'},
 {t:'Divide', how:'Proximal transection at the distal descending colon with a linear cutter (house: TLC 55). Distal transection at the upper rectum with a linear stapler (house: TA 30). Reinforce the rectal stump with continuous 3-0 PDS.', why:'A reinforced stump is less likely to leak into the pelvis.', tip:'A long non-absorbable stitch on each corner of the stump makes it easier to find at reversal.'},
-{t:'Wash out and drain', how:'Haemostasis. Irrigate with warm saline until clear (house: 10 L total); suck dry. Two tube drains: left lower quadrant to the left paracolic gutter, right lower quadrant to the pouch of Douglas, anchored with 2-0 Nylon.', why:'The pelvis and gutters collect residual pus.'},
+{t:'Wash out', how:'Haemostasis. Irrigate with warm saline until clear (house: 10 L total) and suck dry. No routine drain. House practice places two tube drains, to the left paracolic gutter and the pouch of Douglas: see the table below.', why:'Faecal contamination has to be washed out. Routine drains have not been shown to help here.'},
 {t:'Bring out the colon', how:'Trephine through rectus on the left at the marked site. Bring the descending colon through without tension and without twisting.', why:'Tension causes retraction; a tight trephine causes ischaemia. Check the colour of the end before closing.'},
 {t:'Close and mature', how:'Mass closure (house: PDS loop). Skin staples and dressing. Then open and mature the end colostomy with 3-0 Vicryl and apply the bag.', why:'Maturing the stoma after the wound is sealed keeps the colostomy contents off the incision.'}
 ],
@@ -118,7 +118,7 @@ Proximal transection at distal descending colon with [[TLC 55]], distal transect
 Rectal stump reinforced with [[3-0 PDS]] continuous
 Haemostasis ensured
 Irrigation with warm normal saline ([[10 L]] total), peritoneal fluid sucked dry
-[[Tubal drain x2 inserted, one over LLQ to left paracolic gutter, another over RLQ to pouch of Douglas]], anchored with [[2-0 Nylon]]
+[[No drain]]
 Trephine incision over left side abdominal wall, descending colon brought out {{ensuring tension-free and correct orientation}}
 Mass closure with [[PDS loop]]
 Skin closed with staples, dressing
@@ -127,7 +127,8 @@ End colostomy matured with [[3-0 Vicryl]], {{stoma pink and healthy}}, stoma bag
 decisions:[
 ['Oncological ligation','[[IMA]] ligated and divided [[1 cm from origin]], [[IMV]] divided at lower border of pancreas, oncological mesocolic resection'],
 ['Splenic flexure mobilised','Splenic flexure mobilised to achieve tension-free colostomy, {{spleen intact}}'],
-['Stump marked','Corners of rectal stump marked with [[2-0 Prolene]] long ends for later identification']
+['Stump marked','Corners of rectal stump marked with [[2-0 Prolene]] long ends for later identification'],
+['Drains (house)','[[Tubal drain x2 inserted, one over LLQ to left paracolic gutter, another over RLQ to pouch of Douglas]], anchored with [[2-0 Nylon]]']
 ],
 deviations:[
 ['Damage control',`Patient [[haemodynamically unstable with rising noradrenaline requirement]]
@@ -149,7 +150,7 @@ IV Abx [[__]], review at D3 to D5
 Analgesics regular and PRN
 [[BP/P Q1H x4 then Q4H if stable]]
 Strict I/O, inform if UO < 0.5 ml/kg/h
-Chart drain output
+[[If drains: chart output]]
 Stoma check: colour Q4H for 24 h, inform if dusky or black
 Stoma nurse referral
 [[Sips POD1, fluids when stoma active]]
@@ -204,7 +205,7 @@ setup:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Thea
 <text class="b" x="248" y="138">Colostomy,</text><text x="248" y="152">marked site</text><text x="248" y="166">through rectus</text>
 <text x="12" y="78">Port below</text><text x="12" y="92">umbilicus,</text><text x="12" y="106">then midline</text>
 <text x="40" y="214">RLQ drain</text><text x="238" y="220">LLQ drain</text>
-</svg><figcaption>Modified Lloyd-Davies. Diagnostic laparoscopy through a subumbilical open port, then midline laparotomy. The colostomy goes through the marked site in the left iliac fossa; drains exit in both lower quadrants.</figcaption></figure>`,
+</svg><figcaption>Modified Lloyd-Davies. Diagnostic laparoscopy through a subumbilical open port, then midline laparotomy. The colostomy goes through the marked site in the left iliac fossa. The drain sites shown are house practice; the evidence does not support routine drains.</figcaption></figure>`,
 anat:`<figure class="dg"><svg viewBox="0 0 340 300" role="img" aria-label="Hartmann's procedure: left colon resected, rectal stump closed at the upper rectum, end colostomy from the descending colon">
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
 <path d="M266 10V120C266 150 250 168 224 176C196 184 196 214 214 226C232 238 214 258 190 262C172 264 168 280 168 296" stroke="var(--muted-text)" stroke-width="26"/>

@@ -18,7 +18,7 @@ steps:[
 ],
 house:[
 ['Nerve','Identified and safeguarded','Agrees. Visual identification is the standard; nerve monitoring is an adjunct and has not been shown to lower injury rates when used routinely (senior notes).'],
-['Drain','Redivac in the house total thyroidectomy note','Routine drains have not been shown to prevent haematoma. Quoted from memory of the Cochrane review; not re-checked today.'],
+['Drain','Redivac in the house total thyroidectomy note','Cochrane (13 RCTs, 1,646 patients): no difference in re-operation, respiratory distress or wound infection; stay about 1.2 days longer with a drain. No drain is the default.'],
 ['Extubation','No digital compression during extubation','House practice. No guideline statement found.'],
 ['Day case','Unit dependent','Restricted to hemithyroidectomy by high-volume surgeons, with caution in men, older patients, retrosternal goitre and redo surgery (BAETS).']
 ],
@@ -86,7 +86,7 @@ figures:[
 ['Death after thyroidectomy','0.1%','UK registry'],
 ['Recurrent nerve palsy as recorded','1%','UK registry, likely under-reported'],
 ['Recurrent nerve injury quoted in senior notes','Under 1% to 3%','Senior notes'],
-['Hypothyroidism after hemithyroidectomy','About 22%','Verloop 2012, from memory']
+['Hypothyroidism after hemithyroidectomy','22% (clinical about 4%)','Meta-analysis of 32 studies (Verloop 2012)']
 ],
 versus:'Bleeding is more likely in men, older patients, redo surgery and with lower-volume surgeons. Hypothyroidism is more likely with a higher TSH before the operation and with thyroid antibodies.'
 },
@@ -188,7 +188,7 @@ setup:[
 consent:[
 '<a href="https://academic.oup.com/bjs/article/108/7/851/6145317">Doran et al. Post-thyroidectomy bleeding: analysis of risk factors from a national registry. Br J Surg 2021;108:851–857</a>.',
 '<a href="https://entandaudiologynews.com/features/ent-features/post/lessons-learned-from-running-a-national-thyroid-surgery-registry">Lessons learned from running a national thyroid surgery registry. ENT and Audiology News</a>: recorded nerve palsy rate.',
-'Verloop H et al. Risk of hypothyroidism following hemithyroidectomy: systematic review and meta-analysis. J Clin Endocrinol Metab 2012. Figure quoted from memory, not re-fetched today.',
+'<a href="https://doi.org/10.1210/jc.2012-1063">Verloop H et al. Risk of hypothyroidism following hemithyroidectomy: systematic review and meta-analysis. J Clin Endocrinol Metab 2012;97:2243–2255</a>.','<a href="https://doi.org/10.1002/14651858.CD006099.pub2">Samraj K, Gurusamy KS. Wound drains following thyroid surgery. Cochrane Database Syst Rev 2007;CD006099</a>.',
 'Wording of the consent note follows the senior’s CMS thyroidectomy consent template.'],
 notes:['Wording follows the HA operation record for total thyroidectomy. The operation record is spelt out; the orders use common HA short forms.'],
 viva:[

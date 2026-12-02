@@ -21,7 +21,7 @@ evidence:[
 'Cochrane 2019 (57 trials, 9,865 patients): evidence insufficient to show that any entry technique reduces vascular or visceral injury. Open entry and direct trocar entry had fewer failed entries than closed Veress entry.',
 'EHS and AHS 2022: close the fascia at trocar sites of 10 mm and larger, especially at the umbilicus and after single-incision surgery.'
 ],
-ops:['lap-appendicectomy','lap-cholecystectomy','lap-gastric-wedge','lap-d2-distal-gastrectomy','laparotomy-sbo','perforated-peptic-ulcer','trauma-laparotomy','small-bowel-resection','right-hemicolectomy'],
+ops:['lap-appendicectomy','lap-cholecystectomy','lap-gastric-wedge','lap-d2-distal-gastrectomy','laparotomy-sbo','perforated-peptic-ulcer','trauma-laparotomy','small-bowel-resection','right-hemicolectomy','gallstone-ileus'],
 viva:[
 ['Which entry technique is safest?','No technique has been shown to cause fewer vascular or visceral injuries; the evidence is too thin. Open entry and direct trocar entry fail less often than the Veress needle. Choose by the patient: open entry for most, and away from scars after previous surgery.'],
 ['The patient has had a midline laparotomy. How do you get in?','Decompress the stomach. Enter away from the scar: open entry in the left upper quadrant or a Veress at Palmer’s point. Look at the underside of the old scar first and divide adhesions under vision before placing further ports.'],

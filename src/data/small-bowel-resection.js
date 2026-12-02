@@ -19,7 +19,7 @@ steps:[
 {t:'Wash and close', how:'Warm saline washout. Mass closure with small bites. Skin staples and dressing.', why:'See the closure principle: small bites lower incisional hernia.'}
 ],
 house:[
-['Anastomosis, elective','Hand-sewn or stapled, surgeon’s choice','No consistent difference for small bowel to small bowel. Ileocolic: stapled leaked less in the Cochrane review (2.5% against 6.0%).'],
+['Anastomosis, elective','Hand-sewn or stapled, surgeon’s choice','No consistent difference for small bowel to small bowel. Ileocolic: no difference in a 2026 meta-analysis of 13 RCTs.'],
 ['Anastomosis, trauma or oedematous bowel','Hand-sewn','Multicentre trauma series: more leaks and abscesses after stapled anastomoses. Observational, not randomised.'],
 ['Crohn’s disease margin','2 cm from macroscopic disease','Fazio RCT: 2 cm against 12 cm margins, reoperation for recurrence 25% against 18%, not significant. Microscopic disease at the margin did not increase recurrence.'],
 ['GIST','Segmental resection, capsule intact, no lymphadenectomy','ESMO 2022: complete excision without rupture; lymph node metastases are rare.'],
@@ -62,7 +62,7 @@ pitfalls:[
 {t:'Not enough bowel left', a:'Measure; resect only what is dead; leave doubtful bowel for a relook.', r:'Stoma and relook rather than resect more now; involve the intestinal failure team early. Call.'},
 {t:'Anastomotic leak', a:'Healthy, tension-free, well-perfused ends; no anastomosis in a shocked, acidotic patient.', r:'Day 3–7 sepsis or peritonitis: CT. Laparotomy; resect and bring out stomas if contaminated or unstable.'}
 ],
-call:['Unstable or acidotic patient','Long segment of doubtful viability','Less than [[200 cm]] of small bowel would remain','Bleeding or injury near the mesenteric root','Unexpected tumour'],
+call:['Unstable or acidotic patient','Long segment of doubtful viability','Less than about 200 cm of small bowel would remain','Bleeding or injury near the mesenteric root','Unexpected tumour'],
 
 setup:{
 theatre:['Supine, arms out','Urinary catheter; nasogastric tube if obstructed','Surgeon on the patient’s right, assistant opposite'],
@@ -145,7 +145,7 @@ viva:[
 ['GIST found at laparotomy?','Segmental resection with clear margins and an intact capsule; avoid rupture, which worsens prognosis. No lymphadenectomy: nodal spread is rare (ESMO 2022). Adjuvant imatinib depends on the risk assessment from histology.'],
 ['What is different about a small bowel neuroendocrine tumour?','Often multifocal, so palpate all the small bowel. The mesenteric nodal mass is often bigger than the primary and can encase the vessels: clear the nodes with a mesentery-sparing technique and accept an R1 margin rather than create a short bowel. Check the liver.'],
 ['How much small bowel does a patient need?','It depends on what is left with it. BSG 2006: with a jejunostomy, under 100 cm of jejunum usually needs parenteral saline and under 75 cm parenteral nutrition too; with colon in continuity, under 50 cm may need parenteral nutrition. The colon and IC valve buy a lot.'],
-['Stapled or hand-sewn?','For small bowel to small bowel, no consistent difference. In trauma, one multicentre series found more leaks and abscesses after stapling, so many hand-sew oedematous bowel. For ileocolic, the Cochrane review favours stapled.']
+['Stapled or hand-sewn?','For small bowel to small bowel, no consistent difference. In trauma, one multicentre series found more leaks and abscesses after stapling, so many hand-sew oedematous bowel. For ileocolic, a 2026 meta-analysis of RCTs found no difference.']
 ],
 
 sources:{
@@ -165,7 +165,7 @@ viva:[
 '<a href="https://doi.org/10.1245/s10434-023-14610-0">Søreide K et al. Surgery as a principle and technical consideration for primary tumor resection of small bowel neuroendocrine tumors. Ann Surg Oncol 2024;31:1125–1137</a>.',
 '<a href="https://doi.org/10.1111/jne.13423">Lamarca A et al. ENETS 2024 guidance paper for well-differentiated small intestine neuroendocrine tumours. J Neuroendocrinol 2024</a>.',
 'Nightingale J, Woodward JM. Guidelines for management of patients with a short bowel. Gut 2006;55 Suppl 4:iv1–12.',
-'Fazio 1996 and Brundage 2001, as above; Cochrane ileocolic review, as on the anastomosis principle page.']
+'Fazio 1996 and Brundage 2001, as above; ileocolic evidence on the anastomosis principle page (Kessler 2026).']
 },
 
 dg:{

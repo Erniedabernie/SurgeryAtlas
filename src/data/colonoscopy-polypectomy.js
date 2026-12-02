@@ -14,7 +14,7 @@ steps:[
 {t:'Assess each polyp', how:'Size against the open snare or forceps, Paris shape, surface pattern. Look for signs of deep invasion: depression, non-lifting, disrupted pit or vessel pattern.', why:'A lesion that may be invasive should not be snared piecemeal: biopsy, tattoo and refer for en bloc resection or surgery.'},
 {t:'Resect by size and type', how:'Up to 9 mm: cold snare with a 1–2 mm margin. Non-pedunculated adenoma 10–19 mm: hot snare, with a submucosal lift. Serrated lesion without dysplasia: cold snare or cold EMR at any size. 20 mm or more: EMR by a trained endoscopist. Pedunculated: hot snare, with a loop, clips or adrenaline first if the head is 20 mm or more or the stalk 10 mm or more.', why:'ESGE 2024. Cold biopsy forceps leave too much behind and are not recommended.'},
 {t:'Check the defect and retrieve', how:'Look at the defect for residual polyp and for the target sign of muscle injury. Clip a deep injury. After EMR of a lesion of 20 mm or more in the right colon, close the defect with clips. Retrieve the polyp for histology.', why:'A target sign means the muscularis propria is cut: close it now or it perforates later. Clip closure after right-sided EMR reduces delayed bleeding.'},
-{t:'Tattoo when needed', how:'For lesions that may need surgery or relocation: a saline bleb first, then ink (common practice: [[2–3 cm distal, in 2–3 quadrants]]). Record where the tattoo is in relation to the lesion.', why:'A flat lesion cannot be felt laparoscopically. Ink placed carelessly stains the field and misleads the surgeon.'},
+{t:'Tattoo when needed', how:'For lesions that may need surgery or relocation: a saline bleb first, then ink (common practice: 2–3 cm distal, in 2–3 quadrants). Record where the tattoo is in relation to the lesion.', why:'A flat lesion cannot be felt laparoscopically. Ink placed carelessly stains the field and misleads the surgeon.'},
 {t:'Retroflex and finish', how:'Retroflex in the rectum. Decompress the colon on the way out. Report extent, preparation, withdrawal time, findings, therapy and the surveillance plan.', why:'Retroflexion shows the anorectal junction; decompression reduces pain after the procedure.'}
 ],
 house:[
@@ -28,7 +28,7 @@ house:[
 ['20 mm or more, non-pedunculated','EMR; snare-tip soft coagulation of the margins','ESGE 2024; clip closure of the defect in the right colon (strong, high quality).'],
 ['Pedunculated, head 20 mm or stalk 10 mm or more','Loop or clips, with or without adrenaline, before hot snare','ESGE 2017 (strong, moderate quality).'],
 ['Antiplatelets','Continue aspirin; stop P2Y12 inhibitors 7 days before','BSG–ESGE 2021: polypectomy is high-risk. If thrombotic risk is high, for example a recent coronary stent, discuss with the cardiologist.'],
-['Anticoagulants','[[Per BSG–ESGE 2021 table]]','BSG–ESGE 2021: warfarin stopped 5 days before, bridged if thrombotic risk is high; DOAC timing depends on the drug and renal function.'],
+['Anticoagulants','Per the BSG–ESGE 2021 table','BSG–ESGE 2021: warfarin stopped 5 days before, bridged if thrombotic risk is high; DOAC timing depends on the drug and renal function.'],
 ['Surveillance','Per BSG 2020','High risk (two or more premalignant polyps including one advanced, or five or more): one colonoscopy at 3 years. After cancer resection: at 1 year, then 3 years later.']
 ],
 
